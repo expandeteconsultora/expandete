@@ -1,0 +1,1237 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SITIOS WEB | Expándete Más</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'azul-principal': '#134387',
+        'azul-profundo': '#0B2C5C',
+        'verde-acento': '#43AA33',
+        'on-verde-acento': '#012200',
+        'verde-texto': '#056E00',
+        'verde-suave': '#F7FFEE',
+        'azul-suave': '#EDF0FF',
+        'azul-borde': '#D8E2FF',
+        'light-primary': '#134387',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EDF0FF',
+        'light-on-primary-container': '#0B2C5C',
+        'light-secondary': '#0B2C5C',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-low': '#FEFBFF',
+        'light-surface-container': '#F1F0F7',
+        'light-surface-container-high': '#E2E2E8',
+        'light-on-surface': '#1A1B20',
+        'light-on-surface-variant': '#45474C',
+        'light-outline': '#76777C',
+        'light-outline-variant': '#DFE2EE',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'hover-card': '220ms',
+        'state-change': '200ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'hover-card': '0ms',
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'hover-card': 'cubic-bezier(0.2, 0, 0, 1)',
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body id="top" class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- HEADER OFICIAL -->
+    <header class="sticky top-0 z-50 w-full bg-light-surface/95 backdrop-blur-sm border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-6 h-20 flex items-center justify-between gap-6">
+        <a href="../descubre-oficial/DescubreOficial.html#portada" aria-label="Volver a Descubre" title="Volver a Descubre" class="flex items-center shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal rounded">
+          <img src="images/image_1.png" alt="Expándete Más" class="h-11 w-auto object-contain">
+        </a>
+        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-7">
+          <a href="../descubre-oficial/DescubreOficial.html#portada" class="font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal transition-colors duration-state-change whitespace-nowrap pb-1">
+            DESCUBRE
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#servicios" class="font-label text-label-sm tracking-wider text-azul-principal font-semibold border-b-2 border-verde-acento pb-1 whitespace-nowrap">
+            SERVICIOS
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#club" class="font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal transition-colors duration-state-change whitespace-nowrap pb-1">
+            CLUB EXPÁNDETE MÁS
+          </a>
+          <a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal transition-colors duration-state-change whitespace-nowrap pb-1">
+            EL GIMNASIO EMPRESARIAL
+          </a>
+          <a href="../recursos-gratis/RecursosGratis.html" class="font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal transition-colors duration-state-change whitespace-nowrap pb-1">
+            RECURSOS DIGITALES
+          </a>
+        </nav>
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú de navegación" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-light-outline-variant text-azul-principal hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+      <nav id="mobile-menu" aria-label="Menú móvil" class="hidden lg:hidden bg-light-surface border-t border-light-outline-variant px-6 py-4">
+        <div class="flex flex-col gap-3">
+          <a href="../descubre-oficial/DescubreOficial.html#portada" class="mobile-nav-link font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal py-2 border-b border-light-outline-variant/60">
+            DESCUBRE
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#servicios" class="mobile-nav-link font-label text-label-sm tracking-wider text-azul-principal font-semibold py-2 border-b border-light-outline-variant/60">
+            SERVICIOS
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#club" class="mobile-nav-link font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal py-2 border-b border-light-outline-variant/60">
+            CLUB EXPÁNDETE MÁS
+          </a>
+          <a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="mobile-nav-link font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal py-2 border-b border-light-outline-variant/60">
+            EL GIMNASIO EMPRESARIAL
+          </a>
+          <a href="../recursos-gratis/RecursosGratis.html" class="mobile-nav-link font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal py-2">
+            RECURSOS DIGITALES
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1 flex flex-col">
+
+      <!-- BLOQUE 01 — HERO PRINCIPAL (AZUL CORPORATIVO #134487) -->
+      <section class="bg-[#134487] text-white py-14 md:py-20">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 items-center">
+            <!-- Texto a la izquierda -->
+            <div class="lg:col-span-5 flex flex-col items-start gap-6">
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-white tracking-tight text-balance">
+                Tus redes sociales atraen. Tu sitio web impulsa más ventas.
+              </h1>
+              <div class="flex flex-wrap items-center gap-4 pt-1">
+                <a href="#planes" class="inline-flex items-center justify-center px-7 py-3.5 rounded bg-[#42AA34] text-[#0B2C5C] font-label text-label-lg font-bold tracking-wide hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white transition-colors duration-state-change shadow-md">
+                  Ver precios
+                </a>
+                <a href="#proyectos" class="inline-flex items-center justify-center px-7 py-3.5 rounded border border-white/40 text-white font-label text-label-lg font-semibold tracking-wide hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white transition-colors duration-state-change">
+                  Ver proyectos
+                </a>
+              </div>
+            </div>
+
+            <!-- Mockup visual de sitio web empresarial a la derecha -->
+            <div class="lg:col-span-7 flex items-center justify-center">
+              <div class="relative w-full">
+                <img src="images/image_2.png" alt="Redes sociales conectadas con un sitio web empresarial generando ventas y oportunidades comerciales" class="block w-full h-auto max-w-full object-contain">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 02 — PROYECTOS REALIZADOS (BLANCO #FFFFFF) -->
+      <section id="proyectos" class="bg-[#FFFFFF] text-light-on-surface py-16 md:py-24 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12">
+          <div class="max-w-3xl mx-auto text-center flex flex-col gap-3">
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-[#134487] tracking-tight text-balance">
+              Algunos proyectos que hemos desarrollado.
+            </h2>
+            
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+            <!-- Proyecto 1 -->
+            <article class="rounded-xl border border-slate-200 bg-white overflow-hidden flex flex-col shadow-sm hover:border-[#134487]/40 transition-colors duration-state-change">
+              <div class="aspect-[16/10] w-full overflow-hidden bg-slate-100 border-b border-slate-200">
+                <img src="images/image_3.png" alt="Captura ilustrativa de proyecto web corporativo en computadora portátil" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 md:p-7 flex-1 flex flex-col gap-3">
+                <span class="inline-flex items-center self-start px-3 py-1 rounded-full bg-azul-suave text-[#134487] font-label text-label-sm font-semibold">
+                  Consultoría y Servicios Empresariales
+                </span>
+                <h3 class="font-headline text-headline-sm text-[#134487]">
+                  Proyecto Web Corporativo 01
+                </h3>
+                <p class="font-body text-body-md text-slate-600 leading-relaxed">
+                  Sitio web institucional orientado a presentar áreas de servicio, experiencia empresarial y canales directos de solicitud de propuesta.
+                </p>
+              </div>
+            </article>
+
+            <!-- Proyecto 2 -->
+            <article class="rounded-xl border border-slate-200 bg-white overflow-hidden flex flex-col shadow-sm hover:border-[#134487]/40 transition-colors duration-state-change">
+              <div class="aspect-[16/10] w-full overflow-hidden bg-slate-100 border-b border-slate-200">
+                <img src="images/image_4.png" alt="Captura ilustrativa de proyecto web comercial con llamado a la acción" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 md:p-7 flex-1 flex flex-col gap-3">
+                <span class="inline-flex items-center self-start px-3 py-1 rounded-full bg-azul-suave text-[#134487] font-label text-label-sm font-semibold">
+                  Salud y Atención Especializada
+                </span>
+                <h3 class="font-headline text-headline-sm text-[#134487]">
+                  Proyecto Web Comercial 02
+                </h3>
+                <p class="font-body text-body-md text-slate-600 leading-relaxed">
+                  Plataforma comercial diseñada para recibir tráfico desde redes sociales, explicar tratamientos y guiar al visitante hacia WhatsApp o formulario.
+                </p>
+              </div>
+            </article>
+
+            <!-- Proyecto 3 -->
+            <article class="rounded-xl border border-slate-200 bg-white overflow-hidden flex flex-col shadow-sm hover:border-[#134487]/40 transition-colors duration-state-change">
+              <div class="aspect-[16/10] w-full overflow-hidden bg-slate-100 border-b border-slate-200">
+                <img src="images/image_5.png" alt="Captura ilustrativa de proyecto web institucional en pantalla de escritorio" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 md:p-7 flex-1 flex flex-col gap-3">
+                <span class="inline-flex items-center self-start px-3 py-1 rounded-full bg-azul-suave text-[#134487] font-label text-label-sm font-semibold">
+                  Educación e Instituciones
+                </span>
+                <h3 class="font-headline text-headline-sm text-[#134487]">
+                  Proyecto Web Institucional 03
+                </h3>
+                <p class="font-body text-body-md text-slate-600 leading-relaxed">
+                  Estructura informativa clara con arquitectura de contenidos ordenada para programas, trayectoria institucional y atención a postulantes.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 03 — BENEFICIOS DE TENER UN SITIO WEB (AZUL CORPORATIVO #134487) -->
+      <section class="bg-[#134487] text-white py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12">
+          <div class="max-w-3xl mx-auto text-center flex flex-col gap-4">
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-white tracking-tight text-balance">
+              Tu empresa necesita un espacio digital propio.
+            </h2>
+            <p class="font-body text-body-md md:text-body-lg text-white/85 text-pretty">
+              Las redes atraen; tu sitio web ordena tu propuesta y facilita el contacto.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <article class="rounded-xl bg-white/10 border border-white/15 p-6 flex flex-col gap-4">
+              <div class="w-12 h-12 rounded-lg bg-[#0B2C5C] border border-white/15 flex items-center justify-center text-[#6CD45B]">
+                <span class="material-symbols-outlined text-2xl" aria-hidden="true">verified</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-white">Presencia profesional</h3>
+              <p class="font-body text-body-sm text-white/85 leading-relaxed">
+                Proyecta solidez con un dominio propio que respalda tu marca.
+              </p>
+            </article>
+
+            <article class="rounded-xl bg-white/10 border border-white/15 p-6 flex flex-col gap-4">
+              <div class="w-12 h-12 rounded-lg bg-[#0B2C5C] border border-white/15 flex items-center justify-center text-[#6CD45B]">
+                <span class="material-symbols-outlined text-2xl" aria-hidden="true">account_tree</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-white">Información organizada</h3>
+              <p class="font-body text-body-sm text-white/85 leading-relaxed">
+                Ordena tus servicios y preguntas clave en un solo lugar.
+              </p>
+            </article>
+
+            <article class="rounded-xl bg-white/10 border border-white/15 p-6 flex flex-col gap-4">
+              <div class="w-12 h-12 rounded-lg bg-[#0B2C5C] border border-white/15 flex items-center justify-center text-[#6CD45B]">
+                <span class="material-symbols-outlined text-2xl" aria-hidden="true">ads_click</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-white">Generación de oportunidades comerciales</h3>
+              <p class="font-body text-body-sm text-white/85 leading-relaxed">
+                Convierte visitas de redes y campañas en consultas reales.
+              </p>
+            </article>
+
+            <article class="rounded-xl bg-white/10 border border-white/15 p-6 flex flex-col gap-4">
+              <div class="w-12 h-12 rounded-lg bg-[#0B2C5C] border border-white/15 flex items-center justify-center text-[#6CD45B]">
+                <span class="material-symbols-outlined text-2xl" aria-hidden="true">handshake</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-white">Mayor confianza para tus potenciales clientes</h3>
+              <p class="font-body text-body-sm text-white/85 leading-relaxed">
+                Resuelve dudas antes de la primera llamada y refuerza tu credibilidad.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 04 — TIPOS DE SITIOS WEB (BLANCO #FFFFFF) -->
+      <section class="bg-[#FFFFFF] text-light-on-surface py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12">
+          <div class="max-w-3xl mx-auto text-center flex flex-col gap-3">
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-[#134487] tracking-tight text-balance">
+              Desarrollamos sitios web según las necesidades de tu empresa.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+            <!-- Web corporativa -->
+            <article class="h-full rounded-xl border border-slate-200 bg-white overflow-hidden flex flex-col shadow-sm">
+              <div class="aspect-[16/10] w-full overflow-hidden bg-slate-100 border-b border-slate-200">
+                <img src="images/image_6.png" alt="Página web corporativa mostrada en monitor de computadora" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 md:p-7 flex-1 flex flex-col gap-4">
+                <h3 class="font-headline text-headline-md text-[#134487]">Web corporativa</h3>
+                <p class="font-body text-body-md text-slate-600 leading-relaxed">
+                  Presenta tu empresa, fortalece tu imagen y comunica tus servicios.
+                </p>
+                <div class="mt-auto pt-4 border-t border-slate-100 flex flex-col gap-2">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-[#2D7E21] font-semibold">Aplicaciones principales</span>
+                  <ul class="flex flex-col gap-2 font-body text-body-sm text-[#134487]">
+                    <li class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-base text-[#42AA34] shrink-0" aria-hidden="true">check_circle</span>
+                      <span>Empresas de servicios y consultoría</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-base text-[#42AA34] shrink-0" aria-hidden="true">check_circle</span>
+                      <span>Presentación de marca y equipo</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-base text-[#42AA34] shrink-0" aria-hidden="true">check_circle</span>
+                      <span>Recepción de solicitudes B2B</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- Landing Pages y páginas de venta -->
+            <article class="h-full rounded-xl border border-slate-200 bg-white overflow-hidden flex flex-col shadow-sm">
+              <div class="aspect-[16/10] w-full overflow-hidden bg-slate-100 border-b border-slate-200">
+                <img src="images/image_7.png" alt="Landing page y página de venta orientada a captar prospectos mostrada en computadora" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 md:p-7 flex-1 flex flex-col gap-4">
+                <h3 class="font-headline text-headline-md text-[#134487]">Landing Pages y páginas de venta</h3>
+                <p class="font-body text-body-md text-slate-600 leading-relaxed">
+                  Diseñadas para presentar ofertas, promocionar servicios, captar prospectos y generar conversiones.
+                </p>
+                <div class="mt-auto pt-4 border-t border-slate-100 flex flex-col gap-2">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-[#2D7E21] font-semibold">Aplicaciones principales</span>
+                  <ul class="flex flex-col gap-2 font-body text-body-sm text-[#134487]">
+                    <li class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-base text-[#42AA34] shrink-0" aria-hidden="true">check_circle</span>
+                      <span>Campañas de publicidad digital</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-base text-[#42AA34] shrink-0" aria-hidden="true">check_circle</span>
+                      <span>Promoción de servicios y ofertas</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-base text-[#42AA34] shrink-0" aria-hidden="true">check_circle</span>
+                      <span>Captación de prospectos y agendamientos</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- Web institucional -->
+            <article class="h-full rounded-xl border border-slate-200 bg-white overflow-hidden flex flex-col shadow-sm">
+              <div class="aspect-[16/10] w-full overflow-hidden bg-slate-100 border-b border-slate-200">
+                <img src="images/image_8.png" alt="Página web institucional de una organización mostrada en pantalla de computadora" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 md:p-7 flex-1 flex flex-col gap-4">
+                <h3 class="font-headline text-headline-md text-[#134487]">Web institucional</h3>
+                <p class="font-body text-body-md text-slate-600 leading-relaxed">
+                  Organiza información, programas, proyectos y canales de atención.
+                </p>
+                <div class="mt-auto pt-4 border-t border-slate-100 flex flex-col gap-2">
+                  <span class="font-label text-label-sm uppercase tracking-wider text-[#2D7E21] font-semibold">Aplicaciones principales</span>
+                  <ul class="flex flex-col gap-2 font-body text-body-sm text-[#134487]">
+                    <li class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-base text-[#42AA34] shrink-0" aria-hidden="true">check_circle</span>
+                      <span>Centros educativos y organizaciones</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-base text-[#42AA34] shrink-0" aria-hidden="true">check_circle</span>
+                      <span>Estructura de información por áreas</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-base text-[#42AA34] shrink-0" aria-hidden="true">check_circle</span>
+                      <span>Comunicación oficial y transparencia</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 05 — CARACTERÍSTICAS Y FUNCIONALIDADES (AZUL CORPORATIVO #134487) -->
+      <section class="bg-[#134487] text-white py-20 md:py-24">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12 md:gap-14">
+          <div class="max-w-4xl mx-auto text-center">
+            <h2 data-design-text-token="headline-lg" class="font-display text-3xl md:text-4xl font-extrabold text-white tracking-tight text-balance leading-tight">
+              Todo lo que tu empresa necesita para tener una presencia digital profesional.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-7 items-stretch">
+            <!-- 1. Diseño profesional -->
+            <article class="h-full rounded-xl bg-[#194F99] border border-white/15 hover:border-[#5CE04A]/50 p-7 md:p-8 flex flex-col items-center text-center gap-4 transition-colors duration-state-change">
+              <span class="w-12 h-12 rounded-lg bg-[#0D3268] border border-white/15 flex items-center justify-center text-[#5CE04A] shrink-0">
+                <span class="material-symbols-outlined text-2xl" style="font-variation-settings: &#39;FILL&#39; 0, &#39;wght&#39; 300;" aria-hidden="true">web</span>
+              </span>
+              <h3 class="font-headline text-lg font-bold text-white leading-snug">Diseño profesional</h3>
+              <p class="font-body text-sm text-[#E8F0FE] leading-relaxed">
+                Creamos tu sitio con un diseño moderno y cuidado, con una estructura sólida y ordenada que proyecta la imagen seria y confiable que tu negocio merece.
+              </p>
+            </article>
+
+            <!-- 2. 100% Autoadministrable -->
+            <article class="h-full rounded-xl bg-[#194F99] border border-white/15 hover:border-[#5CE04A]/50 p-7 md:p-8 flex flex-col items-center text-center gap-4 transition-colors duration-state-change">
+              <span class="w-12 h-12 rounded-lg bg-[#0D3268] border border-white/15 flex items-center justify-center text-[#5CE04A] shrink-0">
+                <span class="material-symbols-outlined text-2xl" style="font-variation-settings: &#39;FILL&#39; 0, &#39;wght&#39; 300;" aria-hidden="true">tune</span>
+              </span>
+              <h3 class="font-headline text-lg font-bold text-white leading-snug">100% Autoadministrable</h3>
+              <p class="font-body text-sm text-[#E8F0FE] leading-relaxed">
+                Actualiza textos, imágenes y secciones fácilmente desde un panel intuitivo. Tú tienes el control total de tu contenido.
+              </p>
+            </article>
+
+            <!-- 3. Diseño Adaptable -->
+            <article class="h-full rounded-xl bg-[#194F99] border border-white/15 hover:border-[#5CE04A]/50 p-7 md:p-8 flex flex-col items-center text-center gap-4 transition-colors duration-state-change">
+              <span class="w-12 h-12 rounded-lg bg-[#0D3268] border border-white/15 flex items-center justify-center text-[#5CE04A] shrink-0">
+                <span class="material-symbols-outlined text-2xl" style="font-variation-settings: &#39;FILL&#39; 0, &#39;wght&#39; 300;" aria-hidden="true">devices</span>
+              </span>
+              <h3 class="font-headline text-lg font-bold text-white leading-snug">Diseño Adaptable</h3>
+              <p class="font-body text-sm text-[#E8F0FE] leading-relaxed">
+                Tu página se verá perfecta en cualquier dispositivo: smartphones, tablets o computadoras. Garantizamos una experiencia de navegación sin errores.
+              </p>
+            </article>
+
+            <!-- 4. Contenido Multimedia -->
+            <article class="h-full rounded-xl bg-[#194F99] border border-white/15 hover:border-[#5CE04A]/50 p-7 md:p-8 flex flex-col items-center text-center gap-4 transition-colors duration-state-change">
+              <span class="w-12 h-12 rounded-lg bg-[#0D3268] border border-white/15 flex items-center justify-center text-[#5CE04A] shrink-0">
+                <span class="material-symbols-outlined text-2xl" style="font-variation-settings: &#39;FILL&#39; 0, &#39;wght&#39; 300;" aria-hidden="true">perm_media</span>
+              </span>
+              <h3 class="font-headline text-lg font-bold text-white leading-snug">Contenido Multimedia</h3>
+              <p class="font-body text-sm text-[#E8F0FE] leading-relaxed">
+                Integramos imágenes y videos de forma estratégica para destacar tus productos o servicios y captar la atención de tus visitantes.
+              </p>
+            </article>
+
+            <!-- 5. Contacto rápido -->
+            <article class="h-full rounded-xl bg-[#194F99] border border-white/15 hover:border-[#5CE04A]/50 p-7 md:p-8 flex flex-col items-center text-center gap-4 transition-colors duration-state-change">
+              <span class="w-12 h-12 rounded-lg bg-[#0D3268] border border-white/15 flex items-center justify-center text-[#5CE04A] shrink-0">
+                <span class="material-symbols-outlined text-2xl" style="font-variation-settings: &#39;FILL&#39; 0, &#39;wght&#39; 300;" aria-hidden="true">call</span>
+              </span>
+              <h3 class="font-headline text-lg font-bold text-white leading-snug">Contacto rápido</h3>
+              <p class="font-body text-sm text-[#E8F0FE] leading-relaxed">
+                Agregamos botones de WhatsApp y enlaces directos a tus redes sociales para facilitar la comunicación inmediata con tus clientes.
+              </p>
+            </article>
+
+            <!-- 6. Chat en Línea -->
+            <article class="h-full rounded-xl bg-[#194F99] border border-white/15 hover:border-[#5CE04A]/50 p-7 md:p-8 flex flex-col items-center text-center gap-4 transition-colors duration-state-change">
+              <span class="w-12 h-12 rounded-lg bg-[#0D3268] border border-white/15 flex items-center justify-center text-[#5CE04A] shrink-0">
+                <span class="material-symbols-outlined text-2xl" style="font-variation-settings: &#39;FILL&#39; 0, &#39;wght&#39; 300;" aria-hidden="true">forum</span>
+              </span>
+              <h3 class="font-headline text-lg font-bold text-white leading-snug">Chat en Línea</h3>
+              <p class="font-body text-sm text-[#E8F0FE] leading-relaxed">
+                Ofrece atención en tiempo real mediante un chat que mejora la experiencia del usuario y aumenta tus oportunidades de conversión.
+              </p>
+            </article>
+
+            <!-- 7. Formularios personalizados -->
+            <article class="h-full rounded-xl bg-[#194F99] border border-white/15 hover:border-[#5CE04A]/50 p-7 md:p-8 flex flex-col items-center text-center gap-4 transition-colors duration-state-change">
+              <span class="w-12 h-12 rounded-lg bg-[#0D3268] border border-white/15 flex items-center justify-center text-[#5CE04A] shrink-0">
+                <span class="material-symbols-outlined text-2xl" style="font-variation-settings: &#39;FILL&#39; 0, &#39;wght&#39; 300;" aria-hidden="true">assignment</span>
+              </span>
+              <h3 class="font-headline text-lg font-bold text-white leading-snug">Formularios personalizados</h3>
+              <p class="font-body text-sm text-[#E8F0FE] leading-relaxed">
+                Recoge información valiosa a través de formularios personalizados: cotizaciones, consultas, reservas o solicitudes de servicio.
+              </p>
+            </article>
+
+            <!-- 8. Optimización SEO básica -->
+            <article class="h-full rounded-xl bg-[#194F99] border border-white/15 hover:border-[#5CE04A]/50 p-7 md:p-8 flex flex-col items-center text-center gap-4 transition-colors duration-state-change">
+              <span class="w-12 h-12 rounded-lg bg-[#0D3268] border border-white/15 flex items-center justify-center text-[#5CE04A] shrink-0">
+                <span class="material-symbols-outlined text-2xl" style="font-variation-settings: &#39;FILL&#39; 0, &#39;wght&#39; 300;" aria-hidden="true">manage_search</span>
+              </span>
+              <h3 class="font-headline text-lg font-bold text-white leading-snug">Optimización SEO básica</h3>
+              <p class="font-body text-sm text-[#E8F0FE] leading-relaxed">
+                Aplicamos buenas prácticas de SEO para ayudarte a posicionar tu sitio en Google y mejorar su visibilidad orgánica.
+              </p>
+            </article>
+
+            <!-- 9. Estadísticas y Reportes -->
+            <article class="h-full rounded-xl bg-[#194F99] border border-white/15 hover:border-[#5CE04A]/50 p-7 md:p-8 flex flex-col items-center text-center gap-4 transition-colors duration-state-change">
+              <span class="w-12 h-12 rounded-lg bg-[#0D3268] border border-white/15 flex items-center justify-center text-[#5CE04A] shrink-0">
+                <span class="material-symbols-outlined text-2xl" style="font-variation-settings: &#39;FILL&#39; 0, &#39;wght&#39; 300;" aria-hidden="true">analytics</span>
+              </span>
+              <h3 class="font-headline text-lg font-bold text-white leading-snug">Estadísticas y Reportes</h3>
+              <p class="font-body text-sm text-[#E8F0FE] leading-relaxed">
+                Consulta gráficos y métricas claras sobre el comportamiento de tus visitantes para tomar decisiones comerciales informadas.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 06 — SITIO WEB + ESTRATEGIA COMERCIAL (BLANCO #FFFFFF) -->
+      
+
+      <!-- BLOQUE 07 — NUESTRO PROCESO (BLANCO #FFFFFF) -->
+      <section class="bg-[#FFFFFF] text-light-on-surface py-16 md:py-24">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-10 md:gap-12">
+          <div class="max-w-3xl mx-auto text-center flex flex-col gap-3">
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-[#134487] tracking-tight text-balance">
+              Así desarrollamos tu sitio web
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-slate-600 leading-relaxed text-pretty max-w-2xl mx-auto">
+              Te guiamos paso a paso, desde la idea inicial hasta la publicación final, con una metodología eficiente que garantiza resultados profesionales y a tiempo.
+            </p>
+          </div>
+
+          <!-- Barra de pestañas de 4 etapas -->
+          <div class="max-w-5xl mx-auto w-full bg-[#F1F5F9] border border-slate-200 rounded-2xl md:rounded-full p-1.5 flex flex-col md:flex-row md:items-center md:justify-between gap-1.5" role="tablist" aria-label="Etapas del proceso de desarrollo web">
+            <button type="button" role="tab" aria-selected="true" data-process-tab="0" class="process-tab flex items-center justify-center gap-2.5 px-5 py-3 rounded-xl md:rounded-full font-headline text-sm font-bold transition-colors duration-state-change bg-[#134487] text-white shadow-sm cursor-pointer">
+              <span class="process-badge w-6 h-6 rounded-full text-xs font-bold flex items-center justify-center shrink-0 bg-[#42AA34] text-[#0B2C5C] tabular-nums">01</span>
+              <span>Diagnóstico y planificación</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-process-tab="1" class="process-tab flex items-center justify-center gap-2.5 px-5 py-3 rounded-xl md:rounded-full font-headline text-sm font-bold transition-colors duration-state-change text-slate-700 hover:bg-white/70 cursor-pointer">
+              <span class="process-badge w-6 h-6 rounded-full text-xs font-bold flex items-center justify-center shrink-0 bg-[#42AA34]/15 text-[#134487] tabular-nums">02</span>
+              <span>Diseño y desarrollo</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-process-tab="2" class="process-tab flex items-center justify-center gap-2.5 px-5 py-3 rounded-xl md:rounded-full font-headline text-sm font-bold transition-colors duration-state-change text-slate-700 hover:bg-white/70 cursor-pointer">
+              <span class="process-badge w-6 h-6 rounded-full text-xs font-bold flex items-center justify-center shrink-0 bg-[#42AA34]/15 text-[#134487] tabular-nums">03</span>
+              <span>Revisión y ajustes</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-process-tab="3" class="process-tab flex items-center justify-center gap-2.5 px-5 py-3 rounded-xl md:rounded-full font-headline text-sm font-bold transition-colors duration-state-change text-slate-700 hover:bg-white/70 cursor-pointer">
+              <span class="process-badge w-6 h-6 rounded-full text-xs font-bold flex items-center justify-center shrink-0 bg-[#42AA34]/15 text-[#134487] tabular-nums">04</span>
+              <span>Publicación y entrega</span>
+            </button>
+          </div>
+
+          <!-- Panel de detalle de la etapa activa -->
+          <div class="max-w-5xl mx-auto w-full grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center pt-2">
+            <div class="md:col-span-7 relative">
+              <div class="rounded-2xl overflow-hidden shadow-md aspect-[16/10] bg-slate-100 border border-slate-200">
+                <img id="process-step-img" src="images/image_9.png" alt="Reunión de planificación y diagnóstico de un proyecto web" class="w-full h-full object-cover">
+              </div>
+              <div class="absolute -bottom-5 -right-2 md:-right-5 w-16 h-16 md:w-20 md:h-20 rounded-full bg-[#42AA34] text-white shadow-lg ring-4 ring-white flex items-center justify-center">
+                <span id="process-step-icon" class="material-symbols-outlined text-3xl md:text-4xl" aria-hidden="true">assignment</span>
+              </div>
+            </div>
+
+            <div class="md:col-span-5 flex flex-col gap-4 md:pl-2 pt-3 md:pt-0">
+              <h3 id="process-step-title" class="font-headline text-2xl md:text-3xl font-bold text-[#134487] tracking-tight text-balance">
+                Conocemos tu empresa.
+              </h3>
+              <p id="process-step-desc" class="font-body text-body-md text-slate-600 leading-relaxed text-pretty">
+                Conversamos contigo para comprender tu empresa, sus servicios, objetivos comerciales y necesidades digitales.
+              </p>
+              <ul id="process-step-activities" class="flex flex-col gap-2.5 pt-3 border-t border-slate-200 font-body text-sm md:text-base text-slate-800">
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                  <span>Diagnóstico inicial</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                  <span>Definición de objetivos</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                  <span>Planificación de estructura</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 08 — PREGUNTAS FRECUENTES (BLANCO #FFFFFF) -->
+      <section class="bg-[#FFFFFF] text-light-on-surface py-16 md:py-24 border-t border-slate-200">
+        <div class="max-w-4xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-10">
+          <div class="text-center">
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-[#134487] tracking-tight">
+              Preguntas frecuentes.
+            </h2>
+          </div>
+
+          <div class="flex flex-col divide-y divide-slate-200 border-t border-b border-slate-200">
+            <details class="group py-5" open>
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-headline-sm text-[#134487]">
+                <span>¿Cómo se define la inversión y los precios del sitio web?</span>
+                <span class="material-symbols-outlined text-[#42AA34] transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-slate-600 leading-relaxed">
+                Cada proyecto se cotiza según el tipo de sitio web (corporativo, comercial o institucional), la cantidad de secciones, los contenidos requeridos y las integraciones que necesite tu empresa. Tras conocer tus requerimientos preparamos una propuesta clara y detallada.
+              </p>
+            </details>
+
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-headline-sm text-[#134487]">
+                <span>¿Cuál es el tiempo estimado de desarrollo?</span>
+                <span class="material-symbols-outlined text-[#42AA34] transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-slate-600 leading-relaxed">
+                El plazo depende del alcance del sitio y de la entrega oportuna de información por parte de tu empresa. Desde la etapa de planificación definimos un cronograma claro por fases hasta la publicación.
+              </p>
+            </details>
+
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-headline-sm text-[#134487]">
+                <span>¿Qué sucede con el dominio y el hosting?</span>
+                <span class="material-symbols-outlined text-[#42AA34] transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-slate-600 leading-relaxed">
+                Te asesoramos en la elección y configuración de tu dominio propio y servicio de hosting para que tu empresa mantenga la titularidad y el control técnico de su espacio digital.
+              </p>
+            </details>
+
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-headline-sm text-[#134487]">
+                <span>¿El sitio web se adapta correctamente a celulares y tablets?</span>
+                <span class="material-symbols-outlined text-[#42AA34] transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-slate-600 leading-relaxed">
+                Sí. Todos nuestros desarrollos son completamente responsive, optimizados para ofrecer una lectura clara y botones de contacto accesibles en computadoras, tablets y teléfonos móviles.
+              </p>
+            </details>
+
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-headline-sm text-[#134487]">
+                <span>¿Puedo actualizar los contenidos más adelante?</span>
+                <span class="material-symbols-outlined text-[#42AA34] transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-slate-600 leading-relaxed">
+                Sí. Estructuramos el sitio para que puedas actualizar textos, servicios, imágenes e información comercial de forma ordenada o contar con nuestro soporte cuando lo requieras.
+              </p>
+            </details>
+
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-headline-sm text-[#134487]">
+                <span>¿Incluye integración con WhatsApp?</span>
+                <span class="material-symbols-outlined text-[#42AA34] transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-slate-600 leading-relaxed">
+                Sí, podemos incorporar enlaces y botones estratégicos hacia WhatsApp. Las automatizaciones avanzadas o agentes de atención se configuran de manera opcional según el plan o servicio comercial que elijas.
+              </p>
+            </details>
+
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-headline-sm text-[#134487]">
+                <span>¿Puedo conectar mi sitio web con campañas de publicidad digital?</span>
+                <span class="material-symbols-outlined text-[#42AA34] transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-slate-600 leading-relaxed">
+                Por supuesto. Diseñamos el sitio web para que reciba tráfico de tus redes sociales y campañas de publicidad digital, permitiendo medir conversiones y mejorar el proceso de captación comercial.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 08B — PLANES Y PRECIOS (BLANCO #FFFFFF) -->
+      <section id="planes" class="bg-[#FFFFFF] text-light-on-surface py-16 md:py-24 border-t border-slate-200 scroll-mt-10">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12">
+          <div class="text-center">
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-[#134487] tracking-tight">
+              Planes y precios
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+            <!-- Plan Express -->
+            <article class="rounded-2xl border border-slate-200 bg-white p-7 md:p-8 shadow-sm flex flex-col gap-6">
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-xl font-bold text-[#134487]">Plan Express</h3>
+                <p class="font-body text-sm text-slate-600">Landing Page Profesional</p>
+              </div>
+
+              <div class="flex items-baseline gap-1 text-[#134487]">
+                <span class="font-headline text-lg font-bold">S/</span>
+                <span class="font-display text-4xl font-extrabold tracking-tight">600</span>
+              </div>
+
+              <ul class="flex flex-col gap-2.5 font-body text-sm text-slate-700">
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Reservas hoy con el 50% · el saldo se cancela a la entrega</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Dominio .com</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Alojamiento Web</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Certificado SSL</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>100% Autoadministrable</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Página única (OnePage)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Diseño moderno y profesional</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Optimizado para PCs, Laptops, Tablets y Smartphones</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Galería de Fotos y Videos</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Formulario de contacto</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Botón de contacto directo</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Enlaces a redes sociales</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Mapa de ubicación de Google</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Velocidad optimizada</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Optimización básica en SEO</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Capacitación incluida</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Garantía de 6 meses</span>
+                </li>
+              </ul>
+
+              <a href="#cierre-comercial" class="mt-2 w-full inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-[#134487] text-white font-label text-label-lg font-bold tracking-wide hover:bg-[#0B2C5C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-state-change">
+                Reservar mi proyecto
+              </a>
+            </article>
+
+            <!-- Plan Empresa -->
+            <article class="rounded-2xl border border-slate-200 bg-white p-7 md:p-8 shadow-sm flex flex-col gap-6">
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-xl font-bold text-[#134487]">Plan Empresa</h3>
+                <p class="font-body text-sm text-slate-600">Hasta 7 Secciones + Blog</p>
+              </div>
+
+              <div class="flex items-baseline gap-1 text-[#134487]">
+                <span class="font-headline text-lg font-bold">S/</span>
+                <span class="font-display text-4xl font-extrabold tracking-tight">1200</span>
+              </div>
+
+              <ul class="flex flex-col gap-2.5 font-body text-sm text-slate-700">
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Reservas hoy con el 50% · el saldo se cancela a la entrega</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Dominio .com</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Alojamiento Web</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Certificado SSL</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>100% Autoadministrable</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Hasta 7 secciones informativas</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Blog</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Diseño moderno y profesional</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Optimizado para PCs, Laptops, Tablets y Smartphones</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Galería de Fotos y Videos</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Formulario de consultas avanzado</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Botón de contacto directo</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Enlaces a redes sociales</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Mapa de ubicación de Google</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Velocidad optimizada</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Optimización básica en SEO</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Capacitación incluida</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Garantía de 6 meses</span>
+                </li>
+              </ul>
+
+              <a href="#cierre-comercial" class="mt-2 w-full inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-[#134487] text-white font-label text-label-lg font-bold tracking-wide hover:bg-[#0B2C5C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-state-change">
+                Reservar mi proyecto
+              </a>
+            </article>
+
+            <!-- Plan Personalizado -->
+            <article class="rounded-2xl border border-slate-200 bg-white p-7 md:p-8 shadow-sm flex flex-col gap-6">
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-xl font-bold text-[#134487]">Plan Personalizado</h3>
+                <p class="font-body text-sm text-slate-600">Proyecto web a medida</p>
+              </div>
+
+              <div class="flex items-baseline text-[#2D7E21]">
+                <span class="font-display text-3xl font-extrabold tracking-tight">¡COTIZA!</span>
+              </div>
+
+              <ul class="flex flex-col gap-2.5 font-body text-sm text-slate-700">
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Dominio .com, Alojamiento Web y Certificado SSL si lo requieres</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Diseño 100% personalizado a tu marca</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Estructura adaptada a tus objetivos</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Integraciones especiales (APIs, CRM, sistemas externos)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Elementos premium y animaciones avanzadas</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Formularios y funciones específicas</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Integración de multimedia</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Google Maps u otras integraciones</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Velocidad optimizada</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Optimización Avanzada en SEO</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Acompañamiento técnico completo</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Garantía según el tipo de proyecto</span>
+                </li>
+              </ul>
+
+              <a href="#cierre-comercial" class="mt-2 w-full inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-[#134487] text-white font-label text-label-lg font-bold tracking-wide hover:bg-[#0B2C5C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-state-change">
+                Agendar reunión
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 09 — CIERRE COMERCIAL (AZUL CORPORATIVO #134487) -->
+      <section id="cierre-comercial" class="bg-[#134487] text-white py-16 md:py-24 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            <!-- Columna izquierda: Título y llamado a llenar el formulario -->
+            <div class="lg:col-span-5 flex flex-col gap-5">
+              <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-white tracking-tight text-balance">
+                Tu próximo paso para crecer comienza con una mejor presencia digital.
+              </h2>
+              <p class="font-body text-body-md md:text-body-lg text-[#EAF1FF] leading-relaxed text-pretty">
+                Llena el formulario  y  un asesor te contactara  para orientarte sobre qué tipo de sitio web es ideal para tu negocio.
+              </p>
+            </div>
+
+            <!-- Columna derecha: Formulario de contacto -->
+            <div class="lg:col-span-7">
+              <div class="rounded-2xl bg-white text-light-on-surface p-6 sm:p-8 shadow-2xl border border-slate-200">
+                <form id="sitios-web-form" class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div class="flex flex-col gap-1.5">
+                    <label for="nombre" class="font-label text-label-sm font-semibold text-[#134487]">Nombre</label>
+                    <input id="nombre" name="nombre" type="text" required placeholder="Tu nombre completo" class="rounded-lg border-slate-300 text-body-md focus:border-[#134487] focus:ring-[#134487]">
+                  </div>
+
+                  <div class="flex flex-col gap-1.5">
+                    <label for="empresa" class="font-label text-label-sm font-semibold text-[#134487]">Empresa</label>
+                    <input id="empresa" name="empresa" type="text" required placeholder="Nombre de tu empresa" class="rounded-lg border-slate-300 text-body-md focus:border-[#134487] focus:ring-[#134487]">
+                  </div>
+
+                  <div class="flex flex-col gap-1.5">
+                    <label for="tipo-sitio" class="font-label text-label-sm font-semibold text-[#134487]">Tipo de sitio web</label>
+                    <select id="tipo-sitio" name="tipo-sitio" required class="rounded-lg border-slate-300 text-body-md focus:border-[#134487] focus:ring-[#134487]">
+                      <option value>Selecciona una opción</option>
+                      <option value="corporativa">Web corporativa</option>
+                      <option value="landing">Landing Pages y páginas de venta</option>
+                      <option value="institucional">Web institucional</option>
+                      <option value="orientacion">Aún no estoy seguro, necesito orientación</option>
+                    </select>
+                  </div>
+
+                  <div class="flex flex-col gap-1.5">
+                    <label for="whatsapp" class="font-label text-label-sm font-semibold text-[#134487]">WhatsApp</label>
+                    <input id="whatsapp" name="whatsapp" type="tel" required placeholder="+51 900 000 000" class="rounded-lg border-slate-300 text-body-md focus:border-[#134487] focus:ring-[#134487]">
+                  </div>
+
+                  <div class="sm:col-span-2 flex flex-col gap-1.5">
+                    <label for="descripcion" class="font-label text-label-sm font-semibold text-[#134487]">Descripción del proyecto</label>
+                    <textarea id="descripcion" name="descripcion" rows="3" required placeholder="Cuéntanos brevemente sobre tus servicios y lo que buscas lograr con tu sitio web" class="rounded-lg border-slate-300 text-body-md focus:border-[#134487] focus:ring-[#134487]"></textarea>
+                  </div>
+
+                  <div class="sm:col-span-2 pt-1">
+                    <button type="submit" class="w-full inline-flex items-center justify-center px-8 py-4 rounded-lg bg-[#42AA34] text-[#0B2C5C] font-label text-label-lg font-bold tracking-wide hover:bg-[#134487] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-state-change shadow-md cursor-pointer">
+                      Quiero agendar una reunión
+                    </button>
+                  </div>
+
+                  <div id="form-feedback" class="sm:col-span-2 hidden rounded-lg bg-verde-suave border border-[#42AA34] p-4 flex items-start gap-2.5 text-[#0B2C5C] font-body text-body-sm" role="status" aria-live="polite">
+                    <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0" aria-hidden="true">check_circle</span>
+                    <span>¡Gracias por contactarnos! Hemos recibido tus datos y un asesor de Expándete Más se contactará contigo pronto.</span>
+                  </div>
+                </form>
+              </div>
+              <div id="sitios-form-toast" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 max-w-sm bg-[#0B2C5C] text-white px-5 py-4 rounded-lg shadow-2xl border border-[#42AA34]">
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-xl text-[#6CD45B] shrink-0" aria-hidden="true">check_circle</span>
+                  <p class="font-body text-sm leading-snug">¡Gracias por contactarnos! Un asesor de Expándete Más se contactará contigo pronto.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER OFICIAL -->
+    <footer id="contacto-footer" class="w-full bg-azul-profundo text-white border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-16">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-10 border-b border-white/15">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <a href="../descubre-oficial/DescubreOficial.html" class="flex items-center gap-gutter-sm w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verde-acento rounded">
+              <img src="images/image_1.png" alt="Logotipo Expándete Más" class="w-10 h-10 rounded object-cover">
+            </a>
+            <p class="font-headline text-body-md font-bold text-white">
+              Generamos crecimiento empresarial.
+            </p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-white/85 text-pretty max-w-sm">
+              Marketing, gestión empresarial, capacitación y tecnología para acompañar a emprendedores y empresas en cada etapa de su desarrollo.
+            </p>
+          </div>
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              SERVICIOS
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="../agenda-rentable/AgendaRentable.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Agenda Rentable</a></li>
+              <li><a href="../ventas-whatsapp/VentasWhatsapp.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Impulso Comercial</a></li>
+              <li><a href="#top" class="font-body text-body-sm text-verde-acento font-semibold hover:text-white transition-colors duration-state-change">Sitios Web</a></li>
+              <li><a href="../tiendas-en-linea/TiendasEnLinea.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Tiendas en Línea</a></li>
+              <li><a href="../crea/Crea.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">CREA — Gestión Empresarial</a></li>
+              <li><a href="../afina/Afina.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">AFINA — Capacitación</a></li>
+              <li><a href="../descubre-oficial/DescubreOficial.html#servicios-tecnologia" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Soluciones Tecnológicas</a></li>
+            </ul>
+          </div>
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              COMUNIDAD Y RECURSOS
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="../descubre-oficial/DescubreOficial.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Descubre</a></li>
+              <li><a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Gimnasio Empresarial</a></li>
+              <li><a href="../recursos-gratis/RecursosGratis.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Recursos Gratis</a></li>
+              <li><a href="../descubre-oficial/DescubreOficial.html#club" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Club Expándete Más</a></li>
+            </ul>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              CONTACTO
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="mailto:contacto@expandetemas.com" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">contacto@expandetemas.com</a></li>
+              <li class="font-body text-body-sm text-white/90">Teléfono: Por definir</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-white/80">
+            © Expándete Más. Todos los derechos reservados.
+          </p>
+          <a href="#top" class="font-body text-body-sm text-white/80 hover:text-verde-acento transition-colors duration-state-change">
+            Volver arriba ↑
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="aa9a2e9ef5ad625f===../../images/sitios_etapa1_diagnostico.jpg|||0477d0064ece2820===../../images/sitios_etapa2_diseno.jpg|||7eb290cfd46db26a===../../images/sitios_etapa3_revision.jpg|||b0fe8f903a94afbb===../../images/sitios_etapa4_publicacion.jpg">
+    (function () {
+      var form = document.getElementById('sitios-web-form');
+      var feedback = document.getElementById('form-feedback');
+      var toast = document.getElementById('sitios-form-toast');
+      if (form && feedback) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          feedback.classList.remove('hidden');
+          if (toast) {
+            toast.classList.remove('hidden');
+            clearTimeout(window.__sitiosToastTimer);
+            window.__sitiosToastTimer = setTimeout(function () {
+              toast.classList.add('hidden');
+            }, 5000);
+          }
+          form.reset();
+        });
+      }
+
+      var processSteps = [
+        {
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrCLWhhUBZhOukqGbFQ7mgdoxX8RZJVYHfC4YeNkfOAQx-_b02ecA7HN2D9kUKvU6puA1KZXqaKhAG5Yw0QV1hvi4auR-DC95g9ivgS479MoHp3siKULJtwSusky6p15FExP04_dHEBX_cBHcD2YH2_G1t5rWfPjraVNXfrgUg_OpE8piDTHM2uvVTDMB4EFFBK3vp2Q7u__wL7xulB4NmiEQ4-QfrOnVJ3PkDQsp7APkKNzzWJmRGi80HydvxMJBxCW74qY',
+          alt: 'Reunión de planificación y diagnóstico de un proyecto web',
+          icon: 'assignment',
+          title: 'Conocemos tu empresa.',
+          desc: 'Conversamos contigo para comprender tu empresa, sus servicios, objetivos comerciales y necesidades digitales.',
+          activities: [
+            'Diagnóstico inicial',
+            'Definición de objetivos',
+            'Planificación de estructura'
+          ]
+        },
+        {
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrDTR6erdo2hTr94u09Fh7jN19atqYlmCS5OtxAOu_10GHFNEMkntHPiWzhvUIdDBjtLJ3FpcnSld61gu9ijCumKO-lrpO2O0HOdHo5KA0rvaJ1OJBiJWp0L9oaeskUXNPnapiUlXEJBVnhT45e8zo1U9IBCcVObgqPPOTm3gbOTXOEgw9M0p3tLlRlCfy37hSL9E1Y1qMzS1itY-Sdu6Uu4lzySGQJSfAPKdlTEXpEVNIOrFSf1VCAW_m1RkEAJQw',
+          alt: 'Diseñador trabajando en una interfaz web profesional',
+          icon: 'design_services',
+          title: 'Damos forma a tu sitio web.',
+          desc: 'Transformamos la planificación en una experiencia digital profesional, alineada con tu marca y las necesidades de tus clientes.',
+          activities: [
+            'Diseño visual',
+            'Desarrollo web',
+            'Integración de funcionalidades'
+          ]
+        },
+        {
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrAyaaREuqvcltDX6W_ExKhvxXpHiopilSy9oGtdksOUqxN7UBiENxHL6CzsV9P92d4lcZDbTjkQ7bZCD2e4HBR15yS6A586inn7s3dSJDL2FBaW5jeZ1OFDi8PYXeIFGe61njgcQL5tSFt0L1S2GYaBciCamxAel6wtCGsrwLTs7FYpay9_Ud4jl1Jsm-e7CpYHSvA3FfenzwstixGfcTf6hlhYQj9ka5IQsj6Pc6QBBowbZMr5TcoK1aAEiEsuGLfj',
+          alt: 'Profesional comprobando un sitio web en diferentes dispositivos',
+          icon: 'devices',
+          title: 'Revisamos cada detalle.',
+          desc: 'Evaluamos contigo el diseño, contenido y funcionamiento del sitio web antes de su publicación.',
+          activities: [
+            'Revisión visual',
+            'Pruebas funcionales',
+            'Ajustes finales'
+          ]
+        },
+        {
+          img: 'https://lh3.googleusercontent.com/aida/ALJJyrB8gPt0pkNSz16kRZqzpz0_6Y8aVpe7mC8gAUmIdRQ6J8QEpms2nL_mzxgvjMTlPGAaAWTo14GoXQy7E_yYBTRCV3BF0PsLwi1DjoT1nPmluv0VGhRybq1HORyILBE0iHz6FHIwoCqxRk0vTmhbEGge8ZyegRRl2kxFJc075Gmt2gfUyDY6DSuWE6zNidXPcQ1JR9NKWUjCk3C1CBDrGMV-Lzcleqp5G6-qwdQtY8nz9LU67nphj35w_0mMJLaGnmWi7yg',
+          alt: 'Sitio web terminado y visualizado en una computadora',
+          icon: 'rocket_launch',
+          title: 'Tu sitio web entra en funcionamiento.',
+          desc: 'Realizamos la configuración final y publicamos tu sitio web, verificando su correcta visualización y funcionamiento.',
+          activities: [
+            'Configuración',
+            'Publicación',
+            'Entrega'
+          ]
+        }
+      ];
+
+      var tabs = document.querySelectorAll('.process-tab');
+      var stepImg = document.getElementById('process-step-img');
+      var stepIcon = document.getElementById('process-step-icon');
+      var stepTitle = document.getElementById('process-step-title');
+      var stepDesc = document.getElementById('process-step-desc');
+      var stepActivities = document.getElementById('process-step-activities');
+
+      if (tabs.length && stepImg && stepIcon && stepTitle && stepDesc && stepActivities) {
+        tabs.forEach(function (tab) {
+          tab.addEventListener('click', function () {
+            var idx = parseInt(tab.getAttribute('data-process-tab'), 10);
+            var data = processSteps[idx];
+            if (!data) return;
+
+            tabs.forEach(function (t) {
+              var badge = t.querySelector('.process-badge');
+              t.setAttribute('aria-selected', 'false');
+              t.classList.remove('bg-[#134487]', 'text-white', 'shadow-sm');
+              t.classList.add('text-slate-700', 'hover:bg-white/70');
+              if (badge) {
+                badge.classList.remove('bg-[#42AA34]', 'text-[#0B2C5C]');
+                badge.classList.add('bg-[#42AA34]/15', 'text-[#134487]');
+              }
+            });
+
+            var activeBadge = tab.querySelector('.process-badge');
+            tab.setAttribute('aria-selected', 'true');
+            tab.classList.add('bg-[#134487]', 'text-white', 'shadow-sm');
+            tab.classList.remove('text-slate-700', 'hover:bg-white/70');
+            if (activeBadge) {
+              activeBadge.classList.add('bg-[#42AA34]', 'text-[#0B2C5C]');
+              activeBadge.classList.remove('bg-[#42AA34]/15', 'text-[#134487]');
+            }
+
+            stepImg.src = data.img;
+            stepImg.alt = data.alt;
+            stepIcon.textContent = data.icon;
+            stepTitle.textContent = data.title;
+            stepDesc.textContent = data.desc;
+
+            stepActivities.textContent = '';
+            data.activities.forEach(function (act) {
+              var li = document.createElement('li');
+              li.className = 'flex items-center gap-2.5';
+
+              var iconSpan = document.createElement('span');
+              iconSpan.className = 'material-symbols-outlined text-xl text-[#42AA34] shrink-0';
+              iconSpan.style.fontVariationSettings = "'FILL' 1";
+              iconSpan.setAttribute('aria-hidden', 'true');
+              iconSpan.textContent = 'check_circle';
+
+              var textSpan = document.createElement('span');
+              textSpan.textContent = act;
+
+              li.appendChild(iconSpan);
+              li.appendChild(textSpan);
+              stepActivities.appendChild(li);
+            });
+          });
+        });
+      }
+
+      var mBtn = document.getElementById('mobile-menu-btn');
+      var mMenu = document.getElementById('mobile-menu');
+      if (mBtn && mMenu) {
+        mBtn.addEventListener('click', function () {
+          var isExp = mBtn.getAttribute('aria-expanded') === 'true';
+          mBtn.setAttribute('aria-expanded', String(!isExp));
+          mMenu.classList.toggle('hidden');
+        });
+        mMenu.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mBtn.setAttribute('aria-expanded', 'false');
+            mMenu.classList.add('hidden');
+          });
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

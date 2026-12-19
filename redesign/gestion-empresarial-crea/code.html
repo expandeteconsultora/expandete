@@ -1,0 +1,1028 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CREA – Construyendo empresas autónomas y escalables | Expándete Más</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'azul-principal': '#134387',
+        'azul-profundo': '#0B2C5C',
+        'verde-acento': '#43AA33',
+        'on-verde-acento': '#012200',
+        'verde-texto': '#056E00',
+        'verde-suave': '#F7FFEE',
+        'azul-suave': '#EDF0FF',
+        'azul-borde': '#D8E2FF',
+        'light-primary': '#134387',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EDF0FF',
+        'light-on-primary-container': '#0B2C5C',
+        'light-secondary': '#0B2C5C',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-low': '#FEFBFF',
+        'light-surface-container': '#F1F0F7',
+        'light-surface-container-high': '#E2E2E8',
+        'light-on-surface': '#1A1B20',
+        'light-on-surface-variant': '#45474C',
+        'light-outline': '#76777C',
+        'light-outline-variant': '#DFE2EE',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'hover-card': '220ms',
+        'state-change': '200ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'hover-card': '0ms',
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'hover-card': 'cubic-bezier(0.2, 0, 0, 1)',
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Sora:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    @keyframes creaMarquee {
+      0% {
+        transform: translate3d(0, 0, 0);
+      }
+      100% {
+        transform: translate3d(-50%, 0, 0);
+      }
+    }
+
+    .crea-marquee-track {
+      display: flex;
+      width: max-content;
+      animation: creaMarquee 26s linear infinite;
+      will-change: transform;
+    }
+
+    .crea-marquee-track-slow {
+      display: flex;
+      width: max-content;
+      animation: creaMarquee 36s linear infinite;
+      will-change: transform;
+    }
+
+    .crea-marquee-wrapper:hover .crea-marquee-track,
+    .crea-marquee-wrapper:focus-within .crea-marquee-track,
+    .crea-marquee-wrapper:hover .crea-marquee-track-slow,
+    .crea-marquee-wrapper:focus-within .crea-marquee-track-slow {
+      animation-play-state: paused;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .crea-marquee-track,
+      .crea-marquee-track-slow {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body id="top" class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- HEADER OFICIAL -->
+    <header class="sticky top-0 z-50 w-full bg-light-surface/95 backdrop-blur-sm border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-6 h-20 flex items-center justify-between gap-6">
+        <a href="../descubre-oficial/DescubreOficial.html#portada" aria-label="Volver a Descubre" title="Volver a Descubre" class="flex items-center shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal rounded">
+          <img src="images/image_1.png" alt="Expándete Más" class="h-11 w-auto object-contain">
+        </a>
+        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-7">
+          <a href="../descubre-oficial/DescubreOficial.html#portada" class="font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal transition-colors duration-state-change whitespace-nowrap pb-1">
+            DESCUBRE
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#servicios" class="font-label text-label-sm tracking-wider text-azul-principal font-semibold border-b-2 border-verde-acento pb-1 whitespace-nowrap">
+            SERVICIOS
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#club" class="font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal transition-colors duration-state-change whitespace-nowrap pb-1">
+            CLUB EXPÁNDETE MÁS
+          </a>
+          <a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal transition-colors duration-state-change whitespace-nowrap pb-1">
+            EL GIMNASIO EMPRESARIAL
+          </a>
+          <a href="../recursos-gratis/RecursosGratis.html" class="font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal transition-colors duration-state-change whitespace-nowrap pb-1">
+            RECURSOS DIGITALES
+          </a>
+        </nav>
+        <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú de navegación" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-light-outline-variant text-azul-principal hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span id="mobile-menu-icon" class="material-symbols-outlined text-2xl" aria-hidden="true">menu</span>
+        </button>
+      </div>
+      <nav id="mobile-menu" aria-label="Menú móvil" class="hidden lg:hidden bg-light-surface border-t border-light-outline-variant px-6 py-4">
+        <div class="flex flex-col gap-3">
+          <a href="../descubre-oficial/DescubreOficial.html#portada" class="mobile-nav-link font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal py-2 border-b border-light-outline-variant/60">
+            DESCUBRE
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#servicios" class="mobile-nav-link font-label text-label-sm tracking-wider text-azul-principal font-semibold py-2 border-b border-light-outline-variant/60">
+            SERVICIOS
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#club" class="mobile-nav-link font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal py-2 border-b border-light-outline-variant/60">
+            CLUB EXPÁNDETE MÁS
+          </a>
+          <a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="mobile-nav-link font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal py-2 border-b border-light-outline-variant/60">
+            EL GIMNASIO EMPRESARIAL
+          </a>
+          <a href="../recursos-gratis/RecursosGratis.html" class="mobile-nav-link font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal py-2">
+            RECURSOS DIGITALES
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- SECCIÓN 1. HERO — PRESENTACIÓN DE CREA -->
+      <section class="bg-azul-principal text-light-on-primary py-16 md:py-20 lg:py-24 overflow-hidden" style="background: linear-gradient(135deg, #134387 0%, #0B2C5C 100%);">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+            <!-- Columna Izquierda: Titular de gran escala + mensaje secundario + CTA -->
+            <div class="lg:col-span-6 flex flex-col gap-7">
+              <h1 data-design-text-token="display-lg" class="font-display text-[32px] leading-[1.12] md:text-[40px] lg:text-[46px] lg:leading-[1.1] font-bold text-light-on-primary tracking-tight text-balance">
+                El <span class="text-verde-acento">crecimiento</span> de tu empresa comienza con una mejor dirección.
+              </h1>
+
+              <p class="font-body text-xl md:text-2xl leading-snug text-white/95 text-pretty max-w-xl">
+                <span class="font-display font-bold text-white mr-1">Te atreves a</span><span class="font-display font-bold text-verde-acento uppercase tracking-wide mr-1">CREAR</span> una empresa organizada, rentable y autónoma.
+              </p>
+
+              <div class="pt-2 flex justify-center">
+                <a href="#formulario-crea" data-design-component="button-primary" class="inline-flex items-center justify-center rounded-sm bg-verde-acento text-light-on-primary px-10 py-4 font-label text-base md:text-lg font-bold uppercase tracking-wider shadow-lg transition-colors duration-state-change hover:bg-light-surface hover:text-azul-profundo focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-verde-acento">
+                  QUIERO CREARLA
+                </a>
+              </div>
+            </div>
+
+            <!-- Columna Derecha: Gráfico de crecimiento empresarial -->
+            <div class="lg:col-span-6 flex items-center justify-center">
+              <div class="relative w-full max-w-2xl lg:max-w-full mx-auto overflow-hidden rounded-sm">
+                <img src="images/image_2.png" alt="Crecimiento empresarial escalable representado por torres corporativas y curva ascendente" class="block w-full h-auto max-w-full object-contain">
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 1 DEBAJO DEL HERO: PROBLEMAS -->
+      <section class="bg-light-surface text-light-on-surface py-16 md:py-24 lg:py-28">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+          <!-- Titular + cinco situaciones integradas como afirmaciones editoriales con separaciones finas -->
+          <div class="lg:col-span-6 flex flex-col gap-7">
+            <h2 class="font-display text-[28px] leading-[1.12] md:text-[36px] lg:text-[40px] lg:leading-[1.08] font-bold text-azul-profundo tracking-tight text-balance">
+              Tu empresa está creciendo.
+              <span class="block mt-2 text-azul-principal">¿Tu gestión está preparada para sostener ese crecimiento?</span>
+            </h2>
+
+            <div class="divide-y divide-slate-200 border-t border-b border-slate-200">
+              <p class="py-4 font-body text-lg md:text-[20px] lg:text-[22px] leading-snug font-medium text-azul-profundo">
+                Las decisiones importantes siguen dependiendo de mí.
+              </p>
+              <p class="py-4 font-body text-lg md:text-[20px] lg:text-[22px] leading-snug font-medium text-azul-profundo">
+                Trabajo y vendo, pero mi empresa no es suficientemente rentable para crecer.
+              </p>
+              <p class="py-4 font-body text-lg md:text-[20px] lg:text-[22px] leading-snug font-medium text-azul-profundo">
+                Invierto en marketing y publicidad, pero no sé si estoy teniendo resultados.
+              </p>
+              <p class="py-4 font-body text-lg md:text-[20px] lg:text-[22px] leading-snug font-medium text-azul-profundo">
+                Mi equipo trabaja, pero siempre tengo que recordarle todo o hay muchas fallas.
+              </p>
+              <p class="py-4 font-body text-lg md:text-[20px] lg:text-[22px] leading-snug font-medium text-azul-profundo">
+                No sé cómo implementar tecnología e inteligencia artificial.
+              </p>
+            </div>
+          </div>
+
+          <!-- Imagen de crecimiento empresarial proporcionada por el usuario -->
+          <div class="lg:col-span-6">
+            <div class="w-full overflow-hidden">
+              <img src="images/image_3.png" alt="Escalera ascendente de bloques de madera con íconos de gestión empresarial, pieza de ajedrez en la cima y flecha verde de crecimiento en una oficina luminosa" class="block w-full h-auto max-w-full object-contain">
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ¿PARA QUIÉN ES CREA? (Bloque azul para alternar azul/blanco) -->
+      <section class="bg-azul-principal text-white py-section-sm lg:py-section-lg border-t border-azul-profundo/20">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
+
+          <div class="max-w-4xl mx-auto text-center flex flex-col items-center">
+            <span class="font-display text-2xl md:text-3xl lg:text-[34px] font-bold text-verde-acento uppercase tracking-widest">
+              ¿PARA QUIÉN ES CREA?
+            </span>
+          </div>
+
+          <div class="crea-marquee-wrapper relative overflow-hidden py-2">
+            <!-- Difuminado lateral para transición suave -->
+            <div class="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 sm:w-16 bg-gradient-to-r from-azul-principal to-transparent" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 sm:w-16 bg-gradient-to-l from-azul-principal to-transparent" aria-hidden="true"></div>
+
+            <div class="crea-marquee-track">
+              <!-- Conjunto principal -->
+              <div class="flex items-start gap-8 pr-8 shrink-0">
+                <article class="w-[300px] sm:w-[340px] lg:w-[370px] shrink-0 flex flex-col gap-gutter-md">
+                  <div class="overflow-hidden rounded-sm shadow-lg">
+                    <img src="images/image_4.png" alt="Equipo empresarial reunido frente a una pizarra planificando flujos de trabajo, objetivos y procesos de gestión" class="w-full aspect-[4/3] object-cover">
+                  </div>
+                  <div class="border-t border-white/25 pt-gutter-md">
+                    <h3 class="font-display text-xl md:text-2xl leading-snug font-bold text-white text-pretty">
+                      Empresas en crecimiento que necesitan ordenar su gestión.
+                    </h3>
+                  </div>
+                </article>
+
+                <article class="w-[300px] sm:w-[340px] lg:w-[370px] shrink-0 flex flex-col gap-gutter-md">
+                  <div class="overflow-hidden rounded-sm shadow-lg">
+                    <img src="images/image_5.png" alt="Empresario abrumado en su escritorio rodeado de documentos y reportes por concentrar demasiadas responsabilidades" class="w-full aspect-[4/3] object-cover">
+                  </div>
+                  <div class="border-t border-white/25 pt-gutter-md">
+                    <h3 class="font-display text-xl md:text-2xl leading-snug font-bold text-white text-pretty">
+                      Empresarios que concentran demasiadas responsabilidades.
+                    </h3>
+                  </div>
+                </article>
+
+                <article class="w-[300px] sm:w-[340px] lg:w-[370px] shrink-0 flex flex-col gap-gutter-md">
+                  <div class="overflow-hidden rounded-sm shadow-lg">
+                    <img src="images/image_6.png" alt="Mano sosteniendo un teléfono móvil rodeado de íconos digitales de procesos, automatización con inteligencia artificial y control de gestión" class="w-full aspect-[4/3] object-cover">
+                  </div>
+                  <div class="border-t border-white/25 pt-gutter-md">
+                    <h3 class="font-display text-xl md:text-2xl leading-snug font-bold text-white text-pretty">
+                      Empresas que buscan mayor control, productividad y autonomía.
+                    </h3>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Conjunto duplicado para bucle continuo sin cortes -->
+              <div class="flex items-start gap-8 pr-8 shrink-0" aria-hidden="true">
+                <article class="w-[300px] sm:w-[340px] lg:w-[370px] shrink-0 flex flex-col gap-gutter-md">
+                  <div class="overflow-hidden rounded-sm shadow-lg">
+                    <img src="images/image_4.png" alt class="w-full aspect-[4/3] object-cover">
+                  </div>
+                  <div class="border-t border-white/25 pt-gutter-md">
+                    <h3 class="font-display text-xl md:text-2xl leading-snug font-bold text-white text-pretty">
+                      Empresas en crecimiento que necesitan ordenar su gestión.
+                    </h3>
+                  </div>
+                </article>
+
+                <article class="w-[300px] sm:w-[340px] lg:w-[370px] shrink-0 flex flex-col gap-gutter-md">
+                  <div class="overflow-hidden rounded-sm shadow-lg">
+                    <img src="images/image_5.png" alt class="w-full aspect-[4/3] object-cover">
+                  </div>
+                  <div class="border-t border-white/25 pt-gutter-md">
+                    <h3 class="font-display text-xl md:text-2xl leading-snug font-bold text-white text-pretty">
+                      Empresarios que concentran demasiadas responsabilidades.
+                    </h3>
+                  </div>
+                </article>
+
+                <article class="w-[300px] sm:w-[340px] lg:w-[370px] shrink-0 flex flex-col gap-gutter-md">
+                  <div class="overflow-hidden rounded-sm shadow-lg">
+                    <img src="images/image_6.png" alt class="w-full aspect-[4/3] object-cover">
+                  </div>
+                  <div class="border-t border-white/25 pt-gutter-md">
+                    <h3 class="font-display text-xl md:text-2xl leading-snug font-bold text-white text-pretty">
+                      Empresas que buscan mayor control, productividad y autonomía.
+                    </h3>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 flex flex-col items-center gap-5 text-center">
+            <p class="font-display text-2xl md:text-3xl lg:text-[34px] leading-snug font-bold text-white text-balance">
+              ¿Es tu caso? <span class="text-verde-acento">Toma acción y cámbialo.</span>
+            </p>
+            <a href="#formulario-crea" data-design-component="button-primary" class="inline-flex items-center justify-center rounded-sm bg-white text-azul-profundo px-8 py-4 font-label text-base md:text-lg font-bold uppercase tracking-wider shadow-lg transition-colors duration-state-change hover:bg-verde-acento hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white text-center">
+              AGENDA TU REUNIÓN DE ENFOQUE GRATIS
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- TESTIMONIAL EN VIDEO -->
+      <section class="bg-light-surface text-light-on-surface py-16 md:py-24 lg:py-28 border-t border-slate-200">
+        <div class="max-w-5xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col items-center gap-10 lg:gap-12">
+
+          <div class="max-w-4xl mx-auto text-center">
+            <h2 class="font-display text-[30px] leading-tight md:text-[40px] lg:text-[44px] font-bold text-azul-profundo tracking-tight text-balance">
+              La transformación empresarial también se cuenta <span class="text-azul-principal">desde la experiencia</span>.
+            </h2>
+          </div>
+
+          <div class="w-full max-w-4xl">
+            <div class="relative aspect-video w-full overflow-hidden rounded-sm bg-azul-profundo shadow-2xl group">
+              <img src="images/image_7.png" alt="Testimonio en video de empresario peruano contando su experiencia con el método CREA" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.02]">
+              <div class="absolute inset-0 pointer-events-none" style="background: linear-gradient(180deg, rgba(11,44,92,0.12) 0%, rgba(11,44,92,0.45) 100%);" aria-hidden="true"></div>
+
+              <button type="button" data-destination="Video testimonial CREA" aria-label="Reproducir video testimonial de experiencia con CREA" class="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
+                <span class="w-20 h-20 md:w-24 md:h-24 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-2xl transition-transform duration-state-change group-hover:scale-110">
+                  <span class="material-symbols-outlined text-[42px] md:text-[48px] ml-1" aria-hidden="true">play_arrow</span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <div class="pt-2 flex justify-center">
+            <a href="#formulario-crea" data-design-component="button-primary" class="inline-flex items-center justify-center rounded-sm bg-azul-principal text-light-on-primary px-10 py-4 font-label text-base md:text-lg font-bold uppercase tracking-wider shadow-lg transition-colors duration-state-change hover:bg-azul-profundo hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-azul-principal text-center">
+              QUIERO AGENDAR REUNIÓN
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECCIÓN 2 DEBAJO DEL HERO: SOLUCIÓN CREA + LOS CINCO PILARES DE CREA (Unificados en una sola sección) -->
+      <section id="sistema-crea" class="relative bg-azul-profundo text-white py-16 md:py-24 lg:py-28 overflow-hidden scroll-mt-20">
+        <img src="images/image_8.png" alt="Equipo directivo peruano trabajando coordinadamente en una reunión de gestión empresarial" class="absolute inset-0 w-full h-full object-cover object-center opacity-20">
+        <div class="absolute inset-0" style="background: linear-gradient(120deg, rgba(11,44,92,0.94) 0%, rgba(19,67,135,0.86) 100%);" aria-hidden="true"></div>
+
+        <div class="relative max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12 lg:gap-14">
+          <div class="max-w-4xl mx-auto flex flex-col items-center text-center">
+            <h2 class="font-display text-[34px] leading-tight md:text-[44px] lg:text-[50px] font-bold text-white tracking-tight text-balance">
+              CREA conecta todo lo que tu empresa necesita para <span class="text-verde-acento">funcionar mejor</span>.
+            </h2>
+          </div>
+
+          <div class="crea-marquee-wrapper relative overflow-hidden py-2">
+            <!-- Difuminado lateral sutil -->
+            <div class="pointer-events-none absolute inset-y-0 left-0 z-10 w-8 sm:w-14 bg-gradient-to-r from-azul-profundo to-transparent" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute inset-y-0 right-0 z-10 w-8 sm:w-14 bg-gradient-to-l from-azul-principal to-transparent" aria-hidden="true"></div>
+
+            <div class="crea-marquee-track-slow">
+              <!-- Conjunto principal -->
+              <div class="flex items-stretch gap-5 pr-5 shrink-0">
+                <!-- 01. Dirección empresarial -->
+                <div class="w-[230px] sm:w-[250px] shrink-0 group relative overflow-hidden bg-azul-profundo border border-white/15 border-t-4 border-t-verde-acento min-h-[360px] md:min-h-[390px] flex flex-col items-center justify-center text-center px-6 py-12 shadow-xl">
+                  <img src="images/image_9.png" alt="Dirección empresarial: estrategia y liderazgo" class="absolute inset-0 w-full h-full object-cover object-center opacity-35 transition-transform duration-500 group-hover:scale-105">
+                  <div class="absolute inset-0 bg-azul-profundo/55" aria-hidden="true"></div>
+                  <div class="relative flex flex-col items-center gap-3.5">
+                    <span class="material-symbols-outlined text-[52px] text-white" style="font-variation-settings: &#39;wght&#39; 250;" aria-hidden="true">explore</span>
+                    <h3 class="font-display text-[22px] xl:text-[24px] font-bold text-white leading-snug min-h-[3.5rem] flex items-center justify-center">
+                      Dirección empresarial
+                    </h3>
+                    <p class="font-body text-base xl:text-[17px] text-white/90 leading-snug">
+                      Estrategia y liderazgo.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- 02. Gestión financiera -->
+                <div class="w-[230px] sm:w-[250px] shrink-0 group relative overflow-hidden bg-azul-profundo border border-white/15 border-t-4 border-t-verde-acento min-h-[360px] md:min-h-[390px] flex flex-col items-center justify-center text-center px-6 py-12 shadow-xl">
+                  <img src="images/image_10.png" alt="Gestión financiera: control y rentabilidad" class="absolute inset-0 w-full h-full object-cover object-center opacity-35 transition-transform duration-500 group-hover:scale-105">
+                  <div class="absolute inset-0 bg-azul-profundo/55" aria-hidden="true"></div>
+                  <div class="relative flex flex-col items-center gap-3.5">
+                    <span class="material-symbols-outlined text-[52px] text-white" style="font-variation-settings: &#39;wght&#39; 250;" aria-hidden="true">account_balance</span>
+                    <h3 class="font-display text-[22px] xl:text-[24px] font-bold text-white leading-snug min-h-[3.5rem] flex items-center justify-center">
+                      Gestión financiera
+                    </h3>
+                    <p class="font-body text-base xl:text-[17px] text-white/90 leading-snug">
+                      Control y rentabilidad.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- 03. Gestión comercial -->
+                <div class="w-[230px] sm:w-[250px] shrink-0 group relative overflow-hidden bg-azul-profundo border border-white/15 border-t-4 border-t-verde-acento min-h-[360px] md:min-h-[390px] flex flex-col items-center justify-center text-center px-6 py-12 shadow-xl">
+                  <img src="images/image_11.png" alt="Gestión comercial: marketing y ventas" class="absolute inset-0 w-full h-full object-cover object-center opacity-35 transition-transform duration-500 group-hover:scale-105">
+                  <div class="absolute inset-0 bg-azul-profundo/55" aria-hidden="true"></div>
+                  <div class="relative flex flex-col items-center gap-3.5">
+                    <span class="material-symbols-outlined text-[52px] text-white" style="font-variation-settings: &#39;wght&#39; 250;" aria-hidden="true">trending_up</span>
+                    <h3 class="font-display text-[22px] xl:text-[24px] font-bold text-white leading-snug min-h-[3.5rem] flex items-center justify-center">
+                      Gestión comercial
+                    </h3>
+                    <p class="font-body text-base xl:text-[17px] text-white/90 leading-snug">
+                      Marketing y ventas.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- 04. Gestión operativa -->
+                <div class="w-[230px] sm:w-[250px] shrink-0 group relative overflow-hidden bg-azul-profundo border border-white/15 border-t-4 border-t-verde-acento min-h-[360px] md:min-h-[390px] flex flex-col items-center justify-center text-center px-6 py-12 shadow-xl">
+                  <img src="images/image_12.png" alt="Gestión operativa: procesos y productividad" class="absolute inset-0 w-full h-full object-cover object-center opacity-35 transition-transform duration-500 group-hover:scale-105">
+                  <div class="absolute inset-0 bg-azul-profundo/55" aria-hidden="true"></div>
+                  <div class="relative flex flex-col items-center gap-3.5">
+                    <span class="material-symbols-outlined text-[52px] text-white" style="font-variation-settings: &#39;wght&#39; 250;" aria-hidden="true">settings</span>
+                    <h3 class="font-display text-[22px] xl:text-[24px] font-bold text-white leading-snug min-h-[3.5rem] flex items-center justify-center">
+                      Gestión operativa
+                    </h3>
+                    <p class="font-body text-base xl:text-[17px] text-white/90 leading-snug">
+                      Procesos y productividad.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- 05. Tecnología e IA -->
+                <div class="w-[230px] sm:w-[250px] shrink-0 group relative overflow-hidden bg-azul-profundo border border-white/15 border-t-4 border-t-verde-acento min-h-[360px] md:min-h-[390px] flex flex-col items-center justify-center text-center px-6 py-12 shadow-xl">
+                  <img src="images/image_13.png" alt="Tecnología e inteligencia artificial: automatización e integración" class="absolute inset-0 w-full h-full object-cover object-center opacity-35 transition-transform duration-500 group-hover:scale-105">
+                  <div class="absolute inset-0 bg-azul-profundo/55" aria-hidden="true"></div>
+                  <div class="relative flex flex-col items-center gap-3.5">
+                    <span class="material-symbols-outlined text-[52px] text-white" style="font-variation-settings: &#39;wght&#39; 250;" aria-hidden="true">memory</span>
+                    <h3 class="font-display text-[22px] xl:text-[24px] font-bold text-white leading-snug min-h-[3.5rem] flex items-center justify-center">
+                      Tecnología e IA
+                    </h3>
+                    <p class="font-body text-base xl:text-[17px] text-white/90 leading-snug">
+                      Automatización e integración.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Conjunto duplicado para bucle continuo sin cortes -->
+              <div class="flex items-stretch gap-5 pr-5 shrink-0" aria-hidden="true">
+                <div class="w-[230px] sm:w-[250px] shrink-0 group relative overflow-hidden bg-azul-profundo border border-white/15 border-t-4 border-t-verde-acento min-h-[360px] md:min-h-[390px] flex flex-col items-center justify-center text-center px-6 py-12 shadow-xl">
+                  <img src="images/image_9.png" alt class="absolute inset-0 w-full h-full object-cover object-center opacity-35 transition-transform duration-500 group-hover:scale-105">
+                  <div class="absolute inset-0 bg-azul-profundo/55"></div>
+                  <div class="relative flex flex-col items-center gap-3.5">
+                    <span class="material-symbols-outlined text-[52px] text-white" style="font-variation-settings: &#39;wght&#39; 250;">explore</span>
+                    <h3 class="font-display text-[22px] xl:text-[24px] font-bold text-white leading-snug min-h-[3.5rem] flex items-center justify-center">
+                      Dirección empresarial
+                    </h3>
+                    <p class="font-body text-base xl:text-[17px] text-white/90 leading-snug">
+                      Estrategia y liderazgo.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="w-[230px] sm:w-[250px] shrink-0 group relative overflow-hidden bg-azul-profundo border border-white/15 border-t-4 border-t-verde-acento min-h-[360px] md:min-h-[390px] flex flex-col items-center justify-center text-center px-6 py-12 shadow-xl">
+                  <img src="images/image_10.png" alt class="absolute inset-0 w-full h-full object-cover object-center opacity-35 transition-transform duration-500 group-hover:scale-105">
+                  <div class="absolute inset-0 bg-azul-profundo/55"></div>
+                  <div class="relative flex flex-col items-center gap-3.5">
+                    <span class="material-symbols-outlined text-[52px] text-white" style="font-variation-settings: &#39;wght&#39; 250;">account_balance</span>
+                    <h3 class="font-display text-[22px] xl:text-[24px] font-bold text-white leading-snug min-h-[3.5rem] flex items-center justify-center">
+                      Gestión financiera
+                    </h3>
+                    <p class="font-body text-base xl:text-[17px] text-white/90 leading-snug">
+                      Control y rentabilidad.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="w-[230px] sm:w-[250px] shrink-0 group relative overflow-hidden bg-azul-profundo border border-white/15 border-t-4 border-t-verde-acento min-h-[360px] md:min-h-[390px] flex flex-col items-center justify-center text-center px-6 py-12 shadow-xl">
+                  <img src="images/image_11.png" alt class="absolute inset-0 w-full h-full object-cover object-center opacity-35 transition-transform duration-500 group-hover:scale-105">
+                  <div class="absolute inset-0 bg-azul-profundo/55"></div>
+                  <div class="relative flex flex-col items-center gap-3.5">
+                    <span class="material-symbols-outlined text-[52px] text-white" style="font-variation-settings: &#39;wght&#39; 250;">trending_up</span>
+                    <h3 class="font-display text-[22px] xl:text-[24px] font-bold text-white leading-snug min-h-[3.5rem] flex items-center justify-center">
+                      Gestión comercial
+                    </h3>
+                    <p class="font-body text-base xl:text-[17px] text-white/90 leading-snug">
+                      Marketing y ventas.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="w-[230px] sm:w-[250px] shrink-0 group relative overflow-hidden bg-azul-profundo border border-white/15 border-t-4 border-t-verde-acento min-h-[360px] md:min-h-[390px] flex flex-col items-center justify-center text-center px-6 py-12 shadow-xl">
+                  <img src="images/image_12.png" alt class="absolute inset-0 w-full h-full object-cover object-center opacity-35 transition-transform duration-500 group-hover:scale-105">
+                  <div class="absolute inset-0 bg-azul-profundo/55"></div>
+                  <div class="relative flex flex-col items-center gap-3.5">
+                    <span class="material-symbols-outlined text-[52px] text-white" style="font-variation-settings: &#39;wght&#39; 250;">settings</span>
+                    <h3 class="font-display text-[22px] xl:text-[24px] font-bold text-white leading-snug min-h-[3.5rem] flex items-center justify-center">
+                      Gestión operativa
+                    </h3>
+                    <p class="font-body text-base xl:text-[17px] text-white/90 leading-snug">
+                      Procesos y productividad.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="w-[230px] sm:w-[250px] shrink-0 group relative overflow-hidden bg-azul-profundo border border-white/15 border-t-4 border-t-verde-acento min-h-[360px] md:min-h-[390px] flex flex-col items-center justify-center text-center px-6 py-12 shadow-xl">
+                  <img src="images/image_13.png" alt class="absolute inset-0 w-full h-full object-cover object-center opacity-35 transition-transform duration-500 group-hover:scale-105">
+                  <div class="absolute inset-0 bg-azul-profundo/55"></div>
+                  <div class="relative flex flex-col items-center gap-3.5">
+                    <span class="material-symbols-outlined text-[52px] text-white" style="font-variation-settings: &#39;wght&#39; 250;">memory</span>
+                    <h3 class="font-display text-[22px] xl:text-[24px] font-bold text-white leading-snug min-h-[3.5rem] flex items-center justify-center">
+                      Tecnología e IA
+                    </h3>
+                    <p class="font-body text-base xl:text-[17px] text-white/90 leading-snug">
+                      Automatización e integración.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 4 DEBAJO DEL HERO: METODOLOGÍA DE IMPLEMENTACIÓN (Línea vertical alternada inspirada en referencia) -->
+      <section class="bg-slate-50 text-light-on-surface py-16 md:py-24 lg:py-28 border-t border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-14 lg:gap-16">
+
+          <!-- Titular protagonista (sin antetítulos) -->
+          <div class="max-w-4xl mx-auto text-center">
+            <h2 data-design-text-token="headline-lg" class="font-display text-[32px] leading-[1.12] md:text-[40px] lg:text-[44px] font-bold text-azul-profundo tracking-tight text-balance">
+              Este es el <span class="text-azul-principal">proceso</span> para construir una empresa autónoma y escalable con el método <span class="text-verde-texto">CREA</span>.
+            </h2>
+          </div>
+
+          <!-- Línea de tiempo vertical alternada Desktop -->
+          <div class="hidden md:block relative">
+            <!-- Eje vertical central -->
+            <div class="absolute left-1/2 top-6 bottom-6 -translate-x-1/2 w-[1.5px] bg-slate-300" aria-hidden="true"></div>
+
+            <div class="flex flex-col gap-12">
+
+              <!-- Etapa 01: Tarjeta izquierda / Título derecha -->
+              <div class="grid grid-cols-12 items-center relative">
+                <div class="col-span-5 bg-white p-8 shadow-md border border-slate-100 flex flex-col gap-4">
+                  <div class="w-16 h-16 rounded-full border-2 border-dashed border-azul-principal flex items-center justify-center relative">
+                    <span class="w-12 h-12 rounded-full bg-azul-profundo text-white flex items-center justify-center">
+                      <span class="material-symbols-outlined text-[24px]" aria-hidden="true">search</span>
+                    </span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-verde-acento absolute -top-0.5 right-1" aria-hidden="true"></span>
+                  </div>
+                  <p class="font-body text-base text-slate-600 leading-relaxed">
+                    Conocemos la situación de tu empresa e identificamos oportunidades de mejora.
+                  </p>
+                </div>
+                <div class="col-span-2 flex justify-center relative z-10">
+                  <span class="w-10 h-10 rounded-full bg-verde-acento text-white font-display text-sm font-bold flex items-center justify-center shadow">01</span>
+                </div>
+                <div class="col-span-5 pl-2">
+                  <h3 class="font-display text-2xl font-bold text-azul-profundo leading-snug">
+                    Diagnóstico empresarial
+                  </h3>
+                </div>
+              </div>
+
+              <!-- Etapa 02: Título izquierda / Tarjeta derecha -->
+              <div class="grid grid-cols-12 items-center relative">
+                <div class="col-span-5 pr-2 text-right">
+                  <h3 class="font-display text-2xl font-bold text-azul-profundo leading-snug">
+                    Diseño del sistema de gestión
+                  </h3>
+                </div>
+                <div class="col-span-2 flex justify-center relative z-10">
+                  <span class="w-10 h-10 rounded-full bg-azul-profundo text-white font-display text-sm font-bold flex items-center justify-center shadow">02</span>
+                </div>
+                <div class="col-span-5 bg-white p-8 shadow-md border border-slate-100 flex flex-col gap-4">
+                  <div class="w-16 h-16 rounded-full border-2 border-dashed border-azul-principal flex items-center justify-center relative">
+                    <span class="w-12 h-12 rounded-full bg-azul-profundo text-white flex items-center justify-center">
+                      <span class="material-symbols-outlined text-[24px]" aria-hidden="true">architecture</span>
+                    </span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-verde-acento absolute -top-0.5 right-1" aria-hidden="true"></span>
+                  </div>
+                  <p class="font-body text-base text-slate-600 leading-relaxed">
+                    Diseñamos una estructura de gestión adaptada a las necesidades de tu empresa.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Etapa 03: Tarjeta izquierda / Título derecha -->
+              <div class="grid grid-cols-12 items-center relative">
+                <div class="col-span-5 bg-white p-8 shadow-md border border-slate-100 flex flex-col gap-4">
+                  <div class="w-16 h-16 rounded-full border-2 border-dashed border-azul-principal flex items-center justify-center relative">
+                    <span class="w-12 h-12 rounded-full bg-azul-profundo text-white flex items-center justify-center">
+                      <span class="material-symbols-outlined text-[24px]" aria-hidden="true">edit_note</span>
+                    </span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-verde-acento absolute -top-0.5 right-1" aria-hidden="true"></span>
+                  </div>
+                  <p class="font-body text-base text-slate-600 leading-relaxed">
+                    Acompañamos la incorporación de procesos, herramientas y nuevas formas de trabajo.
+                  </p>
+                </div>
+                <div class="col-span-2 flex justify-center relative z-10">
+                  <span class="w-10 h-10 rounded-full bg-verde-acento text-white font-display text-sm font-bold flex items-center justify-center shadow">03</span>
+                </div>
+                <div class="col-span-5 pl-2">
+                  <h3 class="font-display text-2xl font-bold text-azul-profundo leading-snug">
+                    Implementación y transformación
+                  </h3>
+                </div>
+              </div>
+
+              <!-- Etapa 04: Título izquierda / Tarjeta derecha -->
+              <div class="grid grid-cols-12 items-center relative">
+                <div class="col-span-5 pr-2 text-right">
+                  <h3 class="font-display text-2xl font-bold text-azul-profundo leading-snug">
+                    Seguimiento y control
+                  </h3>
+                </div>
+                <div class="col-span-2 flex justify-center relative z-10">
+                  <span class="w-10 h-10 rounded-full bg-azul-profundo text-white font-display text-sm font-bold flex items-center justify-center shadow">04</span>
+                </div>
+                <div class="col-span-5 bg-white p-8 shadow-md border border-slate-100 flex flex-col gap-4">
+                  <div class="w-16 h-16 rounded-full border-2 border-dashed border-azul-principal flex items-center justify-center relative">
+                    <span class="w-12 h-12 rounded-full bg-azul-profundo text-white flex items-center justify-center">
+                      <span class="material-symbols-outlined text-[24px]" aria-hidden="true">task_alt</span>
+                    </span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-verde-acento absolute -top-0.5 right-1" aria-hidden="true"></span>
+                  </div>
+                  <p class="font-body text-base text-slate-600 leading-relaxed">
+                    Revisamos los avances y utilizamos indicadores para evaluar el funcionamiento de la gestión.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Etapa 05: Tarjeta izquierda / Título derecha -->
+              <div class="grid grid-cols-12 items-center relative">
+                <div class="col-span-5 bg-white p-8 shadow-md border border-slate-100 flex flex-col gap-4">
+                  <div class="w-16 h-16 rounded-full border-2 border-dashed border-azul-principal flex items-center justify-center relative">
+                    <span class="w-12 h-12 rounded-full bg-azul-profundo text-white flex items-center justify-center">
+                      <span class="material-symbols-outlined text-[24px]" aria-hidden="true">trending_up</span>
+                    </span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-verde-acento absolute -top-0.5 right-1" aria-hidden="true"></span>
+                  </div>
+                  <p class="font-body text-base text-slate-600 leading-relaxed">
+                    Fortalecemos la estructura y las capacidades del equipo para mejorar la autonomía empresarial.
+                  </p>
+                </div>
+                <div class="col-span-2 flex justify-center relative z-10">
+                  <span class="w-10 h-10 rounded-full bg-verde-acento text-white font-display text-sm font-bold flex items-center justify-center shadow">05</span>
+                </div>
+                <div class="col-span-5 pl-2">
+                  <h3 class="font-display text-2xl font-bold text-azul-profundo leading-snug">
+                    Consolidación y autonomía
+                  </h3>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Línea de tiempo vertical en Móvil -->
+          <div class="md:hidden relative border-l-2 border-slate-300 pl-6 ml-3 flex flex-col gap-6">
+            <article class="relative bg-white p-6 shadow-sm border border-slate-100 flex flex-col gap-2">
+              <span class="absolute -left-[35px] top-6 w-4 h-4 rounded-full bg-verde-acento border-2 border-white"></span>
+              <span class="font-display text-xs font-bold tracking-widest text-verde-texto">01</span>
+              <h3 class="font-display text-lg font-bold text-azul-profundo">Diagnóstico empresarial</h3>
+              <p class="font-body text-sm text-slate-600">Conocemos la situación de tu empresa e identificamos oportunidades de mejora.</p>
+            </article>
+
+            <article class="relative bg-white p-6 shadow-sm border border-slate-100 flex flex-col gap-2">
+              <span class="absolute -left-[35px] top-6 w-4 h-4 rounded-full bg-azul-profundo border-2 border-white"></span>
+              <span class="font-display text-xs font-bold tracking-widest text-azul-principal">02</span>
+              <h3 class="font-display text-lg font-bold text-azul-profundo">Diseño del sistema de gestión</h3>
+              <p class="font-body text-sm text-slate-600">Diseñamos una estructura de gestión adaptada a las necesidades de tu empresa.</p>
+            </article>
+
+            <article class="relative bg-white p-6 shadow-sm border border-slate-100 flex flex-col gap-2">
+              <span class="absolute -left-[35px] top-6 w-4 h-4 rounded-full bg-verde-acento border-2 border-white"></span>
+              <span class="font-display text-xs font-bold tracking-widest text-verde-texto">03</span>
+              <h3 class="font-display text-lg font-bold text-azul-profundo">Implementación y transformación</h3>
+              <p class="font-body text-sm text-slate-600">Acompañamos la incorporación de procesos, herramientas y nuevas formas de trabajo.</p>
+            </article>
+
+            <article class="relative bg-white p-6 shadow-sm border border-slate-100 flex flex-col gap-2">
+              <span class="absolute -left-[35px] top-6 w-4 h-4 rounded-full bg-azul-profundo border-2 border-white"></span>
+              <span class="font-display text-xs font-bold tracking-widest text-azul-principal">04</span>
+              <h3 class="font-display text-lg font-bold text-azul-profundo">Seguimiento y control</h3>
+              <p class="font-body text-sm text-slate-600">Revisamos los avances y utilizamos indicadores para evaluar el funcionamiento de la gestión.</p>
+            </article>
+
+            <article class="relative bg-white p-6 shadow-sm border border-slate-100 flex flex-col gap-2">
+              <span class="absolute -left-[35px] top-6 w-4 h-4 rounded-full bg-verde-acento border-2 border-white"></span>
+              <span class="font-display text-xs font-bold tracking-widest text-verde-texto">05</span>
+              <h3 class="font-display text-lg font-bold text-azul-profundo">Consolidación y autonomía</h3>
+              <p class="font-body text-sm text-slate-600">Fortalecemos la estructura y las capacidades del equipo para mejorar la autonomía empresarial.</p>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 8. CIERRE COMERCIAL Y FORMULARIO DE ASESORÍA (Bloque azul para alternar azul/blanco) -->
+      <section id="formulario-crea" class="bg-azul-principal text-white py-16 md:py-24 lg:py-28 border-t border-azul-profundo/20 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+
+            <!-- Columna izquierda: Mensaje breve y directo -->
+            <div class="lg:col-span-5 flex flex-col gap-6">
+              <h2 class="font-display text-[36px] leading-tight md:text-[42px] lg:text-[48px] font-bold text-white tracking-tight text-balance">
+                Hablemos de <span class="text-verde-acento">tu empresa</span>.
+              </h2>
+
+              <p class="font-body text-lg md:text-xl leading-relaxed text-white/90 text-pretty">
+                Cuéntanos qué necesitas mejorar. Conversemos sobre cómo CREA puede ayudarte.
+              </p>
+
+              <p class="font-display text-lg font-bold text-white text-pretty">
+                Tu crecimiento comienza con una mejor gestión.
+              </p>
+            </div>
+
+            <!-- Columna derecha: Formulario protagonista -->
+            <div class="lg:col-span-7">
+              <form action="#formulario-crea" method="post" onsubmit="event.preventDefault(); var fb = document.getElementById(&#39;crea-form-feedback&#39;); if (fb) { fb.classList.remove(&#39;hidden&#39;); } var toast = document.getElementById(&#39;crea-form-toast&#39;); if (toast) { toast.classList.remove(&#39;hidden&#39;); clearTimeout(window.__creaToastTimer); window.__creaToastTimer = setTimeout(function(){ toast.classList.add(&#39;hidden&#39;); }, 5000); } this.reset();" class="bg-white border border-white/15 border-t-4 border-t-verde-acento rounded-sm p-7 sm:p-9 md:p-10 shadow-2xl flex flex-col gap-6">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <div class="flex flex-col gap-2">
+                    <label for="crea-nombre" class="font-body text-sm font-semibold text-azul-profundo">
+                      Nombre y apellido
+                    </label>
+                    <input id="crea-nombre" name="nombre" type="text" required placeholder="Ej. Carlos Mendoza" class="w-full rounded-sm border border-slate-300 bg-white px-4 py-3 font-body text-base text-azul-profundo placeholder:text-slate-400 focus:border-azul-principal focus:outline-none focus:ring-1 focus:ring-azul-principal">
+                  </div>
+
+                  <div class="flex flex-col gap-2">
+                    <label for="crea-empresa" class="font-body text-sm font-semibold text-azul-profundo">
+                      Empresa
+                    </label>
+                    <input id="crea-empresa" name="empresa" type="text" required placeholder="Nombre de tu empresa" class="w-full rounded-sm border border-slate-300 bg-white px-4 py-3 font-body text-base text-azul-profundo placeholder:text-slate-400 focus:border-azul-principal focus:outline-none focus:ring-1 focus:ring-azul-principal">
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <div class="flex flex-col gap-2">
+                    <label for="crea-cargo" class="font-body text-sm font-semibold text-azul-profundo">
+                      Cargo
+                    </label>
+                    <input id="crea-cargo" name="cargo" type="text" required placeholder="Ej. Gerente general" class="w-full rounded-sm border border-slate-300 bg-white px-4 py-3 font-body text-base text-azul-profundo placeholder:text-slate-400 focus:border-azul-principal focus:outline-none focus:ring-1 focus:ring-azul-principal">
+                  </div>
+
+                  <div class="flex flex-col gap-2">
+                    <label for="crea-whatsapp" class="font-body text-sm font-semibold text-azul-profundo">
+                      Número de WhatsApp
+                    </label>
+                    <input id="crea-whatsapp" name="whatsapp" type="tel" required placeholder="+51 999 999 999" class="w-full rounded-sm border border-slate-300 bg-white px-4 py-3 font-body text-base text-azul-profundo placeholder:text-slate-400 focus:border-azul-principal focus:outline-none focus:ring-1 focus:ring-azul-principal">
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                  <label for="crea-correo" class="font-body text-sm font-semibold text-azul-profundo">
+                    Correo electrónico
+                  </label>
+                  <input id="crea-correo" name="correo" type="email" required placeholder="nombre@tuempresa.com" class="w-full rounded-sm border border-slate-300 bg-white px-4 py-3 font-body text-base text-azul-profundo placeholder:text-slate-400 focus:border-azul-principal focus:outline-none focus:ring-1 focus:ring-azul-principal">
+                </div>
+
+                <div class="flex flex-col gap-2">
+                  <label for="crea-desafio" class="font-body text-sm font-semibold text-azul-profundo">
+                    Principal desafío de tu empresa
+                  </label>
+                  <textarea id="crea-desafio" name="desafio" rows="4" required placeholder="Cuéntanos brevemente qué buscas ordenar o mejorar..." class="w-full rounded-sm border border-slate-300 bg-white px-4 py-3 font-body text-base text-azul-profundo placeholder:text-slate-400 focus:border-azul-principal focus:outline-none focus:ring-1 focus:ring-azul-principal resize-y"></textarea>
+                </div>
+
+                <div class="pt-2 flex flex-col gap-3">
+                  <button type="submit" data-design-component="button-primary" class="w-full sm:w-auto sm:self-start inline-flex items-center justify-center rounded-sm bg-verde-acento text-white px-9 py-4 font-display text-sm md:text-base font-bold uppercase tracking-wider shadow-md transition-colors duration-state-change hover:bg-azul-profundo focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-verde-acento">
+                    SOLICITAR ASESORÍA
+                  </button>
+                  <div id="crea-form-feedback" class="hidden rounded-lg bg-verde-suave border border-[#42AA34] p-4 flex items-start gap-2.5 text-azul-profundo font-body text-sm font-medium" role="status" aria-live="polite">
+                    <span class="material-symbols-outlined text-xl text-verde-texto shrink-0" aria-hidden="true">check_circle</span>
+                    <span>¡Gracias por contactarnos! Hemos recibido tus datos y un asesor de Expándete Más se contactará contigo pronto.</span>
+                  </div>
+                </div>
+              </form>
+              <div id="crea-form-toast" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 max-w-sm bg-azul-profundo text-white px-5 py-4 rounded-lg shadow-2xl border border-verde-acento">
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-xl text-verde-acento shrink-0" aria-hidden="true">check_circle</span>
+                  <p class="font-body text-sm leading-snug">¡Gracias por contactarnos! Un asesor de Expándete Más se contactará contigo pronto.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- PREGUNTAS FRECUENTES (ANTES DEL FOOTER) -->
+      <section class="bg-light-surface text-light-on-surface py-16 md:py-24">
+        <div class="max-w-4xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-10">
+
+          <div class="text-center flex flex-col gap-2">
+            <h2 class="font-display text-[28px] leading-tight md:text-[36px] lg:text-[40px] font-bold text-azul-profundo tracking-tight">
+              PREGUNTAS FRECUENTES
+            </h2>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <details class="group rounded-xl border border-slate-200 bg-white px-6 py-4 shadow-sm" open>
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-base md:text-lg font-bold text-azul-profundo">
+                <span>¿Qué es CREA y cómo ayuda a ordenar mi empresa?</span>
+                <span class="material-symbols-outlined text-verde-texto transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-sm md:text-base text-slate-600 leading-relaxed">
+                CREA es nuestro servicio de gestión empresarial enfocado en estructurar procesos, roles, indicadores y control financiero para que tu negocio deje de depender solo de ti y funcione con orden y previsibilidad.
+              </p>
+            </details>
+
+            <details class="group rounded-xl border border-slate-200 bg-white px-6 py-4 shadow-sm">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-base md:text-lg font-bold text-azul-profundo">
+                <span>¿Para qué tipo o tamaño de empresas está diseñado?</span>
+                <span class="material-symbols-outlined text-verde-texto transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-sm md:text-base text-slate-600 leading-relaxed">
+                Está pensado para pequeñas y medianas empresas en crecimiento que ya venden de forma constante, pero sienten desorden operativo, falta de seguimiento o sobrecarga en la dirección del negocio.
+              </p>
+            </details>
+
+            <details class="group rounded-xl border border-slate-200 bg-white px-6 py-4 shadow-sm">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-base md:text-lg font-bold text-azul-profundo">
+                <span>¿Cómo se realiza el acompañamiento durante el proceso?</span>
+                <span class="material-symbols-outlined text-verde-texto transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-sm md:text-base text-slate-600 leading-relaxed">
+                Trabajamos mediante sesiones prácticas de diagnóstico, diseño de herramientas de gestión y seguimiento continuo con la gerencia y el equipo clave para asegurar que cada mejora se aplique en el día a día.
+              </p>
+            </details>
+
+            <details class="group rounded-xl border border-slate-200 bg-white px-6 py-4 shadow-sm">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-base md:text-lg font-bold text-azul-profundo">
+                <span>¿En cuánto tiempo se percibe mayor orden y control?</span>
+                <span class="material-symbols-outlined text-verde-texto transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-sm md:text-base text-slate-600 leading-relaxed">
+                Desde las primeras semanas definimos prioridades claras, responsabilidades por área e indicadores básicos de seguimiento para que tomes decisiones con información real y oportuna.
+              </p>
+            </details>
+
+            <details class="group rounded-xl border border-slate-200 bg-white px-6 py-4 shadow-sm">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-base md:text-lg font-bold text-azul-profundo">
+                <span>¿Cómo solicito una asesoría inicial?</span>
+                <span class="material-symbols-outlined text-verde-texto transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-sm md:text-base text-slate-600 leading-relaxed">
+                Completa el formulario de esta página contándonos el principal desafío de tu empresa. Nuestro equipo se comunicará contigo para coordinar una reunión de evaluación.
+              </p>
+            </details>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER OFICIAL -->
+    <footer id="contacto-footer" class="w-full bg-azul-profundo text-white border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-16">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-10 border-b border-white/15">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <a href="../descubre-oficial/DescubreOficial.html" class="flex items-center gap-gutter-sm w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verde-acento rounded">
+              <img src="images/image_1.png" alt="Logotipo Expándete Más" class="w-10 h-10 rounded object-cover">
+            </a>
+            <p class="font-headline text-body-md font-bold text-white">
+              Generamos crecimiento empresarial.
+            </p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-white/85 text-pretty max-w-sm">
+              Marketing, gestión empresarial, capacitación y tecnología para acompañar a emprendedores y empresas en cada etapa de su desarrollo.
+            </p>
+          </div>
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              SERVICIOS
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="../agenda-rentable/AgendaRentable.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Agenda Rentable</a></li>
+              <li><a href="../ventas-whatsapp/VentasWhatsapp.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Impulso Comercial</a></li>
+              <li><a href="../sitios-web/SitiosWeb.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Sitios Web</a></li>
+              <li><a href="../tiendas-en-linea/TiendasEnLinea.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Tiendas en Línea</a></li>
+              <li><a href="#top" class="font-body text-body-sm text-verde-acento font-semibold hover:text-white transition-colors duration-state-change">CREA — Gestión Empresarial</a></li>
+              <li><a href="../afina/Afina.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">AFINA — Capacitación</a></li>
+              <li><a href="../descubre-oficial/DescubreOficial.html#servicios-tecnologia" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Soluciones Tecnológicas</a></li>
+            </ul>
+          </div>
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              COMUNIDAD Y RECURSOS
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="../descubre-oficial/DescubreOficial.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Descubre</a></li>
+              <li><a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Gimnasio Empresarial</a></li>
+              <li><a href="../recursos-gratis/RecursosGratis.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Recursos Gratis</a></li>
+              <li><a href="../descubre-oficial/DescubreOficial.html#club" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Club Expándete Más</a></li>
+            </ul>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              CONTACTO
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="mailto:contacto@expandetemas.com" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">contacto@expandetemas.com</a></li>
+              <li class="font-body text-body-sm text-white/90">Teléfono: Por definir</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-white/80">
+            © Expándete Más. Todos los derechos reservados.
+          </p>
+          <a href="#top" class="font-body text-body-sm text-white/80 hover:text-verde-acento transition-colors duration-state-change">
+            Volver arriba ↑
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Aviso discreto para botón preparado sin URL ficticia -->
+  <div id="route-notice" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 max-w-sm bg-azul-profundo text-light-on-secondary px-gutter-lg py-gutter-md rounded-md shadow-lg border border-azul-principal">
+    <div class="flex items-start gap-gutter-sm">
+      <span class="material-symbols-outlined text-xl text-verde-acento shrink-0" aria-hidden="true">check_circle</span>
+      <p id="route-notice-text" data-design-text-token="body-sm" class="font-body text-body-sm"></p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      var icon = document.getElementById('mobile-menu-icon');
+      var mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (toggle && menu && icon) {
+        toggle.addEventListener('click', function () {
+          var isHidden = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden');
+          toggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+          icon.textContent = isHidden ? 'close' : 'menu';
+        });
+
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            menu.classList.add('hidden');
+            toggle.setAttribute('aria-expanded', 'false');
+            icon.textContent = 'menu';
+          });
+        });
+      }
+
+      var notice = document.getElementById('route-notice');
+      var noticeText = document.getElementById('route-notice-text');
+      var noticeTimer = null;
+
+      document.querySelectorAll('.route-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var dest = btn.getAttribute('data-destination');
+          if (!notice || !noticeText || !dest) return;
+          noticeText.textContent = 'Enlace preparado para conectar con: ' + dest;
+          notice.classList.remove('hidden');
+          if (noticeTimer) clearTimeout(noticeTimer);
+          noticeTimer = setTimeout(function () {
+            notice.classList.add('hidden');
+          }, 3000);
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

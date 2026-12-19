@@ -1,0 +1,1073 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AGENDA RENTABLE | Expándete Más</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'azul-principal': '#134387',
+        'azul-profundo': '#0B2C5C',
+        'verde-acento': '#43AA33',
+        'on-verde-acento': '#012200',
+        'verde-texto': '#056E00',
+        'verde-suave': '#F7FFEE',
+        'azul-suave': '#EDF0FF',
+        'azul-borde': '#D8E2FF',
+        'light-primary': '#134387',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EDF0FF',
+        'light-on-primary-container': '#0B2C5C',
+        'light-secondary': '#0B2C5C',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-low': '#FEFBFF',
+        'light-surface-container': '#F1F0F7',
+        'light-surface-container-high': '#E2E2E8',
+        'light-on-surface': '#1A1B20',
+        'light-on-surface-variant': '#45474C',
+        'light-outline': '#76777C',
+        'light-outline-variant': '#DFE2EE',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'hover-card': '220ms',
+        'state-change': '200ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'hover-card': '0ms',
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'hover-card': 'cubic-bezier(0.2, 0, 0, 1)',
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Sora:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    @keyframes agendaMarquee {
+      0% {
+        transform: translate3d(0, 0, 0);
+      }
+      100% {
+        transform: translate3d(-50%, 0, 0);
+      }
+    }
+    .agenda-marquee-track {
+      display: flex;
+      width: max-content;
+      animation: agendaMarquee 26s linear infinite;
+      will-change: transform;
+    }
+    .agenda-marquee-track-slow {
+      display: flex;
+      width: max-content;
+      animation: agendaMarquee 32s linear infinite;
+      will-change: transform;
+    }
+    .agenda-marquee-viewport:hover .agenda-marquee-track,
+    .agenda-marquee-viewport:focus-within .agenda-marquee-track,
+    .agenda-marquee-viewport:hover .agenda-marquee-track-slow,
+    .agenda-marquee-viewport:focus-within .agenda-marquee-track-slow {
+      animation-play-state: paused;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .agenda-marquee-track,
+      .agenda-marquee-track-slow {
+        animation: none;
+      }
+    }
+  </style>
+</head><body id="top" class="bg-light-surface text-light-on-surface font-body antialiased"><div id="uuidMachine">2e7fb7fb-f8bf-4257-902b-491a2d4e2d53</div><div id="uuidMachine">2e7fb7fb-f8bf-4257-902b-491a2d4e2d53</div><div id="uuidMachine">2e7fb7fb-f8bf-4257-902b-491a2d4e2d53</div>
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- NAVEGACIÓN PRINCIPAL -->
+    <header class="sticky top-0 z-50 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
+        <div class="flex items-center justify-between h-20 gap-gutter-md">
+          <a href="../descubre-oficial/DescubreOficial.html#portada" aria-label="Volver a Descubre" title="Volver a Descubre" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal rounded p-1">
+            <img src="images/image_1.png" alt="Logotipo Expándete Más" class="w-10 h-10 rounded object-cover">
+            <div class="flex items-baseline gap-0.5">
+              <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-azul-profundo">expándete</span>
+              <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-verde-texto">+</span>
+            </div>
+          </a>
+
+          <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-gutter-lg">
+            <a href="../descubre-oficial/DescubreOficial.html#portada" class="font-label text-label-lg text-light-on-surface-variant hover:text-azul-principal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal rounded px-2 py-1 transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">DESCUBRE</span>
+            </a>
+            <a href="../descubre-oficial/DescubreOficial.html#servicios" class="font-label text-label-lg text-azul-principal hover:text-azul-profundo focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal rounded px-2 py-1 transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">SERVICIOS</span>
+            </a>
+            <a href="../descubre-oficial/DescubreOficial.html#club" class="font-label text-label-lg text-light-on-surface-variant hover:text-azul-principal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal rounded px-2 py-1 transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">CLUB EXPÁNDETE MÁS</span>
+            </a>
+            <a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-azul-principal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal rounded px-2 py-1 transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">EL GIMNASIO EMPRESARIAL</span>
+            </a>
+            <a href="../recursos-gratis/RecursosGratis.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-azul-principal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal rounded px-2 py-1 transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">RECURSOS DIGITALES</span>
+            </a>
+          </nav>
+
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface text-azul-principal hover:bg-azul-suave focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal transition-colors duration-state-change ease-state-change">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-xl" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" aria-label="Menú móvil" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex flex-col gap-gutter-sm">
+          <a href="../descubre-oficial/DescubreOficial.html#portada" class="mobile-nav-link font-label text-label-lg text-light-on-surface hover:bg-light-surface-container rounded px-gutter-md py-3 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">DESCUBRE</span>
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#servicios" class="mobile-nav-link font-label text-label-lg text-azul-principal bg-azul-suave rounded px-gutter-md py-3">
+            <span data-design-text-token="label-lg">SERVICIOS</span>
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#club" class="mobile-nav-link font-label text-label-lg text-light-on-surface hover:bg-light-surface-container rounded px-gutter-md py-3 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">CLUB EXPÁNDETE MÁS</span>
+          </a>
+          <a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="mobile-nav-link font-label text-label-lg text-light-on-surface hover:bg-light-surface-container rounded px-gutter-md py-3 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">EL GIMNASIO EMPRESARIAL</span>
+          </a>
+          <a href="../recursos-gratis/RecursosGratis.html" class="mobile-nav-link font-label text-label-lg text-light-on-surface hover:bg-light-surface-container rounded px-gutter-md py-3 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">RECURSOS DIGITALES</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. HERO – PRESENTACIÓN DEL SERVICIO -->
+      <section class="bg-[#164A87] text-white py-12 md:py-16 lg:py-20">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+            <!-- Columna izquierda -->
+            <div class="lg:col-span-6 flex flex-col gap-5">
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg font-bold text-white tracking-tight text-balance max-w-xl">
+                LLENA TU AGENDA CON MÁS CLIENTES.
+              </h1>
+
+              <p class="font-body text-base md:text-lg text-white/90 leading-relaxed text-pretty max-w-lg">
+                Atrae nuevos clientes y automatiza tus reservas con publicidad digital.</p>
+
+              <div class="pt-2">
+                <a href="#planes" class="smooth-scroll-btn inline-flex items-center justify-center rounded-sm bg-[#42AA34] text-[#0B2C5C] px-8 py-4 font-label text-label-lg font-bold uppercase tracking-wider shadow-lg transition-colors duration-state-change hover:bg-[#FFFFFF] hover:text-[#164A87] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#42AA34]">
+                  QUIERO UNA AGENDA RENTABLE
+                </a>
+              </div>
+            </div>
+
+            <!-- Columna derecha -->
+            <div class="lg:col-span-6">
+              <div class="relative w-full overflow-hidden rounded-xl shadow-2xl bg-[#164A87] border border-white/20">
+                <img src="images/image_2.png" alt="Agenda y calendario de citas confirmadas con ícono de verificación en escritorio de oficina" class="block w-full h-auto aspect-[4/3] object-cover object-center">
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SECCIÓN – ¿PARA QUIÉN ES AGENDA RENTABLE? -->
+      <section class="bg-[#FFFFFF] text-light-on-surface py-16 md:py-20">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12">
+
+          <div class="max-w-3xl mx-auto text-center">
+            <h2 class="font-display text-headline-lg-mobile md:text-headline-lg font-bold text-[#164A87] tracking-tight text-balance">
+              ¿TU EMPRESA TRABAJA CON CITAS O RESERVAS?
+            </h2>
+          </div>
+
+          <div class="agenda-marquee-viewport relative overflow-hidden py-2">
+            <!-- Conector horizontal en escritorio -->
+            <div class="hidden lg:block absolute top-32 inset-x-0 h-0.5 bg-[#164A87]/20 z-0" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute inset-y-0 left-0 w-10 md:w-16 bg-gradient-to-r from-white to-transparent z-20" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute inset-y-0 right-0 w-10 md:w-16 bg-gradient-to-l from-white to-transparent z-20" aria-hidden="true"></div>
+
+            <div class="agenda-marquee-track relative z-10">
+              <!-- Set principal -->
+              <div class="flex items-start gap-8 md:gap-10 pr-8 md:pr-10">
+                <!-- Bloque 1 -->
+                <article class="w-[240px] sm:w-[260px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-[#164A87] shadow-md bg-white shrink-0">
+                    <img src="images/image_3.png" alt="Clínicas, consultorios y centros médicos" class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="flex flex-col gap-1.5">
+                    <h3 class="font-display text-base font-bold text-[#164A87] leading-snug">SALUD Y ATENCIÓN ESPECIALIZADA</h3>
+                    <p class="font-body text-body-sm text-slate-600 max-w-xs">Clínicas, consultorios y centros médicos.</p>
+                  </div>
+                </article>
+
+                <!-- Bloque 2 -->
+                <article class="w-[240px] sm:w-[260px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-[#164A87] shadow-md bg-white shrink-0">
+                    <img src="images/image_4.png" alt="Centros estéticos, nutrición y bienestar" class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="flex flex-col gap-1.5">
+                    <h3 class="font-display text-base font-bold text-[#164A87] leading-snug">ESTÉTICA Y BIENESTAR</h3>
+                    <p class="font-body text-body-sm text-slate-600 max-w-xs">Centros estéticos, nutrición y bienestar.</p>
+                  </div>
+                </article>
+
+                <!-- Bloque 3 -->
+                <article class="w-[240px] sm:w-[260px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-[#164A87] shadow-md bg-white shrink-0">
+                    <img src="images/image_5.png" alt="Asesorías, consultorías y servicios especializados" class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="flex flex-col gap-1.5">
+                    <h3 class="font-display text-base font-bold text-[#164A87] leading-snug">SERVICIOS PROFESIONALES</h3>
+                    <p class="font-body text-body-sm text-slate-600 max-w-xs">Asesorías, consultorías y servicios especializados.</p>
+                  </div>
+                </article>
+
+                <!-- Bloque 4 -->
+                <article class="w-[240px] sm:w-[260px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-[#42AA34] shadow-md bg-white shrink-0">
+                    <img src="images/image_6.png" alt="Turismo, hospedajes y servicios programados con reservas" class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="flex flex-col gap-1.5">
+                    <h3 class="font-display text-base font-bold text-[#164A87] leading-snug">EMPRESAS QUE TRABAJAN CON RESERVAS</h3>
+                    <p class="font-body text-body-sm text-slate-600 max-w-xs">Turismo, hospedajes y otros servicios programados.</p>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Set duplicado para bucle continuo -->
+              <div class="flex items-start gap-8 md:gap-10 pr-8 md:pr-10" aria-hidden="true">
+                <article class="w-[240px] sm:w-[260px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-[#164A87] shadow-md bg-white shrink-0">
+                    <img src="images/image_3.png" alt class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="flex flex-col gap-1.5">
+                    <h3 class="font-display text-base font-bold text-[#164A87] leading-snug">SALUD Y ATENCIÓN ESPECIALIZADA</h3>
+                    <p class="font-body text-body-sm text-slate-600 max-w-xs">Clínicas, consultorios y centros médicos.</p>
+                  </div>
+                </article>
+
+                <article class="w-[240px] sm:w-[260px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-[#164A87] shadow-md bg-white shrink-0">
+                    <img src="images/image_7.png" alt class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="flex flex-col gap-1.5">
+                    <h3 class="font-display text-base font-bold text-[#164A87] leading-snug">ESTÉTICA Y BIENESTAR</h3>
+                    <p class="font-body text-body-sm text-slate-600 max-w-xs">Centros estéticos, nutrición y bienestar.</p>
+                  </div>
+                </article>
+
+                <article class="w-[240px] sm:w-[260px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-[#164A87] shadow-md bg-white shrink-0">
+                    <img src="images/image_8.png" alt class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="flex flex-col gap-1.5">
+                    <h3 class="font-display text-base font-bold text-[#164A87] leading-snug">SERVICIOS PROFESIONALES</h3>
+                    <p class="font-body text-body-sm text-slate-600 max-w-xs">Asesorías, consultorías y servicios especializados.</p>
+                  </div>
+                </article>
+
+                <article class="w-[240px] sm:w-[260px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-[#42AA34] shadow-md bg-white shrink-0">
+                    <img src="images/image_9.png" alt class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="flex flex-col gap-1.5">
+                    <h3 class="font-display text-base font-bold text-[#164A87] leading-snug">EMPRESAS QUE TRABAJAN CON RESERVAS</h3>
+                    <p class="font-body text-body-sm text-slate-600 max-w-xs">Turismo, hospedajes y otros servicios programados.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <p class="font-body text-body-sm text-slate-600 text-center max-w-2xl mx-auto">
+            Estos rubros son solo ejemplos: Agenda Rentable se adapta a cualquier empresa cuyo proceso comercial funcione mediante citas, consultas o reservas.
+          </p>
+
+        </div>
+      </section>
+
+      <!-- 4. SECCIÓN – UN SISTEMA INTEGRADO PARA ATRAER Y AGENDAR CLIENTES -->
+      <section id="sistema" class="bg-[#164A87] text-white py-14 md:py-16 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-10">
+
+          <div class="max-w-3xl mx-auto text-center flex flex-col gap-3">
+            <h2 class="font-display text-headline-lg-mobile md:text-headline-lg font-bold text-white tracking-tight text-balance">
+              UN SISTEMA QUE CONECTA LA PUBLICIDAD CON TUS RESERVAS.
+            </h2>
+            <p class="font-body text-body-md md:text-body-lg text-white/90 leading-relaxed text-pretty">
+              Integramos publicidad, agendamiento y automatización para convertir oportunidades comerciales en citas.
+            </p>
+          </div>
+
+          <div class="agenda-marquee-viewport relative overflow-hidden py-2">
+            <!-- Conector horizontal en escritorio -->
+            <div class="hidden lg:block absolute top-32 inset-x-0 h-0.5 bg-white/30 z-0" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute inset-y-0 left-0 w-10 md:w-16 bg-gradient-to-r from-[#164A87] to-transparent z-20" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute inset-y-0 right-0 w-10 md:w-16 bg-gradient-to-l from-[#164A87] to-transparent z-20" aria-hidden="true"></div>
+
+            <div class="agenda-marquee-track-slow relative z-10">
+              <!-- Set principal -->
+              <div class="flex items-start gap-8 md:gap-10 pr-8 md:pr-10">
+                <!-- ETAPA 1 -->
+                <div class="w-[220px] sm:w-[240px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="relative shrink-0">
+                    <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-white/40 shadow-md bg-[#164A87]">
+                      <img src="images/image_10.png" alt="Planificación estratégica de campañas y objetivos comerciales" class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-2 -right-2 w-8 h-8 rounded-full bg-[#164A87] border-2 border-white text-white font-display text-sm font-bold flex items-center justify-center shadow-sm">1</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="inline-flex items-center gap-1.5">
+                      <span class="material-symbols-outlined text-lg text-[#42AA34]" aria-hidden="true">campaign</span>
+                      <span class="font-label text-label-sm font-bold uppercase tracking-wider text-white/90">Etapa 1</span>
+                    </div>
+                    <h3 class="font-display text-base font-bold text-white leading-snug">PLANIFICACIÓN ESTRATÉGICA</h3>
+                    <p class="font-body text-body-sm text-white/90 leading-relaxed max-w-xs">
+                      Definimos campañas y objetivos comerciales.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- ETAPA 2 -->
+                <div class="w-[220px] sm:w-[240px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="relative shrink-0">
+                    <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-white/40 shadow-md bg-[#164A87]">
+                      <img src="images/image_11.png" alt="Producción publicitaria de videos y diseños" class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-2 -right-2 w-8 h-8 rounded-full bg-[#164A87] border-2 border-white text-white font-display text-sm font-bold flex items-center justify-center shadow-sm">2</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="inline-flex items-center gap-1.5">
+                      <span class="material-symbols-outlined text-lg text-[#42AA34]" aria-hidden="true">movie_edit</span>
+                      <span class="font-label text-label-sm font-bold uppercase tracking-wider text-white/90">Etapa 2</span>
+                    </div>
+                    <h3 class="font-display text-base font-bold text-white leading-snug">PRODUCCIÓN PUBLICITARIA</h3>
+                    <p class="font-body text-body-sm text-white/90 leading-relaxed max-w-xs">
+                      Creamos videos y diseños para atraer clientes.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- ETAPA 3 -->
+                <div class="w-[220px] sm:w-[240px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="relative shrink-0">
+                    <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-white/40 shadow-md bg-[#164A87]">
+                      <img src="images/image_12.png" alt="Página de agendamiento para conversión en citas" class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-2 -right-2 w-8 h-8 rounded-full bg-[#164A87] border-2 border-white text-white font-display text-sm font-bold flex items-center justify-center shadow-sm">3</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="inline-flex items-center gap-1.5">
+                      <span class="material-symbols-outlined text-lg text-[#42AA34]" aria-hidden="true">calendar_month</span>
+                      <span class="font-label text-label-sm font-bold uppercase tracking-wider text-white/90">Etapa 3</span>
+                    </div>
+                    <h3 class="font-display text-base font-bold text-white leading-snug">CONVERSIÓN EN CITAS</h3>
+                    <p class="font-body text-body-sm text-white/90 leading-relaxed max-w-xs">
+                      Una página de agendamiento facilita las reservas.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- ETAPA 4 -->
+                <div class="w-[220px] sm:w-[240px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="relative shrink-0">
+                    <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-white/40 shadow-md bg-[#164A87]">
+                      <img src="images/image_13.png" alt="Automatización por WhatsApp con inteligencia artificial" class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-2 -right-2 w-8 h-8 rounded-full bg-[#164A87] border-2 border-white text-white font-display text-sm font-bold flex items-center justify-center shadow-sm">4</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="inline-flex items-center gap-1.5">
+                      <span class="material-symbols-outlined text-lg text-[#42AA34]" aria-hidden="true">smart_toy</span>
+                      <span class="font-label text-label-sm font-bold uppercase tracking-wider text-white/90">Etapa 4</span>
+                    </div>
+                    <h3 class="font-display text-base font-bold text-white leading-snug">AUTOMATIZACIÓN POR WHATSAPP</h3>
+                    <p class="font-body text-body-sm text-white/90 leading-relaxed max-w-xs">
+                      La inteligencia artificial confirma y recuerda las citas.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- ETAPA 5 (Destacada como resultado final) -->
+                <div class="w-[220px] sm:w-[240px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="relative shrink-0">
+                    <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-[#42AA34] shadow-md bg-[#164A87]">
+                      <img src="images/image_14.png" alt="Cliente llegando puntual a su cita confirmada" class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-2 -right-2 w-8 h-8 rounded-full bg-[#42AA34] border-2 border-white text-[#0B2C5C] font-display text-sm font-bold flex items-center justify-center shadow-md">5</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5 rounded-lg bg-white/10 text-white p-4 border border-[#42AA34] shadow-sm">
+                    <div class="inline-flex items-center gap-1.5">
+                      <span class="material-symbols-outlined text-lg text-[#42AA34]" aria-hidden="true">event_available</span>
+                      <span class="font-label text-label-sm font-bold uppercase tracking-wider text-white">Etapa 5</span>
+                    </div>
+                    <h3 class="font-display text-base font-bold text-white leading-snug">CITA EFECTUADA</h3>
+                    <p class="font-body text-body-sm text-white/90 leading-relaxed max-w-xs">
+                      El cliente llega puntual y la atención se concreta.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Set duplicado para bucle continuo -->
+              <div class="flex items-start gap-8 md:gap-10 pr-8 md:pr-10" aria-hidden="true">
+                <div class="w-[220px] sm:w-[240px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="relative shrink-0">
+                    <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-white/40 shadow-md bg-[#164A87]">
+                      <img src="images/image_15.png" alt class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-2 -right-2 w-8 h-8 rounded-full bg-[#164A87] border-2 border-white text-white font-display text-sm font-bold flex items-center justify-center shadow-sm">1</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="inline-flex items-center gap-1.5">
+                      <span class="material-symbols-outlined text-lg text-[#42AA34]" aria-hidden="true">campaign</span>
+                      <span class="font-label text-label-sm font-bold uppercase tracking-wider text-white/90">Etapa 1</span>
+                    </div>
+                    <h3 class="font-display text-base font-bold text-white leading-snug">PLANIFICACIÓN ESTRATÉGICA</h3>
+                    <p class="font-body text-body-sm text-white/90 leading-relaxed max-w-xs">
+                      Definimos campañas y objetivos comerciales.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="w-[220px] sm:w-[240px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="relative shrink-0">
+                    <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-white/40 shadow-md bg-[#164A87]">
+                      <img src="images/image_16.png" alt class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-2 -right-2 w-8 h-8 rounded-full bg-[#164A87] border-2 border-white text-white font-display text-sm font-bold flex items-center justify-center shadow-sm">2</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="inline-flex items-center gap-1.5">
+                      <span class="material-symbols-outlined text-lg text-[#42AA34]" aria-hidden="true">movie_edit</span>
+                      <span class="font-label text-label-sm font-bold uppercase tracking-wider text-white/90">Etapa 2</span>
+                    </div>
+                    <h3 class="font-display text-base font-bold text-white leading-snug">PRODUCCIÓN PUBLICITARIA</h3>
+                    <p class="font-body text-body-sm text-white/90 leading-relaxed max-w-xs">
+                      Creamos videos y diseños para atraer clientes.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="w-[220px] sm:w-[240px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="relative shrink-0">
+                    <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-white/40 shadow-md bg-[#164A87]">
+                      <img src="images/image_17.png" alt class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-2 -right-2 w-8 h-8 rounded-full bg-[#164A87] border-2 border-white text-white font-display text-sm font-bold flex items-center justify-center shadow-sm">3</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="inline-flex items-center gap-1.5">
+                      <span class="material-symbols-outlined text-lg text-[#42AA34]" aria-hidden="true">calendar_month</span>
+                      <span class="font-label text-label-sm font-bold uppercase tracking-wider text-white/90">Etapa 3</span>
+                    </div>
+                    <h3 class="font-display text-base font-bold text-white leading-snug">CONVERSIÓN EN CITAS</h3>
+                    <p class="font-body text-body-sm text-white/90 leading-relaxed max-w-xs">
+                      Una página de agendamiento facilita las reservas.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="w-[220px] sm:w-[240px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="relative shrink-0">
+                    <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-white/40 shadow-md bg-[#164A87]">
+                      <img src="images/image_18.png" alt class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-2 -right-2 w-8 h-8 rounded-full bg-[#164A87] border-2 border-white text-white font-display text-sm font-bold flex items-center justify-center shadow-sm">4</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <div class="inline-flex items-center gap-1.5">
+                      <span class="material-symbols-outlined text-lg text-[#42AA34]" aria-hidden="true">smart_toy</span>
+                      <span class="font-label text-label-sm font-bold uppercase tracking-wider text-white/90">Etapa 4</span>
+                    </div>
+                    <h3 class="font-display text-base font-bold text-white leading-snug">AUTOMATIZACIÓN POR WHATSAPP</h3>
+                    <p class="font-body text-body-sm text-white/90 leading-relaxed max-w-xs">
+                      La inteligencia artificial confirma y recuerda las citas.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="w-[220px] sm:w-[240px] shrink-0 flex flex-col items-center text-center gap-4">
+                  <div class="relative shrink-0">
+                    <div class="w-44 h-64 rounded-xl overflow-hidden border-4 border-white ring-2 ring-[#42AA34] shadow-md bg-[#164A87]">
+                      <img src="images/image_14.png" alt class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-2 -right-2 w-8 h-8 rounded-full bg-[#42AA34] border-2 border-white text-[#0B2C5C] font-display text-sm font-bold flex items-center justify-center shadow-md">5</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5 rounded-lg bg-white/10 text-white p-4 border border-[#42AA34] shadow-sm">
+                    <div class="inline-flex items-center gap-1.5">
+                      <span class="material-symbols-outlined text-lg text-[#42AA34]" aria-hidden="true">event_available</span>
+                      <span class="font-label text-label-sm font-bold uppercase tracking-wider text-white">Etapa 5</span>
+                    </div>
+                    <h3 class="font-display text-base font-bold text-white leading-snug">CITA EFECTUADA</h3>
+                    <p class="font-body text-body-sm text-white/90 leading-relaxed max-w-xs">
+                      El cliente llega puntual y la atención se concreta.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-center gap-2 text-white">
+            <span class="material-symbols-outlined text-lg text-[#42AA34]" aria-hidden="true">autorenew</span>
+            <span class="font-body text-body-sm font-semibold tracking-wide">Optimización continua del proceso</span>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 5. SECCIÓN – TU PÁGINA DE AGENDAMIENTO -->
+      <section class="bg-[#FFFFFF] text-light-on-surface py-14 md:py-20">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+            <!-- Columna izquierda: Componentes de la landing page -->
+            <div class="lg:col-span-5 flex flex-col gap-5">
+              <h2 class="font-display text-headline-lg-mobile md:text-headline-lg font-bold text-[#164A87] tracking-tight text-balance">
+                TU LANDING PAGE, PREPARADA PARA GENERAR CITAS.
+              </h2>
+              <p class="font-body text-body-md text-slate-600 leading-relaxed text-pretty max-w-md">
+                Creamos una página de agendamiento donde tus clientes conocen tus servicios, consultan horarios disponibles y reservan su cita en línea.
+              </p>
+
+              <ul class="flex flex-col gap-3 pt-1 font-body text-body-sm text-[#164A87]">
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-base text-[#42AA34] shrink-0" aria-hidden="true">check_circle</span>
+                  <span>Presentación profesional de tus servicios.</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-base text-[#42AA34] shrink-0" aria-hidden="true">check_circle</span>
+                  <span>Calendario con horarios disponibles.</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-base text-[#42AA34] shrink-0" aria-hidden="true">check_circle</span>
+                  <span>Reservas en línea desde cualquier dispositivo.</span>
+                </li>
+                <li class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-base text-[#42AA34] shrink-0" aria-hidden="true">check_circle</span>
+                  <span>Optimización continua para mejorar los agendamientos.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Columna derecha: Representación visual de Landing Page de bienestar en navegador de escritorio -->
+            <div class="lg:col-span-7">
+              <div class="rounded-2xl border border-light-outline-variant bg-light-surface shadow-xl overflow-hidden">
+                <!-- Barra superior de navegador de escritorio -->
+                <div class="bg-azul-profundo px-4 py-2.5 flex items-center justify-between">
+                  <div class="flex items-center gap-1.5" aria-hidden="true">
+                    <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-white/30"></span>
+                  </div>
+                  <span class="font-label text-label-sm text-slate-200">vitalisbienestar.com/agenda</span>
+                  <span class="w-8" aria-hidden="true"></span>
+                </div>
+
+                <!-- Barra de navegación de la landing page -->
+                <div class="bg-light-surface border-b border-light-outline-variant px-4 sm:px-5 py-2.5 flex items-center justify-between">
+                  <div class="flex items-center gap-2">
+                    <span class="w-5 h-5 rounded-full bg-azul-principal text-white flex items-center justify-center text-[10px] font-bold">V</span>
+                    <span class="font-display text-xs font-bold text-azul-profundo">Vitalis Bienestar</span>
+                  </div>
+                  <div class="hidden sm:flex items-center gap-4 font-label text-[11px] text-light-on-surface-variant">
+                    <span>Tratamientos</span>
+                    <span>Especialistas</span>
+                    <span>Testimonios</span>
+                    <span class="rounded-md bg-verde-acento text-azul-profundo font-bold px-2.5 py-1">Agendar cita</span>
+                  </div>
+                </div>
+
+                <div class="p-4 sm:p-5 flex flex-col gap-4 bg-light-surface-container">
+                  <!-- Hero de la landing page de bienestar -->
+                  <div class="rounded-xl bg-azul-profundo text-white p-4 sm:p-5 grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
+                    <div class="sm:col-span-7 flex flex-col gap-2.5">
+                      <div class="inline-flex items-center gap-1.5 text-[11px] font-label text-slate-200">
+                        <span class="material-symbols-outlined text-sm text-verde-acento" aria-hidden="true">star</span>
+                        <span class="font-semibold text-white">4.9</span>
+                        <span>· +1,200 pacientes atendidos</span>
+                      </div>
+                      <h3 class="font-display text-base sm:text-lg font-bold text-white leading-snug">
+                        Recupera tu bienestar con atención personalizada
+                      </h3>
+                      <p class="font-body text-xs text-slate-200 leading-relaxed">
+                        Elige tu tratamiento, consulta los horarios disponibles y reserva tu sesión en línea.
+                      </p>
+                      <div class="pt-0.5 flex flex-wrap items-center gap-2">
+                        <span class="rounded-md bg-verde-acento text-azul-profundo font-label text-[11px] font-bold px-3 py-1.5 uppercase tracking-wide">
+                          Reservar evaluación
+                        </span>
+                        <span class="text-[11px] font-label text-slate-200">Sin filas ni esperas</span>
+                      </div>
+                    </div>
+                    <div class="sm:col-span-5">
+                      <div class="aspect-[4/3] w-full overflow-hidden rounded-lg border border-white/15 bg-azul-principal">
+                        <img src="images/image_19.png" alt="Vista previa ilustrativa de centro de bienestar moderno en una landing page" class="w-full h-full object-cover object-center">
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Cuerpo de la landing: Tratamientos + Calendario mensual -->
+                  <div class="rounded-xl bg-light-surface border border-light-outline-variant shadow-sm p-4 sm:p-5 grid grid-cols-1 sm:grid-cols-12 gap-5 items-start">
+                    <!-- Selección de tratamiento / servicio -->
+                    <div class="sm:col-span-5 flex flex-col gap-2.5 sm:border-r sm:border-light-outline-variant sm:pr-4">
+                      <span class="font-label text-[11px] uppercase tracking-wider text-azul-principal font-bold">1. Elige tu servicio</span>
+
+                      <div class="rounded-lg border-2 border-azul-principal bg-azul-suave/50 p-3 flex flex-col gap-1">
+                        <div class="flex items-center justify-between gap-2">
+                          <span class="font-display text-xs font-bold text-azul-profundo">Evaluación Integral</span>
+                          <span class="material-symbols-outlined text-sm text-azul-principal" aria-hidden="true">check_circle</span>
+                        </div>
+                        <span class="font-body text-[11px] text-light-on-surface-variant">45 min · Presencial</span>
+                      </div>
+
+                      <div class="rounded-lg border border-light-outline-variant bg-light-surface-container p-3 flex flex-col gap-1">
+                        <span class="font-display text-xs font-bold text-azul-profundo">Terapia de Bienestar</span>
+                        <span class="font-body text-[11px] text-light-on-surface-variant">60 min · Sesión guiada</span>
+                      </div>
+
+                      <div class="pt-1 flex items-center gap-1.5 text-[11px] text-light-on-surface-variant font-body">
+                        <span class="material-symbols-outlined text-sm text-verde-texto" aria-hidden="true">verified</span>
+                        <span>Especialistas certificados</span>
+                      </div>
+                    </div>
+
+                    <!-- Calendario mensual + Horarios + Botón -->
+                    <div class="sm:col-span-7 flex flex-col gap-3">
+                      <div class="flex items-center justify-between">
+                        <span class="font-label text-[11px] uppercase tracking-wider text-azul-principal font-bold">2. Fecha y horario</span>
+                        <div class="inline-flex items-center gap-1.5">
+                          <span class="material-symbols-outlined text-base text-light-on-surface-variant" aria-hidden="true">chevron_left</span>
+                          <span class="font-display text-xs font-bold uppercase tracking-wider text-azul-profundo">Julio 2025</span>
+                          <span class="material-symbols-outlined text-base text-azul-principal" aria-hidden="true">chevron_right</span>
+                        </div>
+                      </div>
+
+                      <!-- Cabecera días de la semana -->
+                      <div class="grid grid-cols-7 gap-1 text-center font-label text-[10px] font-semibold uppercase text-light-on-surface-variant">
+                        <span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span>
+                      </div>
+
+                      <!-- Grilla de días del mes -->
+                      <div class="grid grid-cols-7 gap-1 text-center font-label text-xs">
+                        <span class="py-1 text-slate-500"></span>
+                        <span class="py-1 text-slate-500">1</span>
+                        <span class="py-1 text-azul-principal font-semibold">2</span>
+                        <span class="py-1 text-azul-principal font-semibold">3</span>
+                        <span class="py-1 text-azul-principal font-semibold">4</span>
+                        <span class="py-1 text-slate-500">5</span>
+                        <span class="py-1 text-slate-500">6</span>
+
+                        <span class="py-1 text-azul-principal font-semibold">7</span>
+                        <span class="py-1 text-azul-principal font-semibold">8</span>
+                        <span class="py-1 text-azul-principal font-semibold">9</span>
+                        <span class="py-1 text-azul-principal font-semibold">10</span>
+                        <span class="py-1 text-azul-principal font-semibold">11</span>
+                        <span class="py-1 text-slate-500">12</span>
+                        <span class="py-1 text-slate-500">13</span>
+
+                        <span class="py-1 text-azul-principal font-semibold">14</span>
+                        <span class="py-1 text-azul-principal font-semibold">15</span>
+                        <span class="py-1 text-azul-principal font-semibold">16</span>
+                        <span class="py-1 rounded-md bg-azul-principal text-white font-bold shadow-sm">17</span>
+                        <span class="py-1 text-azul-principal font-semibold">18</span>
+                        <span class="py-1 text-slate-500">19</span>
+                        <span class="py-1 text-slate-500">20</span>
+
+                        <span class="py-1 text-azul-principal font-semibold">21</span>
+                        <span class="py-1 text-azul-principal font-semibold">22</span>
+                        <span class="py-1 text-azul-principal font-semibold">23</span>
+                        <span class="py-1 text-azul-principal font-semibold">24</span>
+                        <span class="py-1 text-azul-principal font-semibold">25</span>
+                        <span class="py-1 text-slate-500">26</span>
+                        <span class="py-1 text-slate-500">27</span>
+                      </div>
+
+                      <!-- Horarios disponibles -->
+                      <div class="pt-1 flex flex-col gap-1.5">
+                        <span class="font-label text-[11px] font-semibold text-azul-profundo">Horarios disponibles · Jue 17</span>
+                        <div class="grid grid-cols-3 gap-1.5 text-center font-label text-xs">
+                          <span class="rounded-md bg-azul-suave text-azul-profundo py-1.5">09:30</span>
+                          <span class="rounded-md bg-azul-principal text-white py-1.5 font-bold">11:00</span>
+                          <span class="rounded-md bg-azul-suave text-azul-profundo py-1.5">16:30</span>
+                        </div>
+                      </div>
+
+                      <!-- Botón de reserva -->
+                      <div class="rounded-lg bg-verde-acento text-azul-profundo text-center py-2.5 font-label text-xs font-bold uppercase tracking-wider shadow-sm">
+                        RESERVAR CITA
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. SECCIÓN – AGENTE DE IA PARA WHATSAPP -->
+      <section class="bg-[#164A87] text-white py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+            <!-- Columna izquierda: Contenido -->
+            <div class="lg:col-span-5 flex flex-col gap-6">
+              <div class="flex flex-col gap-4">
+                <h2 class="font-display text-headline-lg-mobile md:text-headline-lg font-bold text-white tracking-tight text-balance">
+                  AUTOMATIZA LA CONFIRMACIÓN Y EL SEGUIMIENTO DE TUS CITAS.
+                </h2>
+                <p class="font-body text-body-md text-white/90 leading-relaxed text-pretty">
+                  Un asistente de inteligencia artificial conectado a WhatsApp confirma las reservas y envía recordatorios automáticos para que tus clientes no olviden sus citas.
+                </p>
+              </div>
+
+              <ul class="divide-y divide-white/15 border-t border-b border-white/15">
+                <li class="py-4 flex items-start gap-3.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">mark_chat_read</span>
+                  <div class="flex flex-col gap-0.5">
+                    <h3 class="font-display text-base font-bold text-white leading-snug">Confirmación automática</h3>
+                    <p class="font-body text-body-sm text-white/85 leading-relaxed">
+                      Tus clientes reciben los datos de su cita por WhatsApp.
+                    </p>
+                  </div>
+                </li>
+
+                <li class="py-4 flex items-start gap-3.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">alarm</span>
+                  <div class="flex flex-col gap-0.5">
+                    <h3 class="font-display text-base font-bold text-white leading-snug">Recordatorios programados</h3>
+                    <p class="font-body text-body-sm text-white/85 leading-relaxed">
+                      Un mensaje automático tres horas antes de cada cita.
+                    </p>
+                  </div>
+                </li>
+
+                <li class="py-4 flex items-start gap-3.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5" aria-hidden="true">schedule</span>
+                  <div class="flex flex-col gap-0.5">
+                    <h3 class="font-display text-base font-bold text-white leading-snug">Comunicación controlada</h3>
+                    <p class="font-body text-body-sm text-white/85 leading-relaxed">
+                      Un solo recordatorio por cita, respetando los horarios establecidos.
+                    </p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Columna derecha: Espacio 16:9 preparado para video demostrativo -->
+            <div class="lg:col-span-7">
+              <div class="relative aspect-video w-full rounded-2xl overflow-hidden border border-white/20 shadow-2xl bg-[#0B2C5C]">
+                <img src="images/image_20.png" alt="Vista previa del panel de gestión y conversaciones automatizadas por WhatsApp" class="w-full h-full object-cover object-center">
+                <div class="absolute inset-0 bg-[#164A87]/15 flex items-center justify-center">
+                  <button type="button" aria-label="Reproducir video demostrativo del agente de inteligencia artificial" class="w-16 h-16 rounded-full bg-white/95 hover:bg-white text-[#164A87] shadow-xl ring-4 ring-white/30 flex items-center justify-center transition-transform hover:scale-105 cursor-pointer">
+                    <span class="material-symbols-outlined text-4xl ml-0.5" aria-hidden="true">play_arrow</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. SECCIÓN – PORTAFOLIO Y EXPERIENCIA -->
+      
+
+      <!-- 8. SECCIÓN – PLANES DE AGENDA RENTABLE + TABLA COMPARATIVA -->
+      
+
+      <!-- 10. PREGUNTAS FRECUENTES -->
+      <section class="bg-[#FFFFFF] text-light-on-surface py-16 md:py-24">
+        <div class="max-w-4xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-10">
+
+          <div class="text-center">
+            <h2 class="font-display text-headline-lg-mobile md:text-headline-lg font-bold text-[#164A87] tracking-tight">
+              PREGUNTAS FRECUENTES.
+            </h2>
+          </div>
+
+          <div class="flex flex-col divide-y divide-slate-200 border-t border-b border-slate-200">
+            <details class="group py-5" open>
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-lg font-bold text-[#164A87]">
+                <span>¿Qué incluye el servicio Agenda Rentable?</span>
+                <span class="material-symbols-outlined text-[#42AA34] transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-slate-600 leading-relaxed">
+                Integra planificación y administración de campañas publicitarias, producción de videos y diseños gráficos, creación y optimización continua de una landing page, sistema de agendamiento, agente de inteligencia artificial para confirmación y recordatorios por WhatsApp e informe mensual de resultados.
+              </p>
+            </details>
+
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-lg font-bold text-[#164A87]">
+                <span>¿Cómo funciona la página de agendamiento y su optimización?</span>
+                <span class="material-symbols-outlined text-[#42AA34] transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-slate-600 leading-relaxed">
+                Recibe a los visitantes de tus campañas, presenta tus servicios y facilita la reserva mediante calendario o formulario integrado. Además, analizamos el comportamiento de los visitantes para optimizar su contenido y mejorar la tasa de agendamiento.
+              </p>
+            </details>
+
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-lg font-bold text-[#164A87]">
+                <span>¿Cómo confirma y recuerda las citas el agente de WhatsApp?</span>
+                <span class="material-symbols-outlined text-[#42AA34] transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-slate-600 leading-relaxed">
+                Al registrarse una cita en la landing page, el agente envía automáticamente la confirmación por WhatsApp con fecha y hora (indicando dónde comunicarse si requiere cambios) y un único recordatorio 3 horas antes, sin enviar mensajes antes de las 9:00 a. m.
+              </p>
+            </details>
+
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-lg font-bold text-[#164A87]">
+                <span>¿La inversión publicitaria está incluida en el servicio?</span>
+                <span class="material-symbols-outlined text-[#42AA34] transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-slate-600 leading-relaxed">
+                No. La inversión publicitaria destinada a Meta Ads no está incluida y se destina directamente a la plataforma según el presupuesto de tu empresa.
+              </p>
+            </details>
+
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-lg font-bold text-[#164A87]">
+                <span>¿Qué sucede después de contratar el servicio?</span>
+                <span class="material-symbols-outlined text-[#42AA34] transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-slate-600 leading-relaxed">
+                Iniciamos con la reunión estratégica de marketing y ventas para conocer tus servicios, definir el público objetivo, planificar la producción publicitaria, estructurar tu landing page y conectar el sistema de agendamiento con WhatsApp.
+              </p>
+            </details>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER OFICIAL -->
+    <footer id="contacto-footer" class="w-full bg-azul-profundo text-white border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-16">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-10 border-b border-white/15">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <a href="../descubre-oficial/DescubreOficial.html" class="flex items-center gap-gutter-sm w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verde-acento rounded">
+              <img src="images/image_1.png" alt="Logotipo Expándete Más" class="w-10 h-10 rounded object-cover">
+            </a>
+            <p class="font-headline text-body-md font-bold text-white">
+              Generamos crecimiento empresarial.
+            </p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-white/85 text-pretty max-w-sm">
+              Marketing, gestión empresarial, capacitación y tecnología para acompañar a emprendedores y empresas en cada etapa de su desarrollo.
+            </p>
+          </div>
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              SERVICIOS
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="#top" class="font-body text-body-sm text-verde-acento font-semibold hover:text-white transition-colors duration-state-change">Agenda Rentable</a></li>
+              <li><a href="../ventas-whatsapp/VentasWhatsapp.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Impulso Comercial</a></li>
+              <li><a href="../sitios-web/SitiosWeb.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Sitios Web</a></li>
+              <li><a href="../tiendas-en-linea/TiendasEnLinea.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Tiendas en Línea</a></li>
+              <li><a href="../crea/Crea.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">CREA — Gestión Empresarial</a></li>
+              <li><a href="../afina/Afina.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">AFINA — Capacitación</a></li>
+              <li><a href="../descubre-oficial/DescubreOficial.html#servicios-tecnologia" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Soluciones Tecnológicas</a></li>
+            </ul>
+          </div>
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              COMUNIDAD Y RECURSOS
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="../descubre-oficial/DescubreOficial.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Descubre</a></li>
+              <li><a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Gimnasio Empresarial</a></li>
+              <li><a href="../recursos-gratis/RecursosGratis.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Recursos Gratis</a></li>
+              <li><a href="../descubre-oficial/DescubreOficial.html#club" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Club Expándete Más</a></li>
+            </ul>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              CONTACTO
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="mailto:contacto@expandetemas.com" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">contacto@expandetemas.com</a></li>
+              <li class="font-body text-body-sm text-white/90">Teléfono: Por definir</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-white/80">
+            © Expándete Más. Todos los derechos reservados.
+          </p>
+          <a href="#top" class="font-body text-body-sm text-white/80 hover:text-verde-acento transition-colors duration-state-change">
+            Volver arriba ↑
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      var icon = document.getElementById('mobile-menu-icon');
+      var mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (toggle && menu && icon) {
+        toggle.addEventListener('click', function () {
+          var isHidden = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden');
+          toggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+          icon.textContent = isHidden ? 'close' : 'menu';
+        });
+
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            menu.classList.add('hidden');
+            toggle.setAttribute('aria-expanded', 'false');
+            icon.textContent = 'menu';
+          });
+        });
+      }
+
+      // Desplazamiento suave sin preseleccionar ningún plan ni completar campos
+      document.querySelectorAll('.smooth-scroll-btn').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          var targetId = btn.getAttribute('href');
+          if (!targetId || targetId.charAt(0) !== '#') return;
+          var targetEl = document.querySelector(targetId);
+          if (!targetEl) return;
+          e.preventDefault();
+          targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          if (targetId === '#formulario-plan') {
+            setTimeout(function () {
+              var input = document.getElementById('lead-nombre');
+              if (input) input.focus();
+            }, 350);
+          }
+        });
+      });
+
+      // Manejo del formulario preparado para CRM (solicitud de reunión)
+      window.__solicitudesReunion = window.__solicitudesReunion || [];
+      document.querySelectorAll('.lead-form').forEach(function (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          if (typeof form.reportValidity === 'function' && !form.reportValidity()) {
+            return;
+          }
+
+          var nombreField = form.querySelector('#lead-nombre');
+          var actividadField = form.querySelector('#lead-actividad');
+          var whatsappField = form.querySelector('#lead-whatsapp');
+          var ciudadField = form.querySelector('#lead-ciudad');
+          var planField = form.querySelector('#select-plan');
+
+          var solicitud = {
+            tipo: 'solicitud_reunion',
+            servicio: 'agenda_rentable',
+            estado: 'pendiente_coordinacion',
+            nombresApellidos: nombreField ? nombreField.value.trim() : '',
+            actividadEmpresa: actividadField ? actividadField.value.trim() : '',
+            whatsapp: whatsappField ? whatsappField.value.trim() : '',
+            ciudad: ciudadField ? ciudadField.value.trim() : '',
+            planInteres: planField ? planField.value : '',
+            fechaRegistro: new Date().toISOString()
+          };
+
+          window.__solicitudesReunion.push(solicitud);
+          form.dataset.lastSubmission = JSON.stringify(solicitud);
+          form.dispatchEvent(new CustomEvent('solicitud-reunion', { detail: solicitud, bubbles: true }));
+
+          var feedback = form.querySelector('.form-feedback');
+          if (feedback) {
+            feedback.textContent = '¡Gracias por contactarnos! Hemos recibido tus datos. Un asesor de Expándete Más se contactará contigo pronto.';
+            feedback.classList.remove('hidden');
+          }
+          var toast = document.getElementById('agenda-form-toast');
+          if (toast) {
+            toast.classList.remove('hidden');
+            clearTimeout(window.__agendaToastTimer);
+            window.__agendaToastTimer = setTimeout(function () {
+              toast.classList.add('hidden');
+            }, 5000);
+          }
+          form.reset();
+        });
+      });
+    })();
+  </script>
+
+  <div id="agenda-form-toast" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 max-w-sm bg-azul-profundo text-white px-5 py-4 rounded-lg shadow-2xl border border-verde-acento">
+    <div class="flex items-start gap-3">
+      <span class="material-symbols-outlined text-xl text-verde-acento shrink-0" aria-hidden="true">check_circle</span>
+      <p class="font-body text-sm leading-snug">¡Gracias por contactarnos! Un asesor de Expándete Más se contactará contigo pronto.</p>
+    </div>
+  </div>
+
+
+</body></html>

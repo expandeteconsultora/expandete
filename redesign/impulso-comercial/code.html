@@ -1,0 +1,1252 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IMPULSO COMERCIAL | Expándete Más</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'azul-principal': '#134387',
+        'azul-profundo': '#0B2C5C',
+        'verde-acento': '#43AA33',
+        'on-verde-acento': '#012200',
+        'verde-texto': '#056E00',
+        'verde-suave': '#F7FFEE',
+        'azul-suave': '#EDF0FF',
+        'azul-borde': '#D8E2FF',
+        'light-primary': '#134387',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EDF0FF',
+        'light-on-primary-container': '#0B2C5C',
+        'light-secondary': '#0B2C5C',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-low': '#FEFBFF',
+        'light-surface-container': '#F1F0F7',
+        'light-surface-container-high': '#E2E2E8',
+        'light-on-surface': '#1A1B20',
+        'light-on-surface-variant': '#45474C',
+        'light-outline': '#76777C',
+        'light-outline-variant': '#DFE2EE',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'hover-card': '220ms',
+        'state-change': '200ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'hover-card': '0ms',
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'hover-card': 'cubic-bezier(0.2, 0, 0, 1)',
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Sora:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    @keyframes impulsoMarquee {
+      0% {
+        transform: translate3d(0, 0, 0);
+      }
+      100% {
+        transform: translate3d(-50%, 0, 0);
+      }
+    }
+
+    .impulso-marquee-track {
+      display: flex;
+      width: max-content;
+      animation: impulsoMarquee 28s linear infinite;
+      will-change: transform;
+    }
+
+    .impulso-marquee-track-slow {
+      display: flex;
+      width: max-content;
+      animation: impulsoMarquee 32s linear infinite;
+      will-change: transform;
+    }
+
+    .impulso-marquee-wrapper:hover .impulso-marquee-track,
+    .impulso-marquee-wrapper:focus-within .impulso-marquee-track,
+    .impulso-marquee-wrapper:hover .impulso-marquee-track-slow,
+    .impulso-marquee-wrapper:focus-within .impulso-marquee-track-slow {
+      animation-play-state: paused;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .impulso-marquee-track,
+      .impulso-marquee-track-slow {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body id="top" class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- NAVEGACIÓN PRINCIPAL -->
+    <header class="sticky top-0 z-50 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
+        <div class="flex items-center justify-between h-20 gap-gutter-md">
+          <a href="../descubre-oficial/DescubreOficial.html#portada" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal rounded p-1">
+            <img src="images/image_1.png" alt="Logotipo Expándete Más" class="w-10 h-10 rounded object-cover">
+            <div class="flex items-baseline gap-0.5">
+              <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-azul-profundo">expándete</span>
+              <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-verde-texto">+</span>
+            </div>
+          </a>
+
+          <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-gutter-lg">
+            <a href="../descubre-oficial/DescubreOficial.html#portada" class="font-label text-label-lg text-light-on-surface-variant hover:text-azul-principal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal rounded px-2 py-1 transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">DESCUBRE</span>
+            </a>
+            <a href="../descubre-oficial/DescubreOficial.html#servicios" class="font-label text-label-lg text-azul-principal hover:text-azul-profundo focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal rounded px-2 py-1 transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">SERVICIOS</span>
+            </a>
+            <a href="../descubre-oficial/DescubreOficial.html#club" class="font-label text-label-lg text-light-on-surface-variant hover:text-azul-principal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal rounded px-2 py-1 transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">CLUB EXPÁNDETE MÁS</span>
+            </a>
+            <a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-azul-principal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal rounded px-2 py-1 transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">EL GIMNASIO EMPRESARIAL</span>
+            </a>
+            <a href="../recursos-gratis/RecursosGratis.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-azul-principal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal rounded px-2 py-1 transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">RECURSOS DIGITALES</span>
+            </a>
+          </nav>
+
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface text-azul-principal hover:bg-azul-suave focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal transition-colors duration-state-change ease-state-change">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-xl" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" aria-label="Menú móvil" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex flex-col gap-gutter-sm">
+          <a href="../descubre-oficial/DescubreOficial.html#portada" class="mobile-nav-link font-label text-label-lg text-light-on-surface hover:bg-light-surface-container rounded px-gutter-md py-3 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">DESCUBRE</span>
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#servicios" class="mobile-nav-link font-label text-label-lg text-azul-principal bg-azul-suave rounded px-gutter-md py-3">
+            <span data-design-text-token="label-lg">SERVICIOS</span>
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#club" class="mobile-nav-link font-label text-label-lg text-light-on-surface hover:bg-light-surface-container rounded px-gutter-md py-3 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">CLUB EXPÁNDETE MÁS</span>
+          </a>
+          <a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="mobile-nav-link font-label text-label-lg text-light-on-surface hover:bg-light-surface-container rounded px-gutter-md py-3 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">EL GIMNASIO EMPRESARIAL</span>
+          </a>
+          <a href="../recursos-gratis/RecursosGratis.html" class="mobile-nav-link font-label text-label-lg text-light-on-surface hover:bg-light-surface-container rounded px-gutter-md py-3 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">RECURSOS DIGITALES</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- SECCIÓN 1. PORTADA PRINCIPAL (HERO) -->
+      <section class="bg-azul-principal text-light-on-primary py-16 md:py-20 lg:py-24">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+
+            <!-- Columna izquierda -->
+            <div class="lg:col-span-5 flex flex-col gap-6">
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg font-bold text-light-on-primary tracking-tight text-balance">
+                Haz que tus redes sociales generen más <span class="text-verde-acento">oportunidades de venta</span>.
+              </h1>
+
+              <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-slate-100 leading-relaxed text-pretty max-w-xl">
+                Impulsa la presencia digital de tu empresa con videos  y campañas publicitarias.</p>
+
+              <div class="pt-2">
+                <a href="#planes" data-design-component="button-primary" class="inline-flex items-center justify-center rounded-sm bg-verde-acento text-azul-profundo px-9 py-4 font-label text-label-lg font-bold uppercase tracking-wider shadow-lg transition-colors duration-state-change hover:bg-light-surface hover:text-azul-profundo focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-verde-acento">
+                  VER PLANES
+                </a>
+              </div>
+            </div>
+
+            <!-- Columna derecha -->
+            <div class="lg:col-span-7 flex items-center justify-center">
+              <div class="relative w-full">
+                <img src="images/image_2.png" alt="Laptop con página de Facebook empresarial, reacciones de redes sociales y mensajes de clientes interesados por WhatsApp" class="block w-full h-auto max-w-full object-contain">
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN 2. LA EXPERIENCIA DE TRABAJAR CON EXPÁNDETE MÁS -->
+      <section class="bg-light-surface text-light-on-surface py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12">
+
+          <div class="max-w-3xl mx-auto text-center">
+            <h2 class="font-display text-[28px] leading-tight md:text-[36px] lg:text-[40px] font-bold text-azul-profundo tracking-tight text-balance">
+              LA EXPERIENCIA DE TRABAJAR CON EXPÁNDETE MÁS
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
+            <!-- Video Testimonial 1: Tasty Chicken -->
+            <article class="flex flex-col gap-4 group">
+              <div class="relative aspect-video w-full overflow-hidden rounded-lg bg-azul-profundo shadow-md">
+                <img src="images/image_3.png" alt="Testimonio en video de Tasty Chicken sobre su experiencia con Expándete Más" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]">
+                <div class="absolute inset-0 bg-azul-profundo/30 pointer-events-none" aria-hidden="true"></div>
+                <button type="button" data-destination="Video testimonial Tasty Chicken" aria-label="Reproducir testimonio de Tasty Chicken" class="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
+                  <span class="w-16 h-16 md:w-20 md:h-20 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                    <span class="material-symbols-outlined text-[36px] md:text-[42px] ml-1" aria-hidden="true">play_arrow</span>
+                  </span>
+                </button>
+              </div>
+              <div class="flex items-center justify-between px-1">
+                <h3 class="font-display text-xl font-bold text-azul-profundo">Tasty Chicken</h3>
+                <span class="font-body text-sm font-medium text-slate-500">Testimonio en video</span>
+              </div>
+            </article>
+
+            <!-- Video Testimonial 2: America Tour -->
+            <article class="flex flex-col gap-4 group">
+              <div class="relative aspect-video w-full overflow-hidden rounded-lg bg-azul-profundo shadow-md">
+                <img src="images/image_4.png" alt="Testimonio en video de America Tour sobre su experiencia con Expándete Más" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]">
+                <div class="absolute inset-0 bg-azul-profundo/30 pointer-events-none" aria-hidden="true"></div>
+                <button type="button" data-destination="Video testimonial America Tour" aria-label="Reproducir testimonio de America Tour" class="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
+                  <span class="w-16 h-16 md:w-20 md:h-20 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                    <span class="material-symbols-outlined text-[36px] md:text-[42px] ml-1" aria-hidden="true">play_arrow</span>
+                  </span>
+                </button>
+              </div>
+              <div class="flex items-center justify-between px-1">
+                <h3 class="font-display text-xl font-bold text-azul-profundo">America Tour</h3>
+                <span class="font-body text-sm font-medium text-slate-500">Testimonio en video</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="flex justify-center pt-2">
+            <a href="#planes" class="inline-flex items-center justify-center rounded-sm bg-azul-principal text-white px-9 py-4 font-label text-label-lg font-bold uppercase tracking-wider shadow-md transition-colors duration-state-change hover:bg-azul-profundo focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-azul-principal">
+              VER PLANES
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECCIÓN 3A. PRODUCCIÓN AUDIOVISUAL -->
+      <section class="bg-azul-principal text-white py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12">
+
+          <div class="max-w-3xl mx-auto text-center flex flex-col gap-3">
+            <h2 class="font-display text-[28px] leading-tight md:text-[36px] lg:text-[40px] font-bold text-white tracking-tight text-balance">
+              PRODUCCIÓN AUDIOVISUAL
+            </h2>
+            <p class="font-body text-base md:text-lg text-slate-100 leading-relaxed text-pretty">
+              Videos publicitarios grabados para marcas y empresas.
+            </p>
+          </div>
+
+          <div class="impulso-marquee-wrapper relative overflow-hidden py-2">
+            <!-- Difuminado lateral para transición suave -->
+            <div class="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 sm:w-16 bg-gradient-to-r from-azul-principal to-transparent" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 sm:w-16 bg-gradient-to-l from-azul-principal to-transparent" aria-hidden="true"></div>
+
+            <div class="impulso-marquee-track">
+              <!-- Conjunto principal -->
+              <div class="flex items-start gap-6 pr-6 shrink-0">
+                <!-- Marca 1: D'Cecy Cafetería -->
+                <article class="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
+                  <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
+                    <img src="images/image_5.png" alt="Video publicitario vertical para D&#39;Cecy Cafetería" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]">
+                    <div class="absolute inset-0 bg-azul-profundo/25 pointer-events-none" aria-hidden="true"></div>
+                    <button type="button" data-destination="Video publicitario D&#39;Cecy Cafetería" aria-label="Reproducir video publicitario de D&#39;Cecy Cafetería" class="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
+                      <span class="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                        <span class="material-symbols-outlined text-[32px] ml-0.5" aria-hidden="true">play_arrow</span>
+                      </span>
+                    </button>
+                  </div>
+                  <h3 class="font-display text-lg font-bold text-white text-center">D&#39;Cecy Cafetería</h3>
+                </article>
+
+                <!-- Marca 2: Corporación Romero Abogados & Consultores -->
+                <article class="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
+                  <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
+                    <img src="images/image_6.png" alt="Video publicitario vertical para Corporación Romero Abogados &amp; Consultores" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]">
+                    <div class="absolute inset-0 bg-azul-profundo/25 pointer-events-none" aria-hidden="true"></div>
+                    <button type="button" data-destination="Video publicitario Corporación Romero Abogados &amp; Consultores" aria-label="Reproducir video publicitario de Corporación Romero Abogados &amp; Consultores" class="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
+                      <span class="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                        <span class="material-symbols-outlined text-[32px] ml-0.5" aria-hidden="true">play_arrow</span>
+                      </span>
+                    </button>
+                  </div>
+                  <h3 class="font-display text-lg font-bold text-white text-center">Corporación Romero Abogados &amp; Consultores</h3>
+                </article>
+
+                <!-- Marca 3: Brigitte Podología -->
+                <article class="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
+                  <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
+                    <img src="images/image_7.png" alt="Video publicitario vertical para Brigitte Podología" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]">
+                    <div class="absolute inset-0 bg-azul-profundo/25 pointer-events-none" aria-hidden="true"></div>
+                    <button type="button" data-destination="Video publicitario Brigitte Podología" aria-label="Reproducir video publicitario de Brigitte Podología" class="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
+                      <span class="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                        <span class="material-symbols-outlined text-[32px] ml-0.5" aria-hidden="true">play_arrow</span>
+                      </span>
+                    </button>
+                  </div>
+                  <h3 class="font-display text-lg font-bold text-white text-center">Brigitte Podología</h3>
+                </article>
+
+                <!-- Marca 4: Tasty Chicken -->
+                <article class="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
+                  <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
+                    <img src="images/image_8.png" alt="Video publicitario vertical para Tasty Chicken" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]">
+                    <div class="absolute inset-0 bg-azul-profundo/25 pointer-events-none" aria-hidden="true"></div>
+                    <button type="button" data-destination="Video publicitario Tasty Chicken" aria-label="Reproducir video publicitario de Tasty Chicken" class="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
+                      <span class="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                        <span class="material-symbols-outlined text-[32px] ml-0.5" aria-hidden="true">play_arrow</span>
+                      </span>
+                    </button>
+                  </div>
+                  <h3 class="font-display text-lg font-bold text-white text-center">Tasty Chicken</h3>
+                </article>
+              </div>
+
+              <!-- Conjunto duplicado para bucle continuo sin cortes -->
+              <div class="flex items-start gap-6 pr-6 shrink-0" aria-hidden="true">
+                <article class="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
+                  <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
+                    <img src="images/image_5.png" alt class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]">
+                    <div class="absolute inset-0 bg-azul-profundo/25 pointer-events-none"></div>
+                    <button type="button" tabindex="-1" data-destination="Video publicitario D&#39;Cecy Cafetería" class="route-btn absolute inset-0 flex items-center justify-center">
+                      <span class="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                        <span class="material-symbols-outlined text-[32px] ml-0.5">play_arrow</span>
+                      </span>
+                    </button>
+                  </div>
+                  <h3 class="font-display text-lg font-bold text-white text-center">D&#39;Cecy Cafetería</h3>
+                </article>
+
+                <article class="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
+                  <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
+                    <img src="images/image_6.png" alt class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]">
+                    <div class="absolute inset-0 bg-azul-profundo/25 pointer-events-none"></div>
+                    <button type="button" tabindex="-1" data-destination="Video publicitario Corporación Romero Abogados &amp; Consultores" class="route-btn absolute inset-0 flex items-center justify-center">
+                      <span class="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                        <span class="material-symbols-outlined text-[32px] ml-0.5">play_arrow</span>
+                      </span>
+                    </button>
+                  </div>
+                  <h3 class="font-display text-lg font-bold text-white text-center">Corporación Romero Abogados &amp; Consultores</h3>
+                </article>
+
+                <article class="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
+                  <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
+                    <img src="images/image_7.png" alt class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]">
+                    <div class="absolute inset-0 bg-azul-profundo/25 pointer-events-none"></div>
+                    <button type="button" tabindex="-1" data-destination="Video publicitario Brigitte Podología" class="route-btn absolute inset-0 flex items-center justify-center">
+                      <span class="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                        <span class="material-symbols-outlined text-[32px] ml-0.5">play_arrow</span>
+                      </span>
+                    </button>
+                  </div>
+                  <h3 class="font-display text-lg font-bold text-white text-center">Brigitte Podología</h3>
+                </article>
+
+                <article class="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
+                  <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
+                    <img src="images/image_8.png" alt class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]">
+                    <div class="absolute inset-0 bg-azul-profundo/25 pointer-events-none"></div>
+                    <button type="button" tabindex="-1" data-destination="Video publicitario Tasty Chicken" class="route-btn absolute inset-0 flex items-center justify-center">
+                      <span class="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                        <span class="material-symbols-outlined text-[32px] ml-0.5">play_arrow</span>
+                      </span>
+                    </button>
+                  </div>
+                  <h3 class="font-display text-lg font-bold text-white text-center">Tasty Chicken</h3>
+                </article>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECCIÓN 3B. VIDEOS CON INTELIGENCIA ARTIFICIAL -->
+      <section class="bg-azul-principal text-white py-16 md:py-24 border-t border-white/15">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12">
+
+          <div class="max-w-3xl mx-auto text-center flex flex-col gap-3">
+            <h2 class="font-display text-[28px] leading-tight md:text-[36px] lg:text-[40px] font-bold text-white tracking-tight text-balance">
+              VIDEOS CON INTELIGENCIA ARTIFICIAL
+            </h2>
+            <p class="font-body text-base md:text-lg text-slate-100 leading-relaxed text-pretty">
+              Videos creativos generados con IA para redes sociales.
+            </p>
+          </div>
+
+          <div class="impulso-marquee-wrapper relative overflow-hidden py-2">
+            <!-- Difuminado lateral para transición suave -->
+            <div class="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 sm:w-16 bg-gradient-to-r from-azul-principal to-transparent" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 sm:w-16 bg-gradient-to-l from-azul-principal to-transparent" aria-hidden="true"></div>
+
+            <div class="impulso-marquee-track-slow">
+              <!-- Conjunto principal -->
+              <div class="flex items-start gap-6 pr-6 shrink-0">
+                <!-- Ejemplo IA 1 -->
+                <article class="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
+                  <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
+                    <span class="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
+                      Video IA
+                    </span>
+                    <button type="button" data-destination="Video con IA — Ejemplo 1" aria-label="Reproducir ejemplo 1 de video generado con inteligencia artificial" class="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
+                      <span class="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                        <span class="material-symbols-outlined text-[32px] ml-0.5" aria-hidden="true">play_arrow</span>
+                      </span>
+                    </button>
+                  </div>
+                  <h3 class="font-display text-lg font-bold text-white text-center">Anuncio comercial con IA</h3>
+                </article>
+
+                <!-- Ejemplo IA 2 -->
+                <article class="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
+                  <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
+                    <span class="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
+                      Video IA
+                    </span>
+                    <button type="button" data-destination="Video con IA — Ejemplo 2" aria-label="Reproducir ejemplo 2 de video generado con inteligencia artificial" class="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
+                      <span class="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                        <span class="material-symbols-outlined text-[32px] ml-0.5" aria-hidden="true">play_arrow</span>
+                      </span>
+                    </button>
+                  </div>
+                  <h3 class="font-display text-lg font-bold text-white text-center">Presentador virtual</h3>
+                </article>
+
+                <!-- Ejemplo IA 3 -->
+                <article class="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
+                  <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
+                    <span class="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
+                      Video IA
+                    </span>
+                    <button type="button" data-destination="Video con IA — Ejemplo 3" aria-label="Reproducir ejemplo 3 de video generado con inteligencia artificial" class="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
+                      <span class="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                        <span class="material-symbols-outlined text-[32px] ml-0.5" aria-hidden="true">play_arrow</span>
+                      </span>
+                    </button>
+                  </div>
+                  <h3 class="font-display text-lg font-bold text-white text-center">Producto en movimiento</h3>
+                </article>
+
+                <!-- Ejemplo IA 4 -->
+                <article class="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
+                  <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
+                    <span class="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
+                      Video IA
+                    </span>
+                    <button type="button" data-destination="Video con IA — Ejemplo 4" aria-label="Reproducir ejemplo 4 de video generado con inteligencia artificial" class="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
+                      <span class="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                        <span class="material-symbols-outlined text-[32px] ml-0.5" aria-hidden="true">play_arrow</span>
+                      </span>
+                    </button>
+                  </div>
+                  <h3 class="font-display text-lg font-bold text-white text-center">Reel creativo para redes</h3>
+                </article>
+              </div>
+
+              <!-- Conjunto duplicado para bucle continuo sin cortes -->
+              <div class="flex items-start gap-6 pr-6 shrink-0" aria-hidden="true">
+                <article class="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
+                  <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
+                    <span class="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
+                      Video IA
+                    </span>
+                    <button type="button" tabindex="-1" data-destination="Video con IA — Ejemplo 1" class="route-btn absolute inset-0 flex items-center justify-center">
+                      <span class="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                        <span class="material-symbols-outlined text-[32px] ml-0.5">play_arrow</span>
+                      </span>
+                    </button>
+                  </div>
+                  <h3 class="font-display text-lg font-bold text-white text-center">Anuncio comercial con IA</h3>
+                </article>
+
+                <article class="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
+                  <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
+                    <span class="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
+                      Video IA
+                    </span>
+                    <button type="button" tabindex="-1" data-destination="Video con IA — Ejemplo 2" class="route-btn absolute inset-0 flex items-center justify-center">
+                      <span class="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                        <span class="material-symbols-outlined text-[32px] ml-0.5">play_arrow</span>
+                      </span>
+                    </button>
+                  </div>
+                  <h3 class="font-display text-lg font-bold text-white text-center">Presentador virtual</h3>
+                </article>
+
+                <article class="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
+                  <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
+                    <span class="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
+                      Video IA
+                    </span>
+                    <button type="button" tabindex="-1" data-destination="Video con IA — Ejemplo 3" class="route-btn absolute inset-0 flex items-center justify-center">
+                      <span class="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                        <span class="material-symbols-outlined text-[32px] ml-0.5">play_arrow</span>
+                      </span>
+                    </button>
+                  </div>
+                  <h3 class="font-display text-lg font-bold text-white text-center">Producto en movimiento</h3>
+                </article>
+
+                <article class="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
+                  <div class="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
+                    <span class="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
+                      Video IA
+                    </span>
+                    <button type="button" tabindex="-1" data-destination="Video con IA — Ejemplo 4" class="route-btn absolute inset-0 flex items-center justify-center">
+                      <span class="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
+                        <span class="material-symbols-outlined text-[32px] ml-0.5">play_arrow</span>
+                      </span>
+                    </button>
+                  </div>
+                  <h3 class="font-display text-lg font-bold text-white text-center">Reel creativo para redes</h3>
+                </article>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECCIÓN 4. PLANES Y PRECIOS -->
+      <section id="planes" class="bg-light-surface text-light-on-surface py-16 md:py-24 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-10 md:gap-12">
+
+          <div class="max-w-3xl mx-auto text-center flex flex-col gap-3">
+            <h2 class="font-display text-[28px] leading-tight md:text-[36px] lg:text-[40px] font-bold text-azul-profundo tracking-tight text-balance">
+              PLANES DE GESTIÓN DE REDES SOCIALES Y PUBLICIDAD
+            </h2>
+            <p class="font-body text-base md:text-lg text-slate-600 leading-relaxed text-pretty">Incluye  producción de piezas publicitarias, publicación en redes sociales y gestión de campañas para tu empresa y ase<span style="font-size: 1.125rem; text-wrap-mode: initial;">soria en tu proceso de ventas </span></p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 md:gap-8 items-stretch">
+
+            <!-- PLAN 1 -->
+            <article class="group h-full rounded-2xl border border-slate-200 bg-white p-7 md:p-8 shadow-sm flex flex-col gap-6 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
+              <div class="flex flex-col gap-2 pb-5 border-b border-slate-100 transition-colors duration-300 group-hover:border-white/15">
+                <h3 class="font-display text-base sm:text-lg font-bold uppercase tracking-wide text-[#134487] leading-snug transition-colors duration-300 group-hover:text-white">
+                  PLAN 1: GESTIÓN DE REDES CON VIDEOS IA
+                </h3>
+                <div class="flex items-baseline gap-2 text-[#134487] transition-colors duration-300 group-hover:text-white">
+                  <span class="font-display text-4xl font-extrabold tracking-tight tabular-nums">S/ 700</span>
+                  <span class="font-body text-base font-medium text-slate-500 transition-colors duration-300 group-hover:text-slate-200">mensuales</span>
+                </div>
+              </div>
+
+              <ul class="flex-1 flex flex-col gap-3 font-body text-sm md:text-base text-slate-700 leading-relaxed transition-colors duration-300 group-hover:text-slate-100">
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>Reunión inicial para definir objetivos de ventas y proceso comercial.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>Publicación de diseños y videos en redes sociales.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>Gestión de campañas publicitarias en redes sociales.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span class="font-semibold text-slate-900 transition-colors duration-300 group-hover:text-white">Total de piezas publicitarias: 12.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span class="font-bold italic text-slate-900 transition-colors duration-300 group-hover:text-white">2 videos publicitarios generados con inteligencia artificial (hasta 30 segundos cada uno).</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>10 diseños publicitarios.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>Informes de resultados.</span>
+                </li>
+              </ul>
+
+              <a href="#formulario-plan" data-servicio="Plan 1: S/ 700 – Gestión de Redes con Videos IA" class="plan-select-btn mt-auto w-full inline-flex items-center justify-center rounded-lg bg-[#134487] text-white px-6 py-3.5 font-display text-sm font-bold uppercase tracking-wider shadow-sm hover:bg-[#0B2C5C] group-hover:bg-verde-acento group-hover:text-azul-profundo group-hover:hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-300">
+                ME INTERESA
+              </a>
+            </article>
+
+            <!-- PLAN 2 -->
+            <article class="group h-full rounded-2xl border border-slate-200 bg-white p-7 md:p-8 shadow-sm flex flex-col gap-6 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
+              <div class="flex flex-col gap-2 pb-5 border-b border-slate-100 transition-colors duration-300 group-hover:border-white/15">
+                <h3 class="font-display text-base sm:text-lg font-bold uppercase tracking-wide text-[#134487] leading-snug transition-colors duration-300 group-hover:text-white">
+                  PLAN 2: GESTIÓN DE REDES CON VIDEOS IA Y GRABACIÓN PRESENCIAL 1
+                </h3>
+                <div class="flex items-baseline gap-2 text-[#134487] transition-colors duration-300 group-hover:text-white">
+                  <span class="font-display text-4xl font-extrabold tracking-tight tabular-nums">S/ 950</span>
+                  <span class="font-body text-base font-medium text-slate-500 transition-colors duration-300 group-hover:text-slate-200">mensuales</span>
+                </div>
+              </div>
+
+              <ul class="flex-1 flex flex-col gap-3 font-body text-sm md:text-base text-slate-700 leading-relaxed transition-colors duration-300 group-hover:text-slate-100">
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>Reunión inicial para definir objetivos de ventas y proceso comercial.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>Publicación de diseños y videos en redes sociales.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>Gestión de campañas publicitarias en redes sociales.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span class="font-semibold text-slate-900 transition-colors duration-300 group-hover:text-white">Total de piezas publicitarias: 14.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>1 jornada de grabación presencial.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>2 videos publicitarios con grabación presencial (15 a 40 segundos cada uno).</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>1 video publicitario generado con inteligencia artificial (hasta 30 segundos).</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>11 diseños publicitarios.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>Informes de resultados.</span>
+                </li>
+              </ul>
+
+              <a href="#formulario-plan" data-servicio="Plan 2: S/ 950 – Gestión de Redes con Videos IA y Grabación Presencial 1" class="plan-select-btn mt-auto w-full inline-flex items-center justify-center rounded-lg bg-[#134487] text-white px-6 py-3.5 font-display text-sm font-bold uppercase tracking-wider shadow-sm hover:bg-[#0B2C5C] group-hover:bg-verde-acento group-hover:text-azul-profundo group-hover:hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-300">
+                ME INTERESA
+              </a>
+            </article>
+
+            <!-- PLAN 3 -->
+            <article class="group h-full rounded-2xl border border-slate-200 bg-white p-7 md:p-8 shadow-sm flex flex-col gap-6 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
+              <div class="flex flex-col gap-2 pb-5 border-b border-slate-100 transition-colors duration-300 group-hover:border-white/15">
+                <h3 class="font-display text-base sm:text-lg font-bold uppercase tracking-wide text-[#134487] leading-snug transition-colors duration-300 group-hover:text-white">
+                  PLAN 3: GESTIÓN DE REDES CON VIDEOS IA Y GRABACIÓN PRESENCIAL 2
+                </h3>
+                <div class="flex items-baseline gap-2 text-[#134487] transition-colors duration-300 group-hover:text-white">
+                  <span class="font-display text-4xl font-extrabold tracking-tight tabular-nums">S/ 1,500</span>
+                  <span class="font-body text-base font-medium text-slate-500 transition-colors duration-300 group-hover:text-slate-200">mensuales</span>
+                </div>
+              </div>
+
+              <ul class="flex-1 flex flex-col gap-3 font-body text-sm md:text-base text-slate-700 leading-relaxed transition-colors duration-300 group-hover:text-slate-100">
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>Reunión inicial para definir objetivos de ventas y proceso comercial.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>Publicación de diseños y videos en redes sociales.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>Gestión de campañas publicitarias en redes sociales.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span class="font-semibold text-slate-900 transition-colors duration-300 group-hover:text-white">Total de piezas publicitarias: 17.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>1 jornada de grabación presencial.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>3 videos publicitarios con grabación presencial (15 a 40 segundos cada uno).</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>3 videos publicitarios generados con inteligencia artificial (hasta 30 segundos cada uno).</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>11 diseños publicitarios.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
+                  <span>Informes de resultados.</span>
+                </li>
+              </ul>
+
+              <a href="#formulario-plan" data-servicio="Plan 3: S/ 1,500 – Gestión de Redes con Videos IA y Grabación Presencial 2" class="plan-select-btn mt-auto w-full inline-flex items-center justify-center rounded-lg bg-[#134487] text-white px-6 py-3.5 font-display text-sm font-bold uppercase tracking-wider shadow-sm hover:bg-[#0B2C5C] group-hover:bg-verde-acento group-hover:text-azul-profundo group-hover:hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-300">
+                ME INTERESA
+              </a>
+            </article>
+
+          </div>
+
+          <p class="font-display text-lg md:text-xl font-bold text-azul-profundo text-center text-balance">
+            El presupuesto destinado a publicidad en redes sociales se paga por separado.
+          </p>
+
+        </div>
+      </section>
+
+      <!-- SECCIÓN 5. PRODUCCIÓN AUDIOVISUAL -->
+      <section id="produccion-audiovisual" class="bg-white text-light-on-surface py-14 md:py-24 border-t border-slate-200/80 scroll-mt-20">
+        <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12 md:gap-16">
+
+          <!-- Encabezado centrado (compacto en móvil) -->
+          <div class="max-w-3xl mx-auto text-center">
+            <h2 class="font-display text-2xl leading-snug sm:text-3xl md:text-4xl font-bold text-[#134487] tracking-tight text-balance">
+              ¿SOLO QUIERES VIDEOS PARA LAS REDES SOCIALES DE TU EMPRESA? TENEMOS ESTAS DOS MODALIDADES
+            </h2>
+          </div>
+
+          <!-- PRIMERA MODALIDAD: VIDEOS CREADOS CON INTELIGENCIA ARTIFICIAL -->
+          <div class="flex flex-col gap-6 md:gap-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-10 items-center">
+              <div class="lg:col-span-5 flex flex-col gap-3">
+                <div>
+                  <h3 class="font-display text-lg sm:text-xl md:text-2xl font-bold text-[#134487] leading-snug tracking-tight">
+                    VIDEOS CREADOS CON INTELIGENCIA ARTIFICIAL
+                  </h3>
+                </div>
+                <p class="font-body text-sm sm:text-base text-slate-600 leading-relaxed text-pretty">
+                  Creamos videos publicitarios mediante herramientas de inteligencia artificial para comunicar y promocionar tu empresa.
+                </p>
+              </div>
+
+              <div class="lg:col-span-7 w-full overflow-hidden rounded-xl border border-slate-200/80 bg-slate-100 shadow-sm">
+                <img src="images/image_9.png" alt="Producción audiovisual publicitaria con herramientas de inteligencia artificial" class="block w-full aspect-[16/9] object-cover object-center">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 md:gap-6 items-stretch">
+              <article class="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
+                <div class="flex items-baseline justify-between lg:flex-col lg:items-start gap-2">
+                  <p class="font-display text-xl sm:text-2xl font-bold text-[#134487] tracking-tight transition-colors duration-300 group-hover:text-white">
+                    3 videos
+                  </p>
+                  <p class="font-display text-2xl sm:text-3xl font-extrabold text-[#134487] tabular-nums transition-colors duration-300 group-hover:text-white">
+                    S/550
+                  </p>
+                </div>
+                <a href="#formulario-plan" data-modalidad="Videos creados con inteligencia artificial" data-paquete="3 videos (S/550)" class="plan-select-btn mt-auto w-full inline-flex items-center justify-center rounded-lg bg-[#134487] text-white px-5 py-3.5 font-display text-sm font-bold uppercase tracking-wider hover:bg-[#0B2C5C] group-hover:bg-verde-acento group-hover:text-azul-profundo group-hover:hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-300">
+                  ME INTERESA
+                </a>
+              </article>
+
+              <article class="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
+                <div class="flex items-baseline justify-between lg:flex-col lg:items-start gap-2">
+                  <p class="font-display text-xl sm:text-2xl font-bold text-[#134487] tracking-tight transition-colors duration-300 group-hover:text-white">
+                    5 videos
+                  </p>
+                  <p class="font-display text-2xl sm:text-3xl font-extrabold text-[#134487] tabular-nums transition-colors duration-300 group-hover:text-white">
+                    S/900
+                  </p>
+                </div>
+                <a href="#formulario-plan" data-modalidad="Videos creados con inteligencia artificial" data-paquete="5 videos (S/900)" class="plan-select-btn mt-auto w-full inline-flex items-center justify-center rounded-lg bg-[#134487] text-white px-5 py-3.5 font-display text-sm font-bold uppercase tracking-wider hover:bg-[#0B2C5C] group-hover:bg-verde-acento group-hover:text-azul-profundo group-hover:hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-300">
+                  ME INTERESA
+                </a>
+              </article>
+
+              <article class="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
+                <div class="flex items-baseline justify-between lg:flex-col lg:items-start gap-2">
+                  <p class="font-display text-xl sm:text-2xl font-bold text-[#134487] tracking-tight transition-colors duration-300 group-hover:text-white">
+                    8 videos
+                  </p>
+                  <p class="font-display text-2xl sm:text-3xl font-extrabold text-[#134487] tabular-nums transition-colors duration-300 group-hover:text-white">
+                    S/1,200
+                  </p>
+                </div>
+                <a href="#formulario-plan" data-modalidad="Videos creados con inteligencia artificial" data-paquete="8 videos (S/1,200)" class="plan-select-btn mt-auto w-full inline-flex items-center justify-center rounded-lg bg-[#134487] text-white px-5 py-3.5 font-display text-sm font-bold uppercase tracking-wider hover:bg-[#0B2C5C] group-hover:bg-verde-acento group-hover:text-azul-profundo group-hover:hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-300">
+                  ME INTERESA
+                </a>
+              </article>
+            </div>
+          </div>
+
+          <!-- SEGUNDA MODALIDAD: PRODUCCIÓN AUDIOVISUAL PRESENCIAL -->
+          <div class="pt-10 md:pt-14 border-t border-slate-200 flex flex-col gap-6 md:gap-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-10 items-center">
+              <div class="lg:col-span-5 flex flex-col gap-3">
+                <div>
+                  <h3 class="font-display text-lg sm:text-xl md:text-2xl font-bold text-[#134487] leading-snug tracking-tight">
+                    PRODUCCIÓN AUDIOVISUAL PRESENCIAL
+                  </h3>
+                </div>
+                <p class="font-body text-sm sm:text-base text-slate-600 leading-relaxed text-pretty">
+                  Producimos videos para redes sociales de entre 15 a 30 segundos mediante grabación presencial (máximo 1 jornada de grabación). Incluye creación de guiones, grabación y edición.
+                </p>
+              </div>
+
+              <div class="lg:col-span-7 w-full overflow-hidden rounded-xl border border-slate-200/80 bg-slate-100 shadow-sm">
+                <img src="images/image_10.png" alt="Grabación audiovisual empresarial profesional con cámara, iluminación y equipo de producción" class="block w-full aspect-[16/9] object-cover object-center">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 md:gap-6 items-stretch">
+              <article class="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
+                <div class="flex items-baseline justify-between lg:flex-col lg:items-start gap-2">
+                  <p class="font-display text-xl sm:text-2xl font-bold text-[#134487] tracking-tight transition-colors duration-300 group-hover:text-white">
+                    2 videos
+                  </p>
+                  <p class="font-display text-2xl sm:text-3xl font-extrabold text-[#134487] tabular-nums transition-colors duration-300 group-hover:text-white">
+                    S/700
+                  </p>
+                </div>
+                <a href="#formulario-plan" data-modalidad="Producción audiovisual presencial" data-paquete="2 videos (S/700)" class="plan-select-btn mt-auto w-full inline-flex items-center justify-center rounded-lg bg-[#134487] text-white px-5 py-3.5 font-display text-sm font-bold uppercase tracking-wider hover:bg-[#0B2C5C] group-hover:bg-verde-acento group-hover:text-azul-profundo group-hover:hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-300">
+                  ME INTERESA
+                </a>
+              </article>
+
+              <article class="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
+                <div class="flex items-baseline justify-between lg:flex-col lg:items-start gap-2">
+                  <p class="font-display text-xl sm:text-2xl font-bold text-[#134487] tracking-tight transition-colors duration-300 group-hover:text-white">
+                    4 videos
+                  </p>
+                  <p class="font-display text-2xl sm:text-3xl font-extrabold text-[#134487] tabular-nums transition-colors duration-300 group-hover:text-white">
+                    S/1,000
+                  </p>
+                </div>
+                <a href="#formulario-plan" data-modalidad="Producción audiovisual presencial" data-paquete="4 videos (S/1,000)" class="plan-select-btn mt-auto w-full inline-flex items-center justify-center rounded-lg bg-[#134487] text-white px-5 py-3.5 font-display text-sm font-bold uppercase tracking-wider hover:bg-[#0B2C5C] group-hover:bg-verde-acento group-hover:text-azul-profundo group-hover:hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-300">
+                  ME INTERESA
+                </a>
+              </article>
+
+              <article class="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
+                <div class="flex items-baseline justify-between lg:flex-col lg:items-start gap-2">
+                  <p class="font-display text-xl sm:text-2xl font-bold text-[#134487] tracking-tight transition-colors duration-300 group-hover:text-white">
+                    6 videos
+                  </p>
+                  <p class="font-display text-2xl sm:text-3xl font-extrabold text-[#134487] tabular-nums transition-colors duration-300 group-hover:text-white">
+                    S/1,400
+                  </p>
+                </div>
+                <a href="#formulario-plan" data-modalidad="Producción audiovisual presencial" data-paquete="6 videos (S/1,400)" class="plan-select-btn mt-auto w-full inline-flex items-center justify-center rounded-lg bg-[#134487] text-white px-5 py-3.5 font-display text-sm font-bold uppercase tracking-wider hover:bg-[#0B2C5C] group-hover:bg-verde-acento group-hover:text-azul-profundo group-hover:hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-300">
+                  ME INTERESA
+                </a>
+              </article>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECCIÓN 6. FORMULARIO DE CAPTACIÓN -->
+      <section id="formulario-plan" class="bg-azul-principal text-white py-16 md:py-24 scroll-mt-20">
+        <div class="max-w-3xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-10">
+
+          <div class="text-center flex flex-col gap-3">
+            <h2 class="font-display text-[28px] leading-tight md:text-[36px] lg:text-[40px] font-bold text-white tracking-tight text-balance">
+              HAGAMOS CRECER TU EMPRESA CON PUBLICIDAD DIGITAL.
+            </h2>
+            <p class="font-body text-base md:text-lg text-slate-100 leading-relaxed max-w-xl mx-auto text-pretty">
+              Cuéntanos sobre tu empresa y el plan que te interesa. Un asesor de Expándete Más se comunicará contigo para conocer tus necesidades y coordinar una reunión.
+            </p>
+          </div>
+
+          <form id="form-ventas-whatsapp" data-crm-form="impulso-comercial" class="lead-form bg-white text-azul-profundo rounded-2xl border-t-4 border-verde-acento p-6 sm:p-10 shadow-2xl flex flex-col gap-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div class="flex flex-col gap-2">
+                <label for="lead-nombre" class="font-display text-xs font-bold uppercase tracking-wider text-azul-profundo">
+                  Nombres y apellidos
+                </label>
+                <input id="lead-nombre" name="nombres_apellidos" type="text" required placeholder="Tus nombres y apellidos" class="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm text-azul-profundo placeholder:text-slate-400 focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors">
+              </div>
+
+              <div class="flex flex-col gap-2">
+                <label for="lead-actividad" class="font-display text-xs font-bold uppercase tracking-wider text-azul-profundo">
+                  ¿A qué se dedica tu empresa?
+                </label>
+                <input id="lead-actividad" name="actividad_empresa" type="text" required placeholder="Cuéntanos brevemente a qué se dedica tu empresa" class="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm text-azul-profundo placeholder:text-slate-400 focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors">
+              </div>
+
+              <div class="flex flex-col gap-2">
+                <label for="lead-whatsapp" class="font-display text-xs font-bold uppercase tracking-wider text-azul-profundo">
+                  Número de WhatsApp
+                </label>
+                <input id="lead-whatsapp" name="whatsapp" type="tel" required placeholder="Ej. 999 999 999" class="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm text-azul-profundo placeholder:text-slate-400 focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors">
+              </div>
+
+              <div class="flex flex-col gap-2">
+                <label for="lead-ciudad" class="font-display text-xs font-bold uppercase tracking-wider text-azul-profundo">
+                  Ciudad
+                </label>
+                <input id="lead-ciudad" name="ciudad" type="text" required placeholder="Escribe tu ciudad" class="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm text-azul-profundo placeholder:text-slate-400 focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors">
+              </div>
+
+              <div class="sm:col-span-2 flex flex-col gap-2">
+                <label for="select-plan" class="font-display text-xs font-bold uppercase tracking-wider text-azul-profundo">
+                  ¿Qué servicio te interesa?
+                </label>
+                <select id="select-plan" name="plan" required class="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm font-semibold text-azul-profundo focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors">
+                  <option value disabled selected>Selecciona una opción</option>
+                  <optgroup label="PLANES DE GESTIÓN DE REDES SOCIALES">
+                    <option value="Plan 1: S/ 700 – Gestión de Redes con Videos IA">Plan 1: S/ 700 – Gestión de Redes con Videos IA</option>
+                    <option value="Plan 2: S/ 950 – Gestión de Redes con Videos IA y Grabación Presencial 1">Plan 2: S/ 950 – Gestión de Redes con Videos IA y Grabación Presencial 1</option>
+                    <option value="Plan 3: S/ 1,500 – Gestión de Redes con Videos IA y Grabación Presencial 2">Plan 3: S/ 1,500 – Gestión de Redes con Videos IA y Grabación Presencial 2</option>
+                  </optgroup>
+                  <optgroup label="VIDEOS CON IA">
+                    <option value="Videos con IA: 3 videos – S/550">3 videos – S/550</option>
+                    <option value="Videos con IA: 5 videos – S/900">5 videos – S/900</option>
+                    <option value="Videos con IA: 8 videos – S/1,200">8 videos – S/1,200</option>
+                  </optgroup>
+                  <optgroup label="PRODUCCIÓN PRESENCIAL">
+                    <option value="Producción presencial: 2 videos – S/700">2 videos – S/700</option>
+                    <option value="Producción presencial: 4 videos – S/1,000">4 videos – S/1,000</option>
+                    <option value="Producción presencial: 6 videos – S/1,400">6 videos – S/1,400</option>
+                  </optgroup>
+                  <option value="Aún no lo tengo claro, necesito asesoría">Aún no lo tengo claro, necesito asesoría</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit" class="w-full inline-flex items-center justify-center rounded-lg bg-verde-acento text-azul-profundo px-6 py-4 font-display text-sm md:text-base font-bold uppercase tracking-wider shadow-lg transition-colors duration-state-change hover:bg-azul-profundo hover:text-white">
+              SOLICITAR UNA REUNIÓN
+            </button>
+            <p class="form-feedback hidden font-body text-sm font-semibold text-verde-texto text-center" role="status" aria-live="polite"></p>
+          </form>
+
+        </div>
+      </section>
+
+      <!-- SECCIÓN 7. PREGUNTAS FRECUENTES (ANTES DEL FOOTER) -->
+      <section class="bg-light-surface text-light-on-surface py-16 md:py-24">
+        <div class="max-w-4xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-10">
+
+          <div class="text-center flex flex-col gap-2">
+            <h2 class="font-display text-[28px] leading-tight md:text-[36px] lg:text-[40px] font-bold text-azul-profundo tracking-tight">
+              PREGUNTAS FRECUENTES
+            </h2>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <details class="group rounded-xl border border-slate-200 bg-white px-6 py-4 shadow-sm" open>
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-base md:text-lg font-bold text-azul-profundo">
+                <span>¿Qué incluyen las opciones del servicio?</span>
+                <span class="material-symbols-outlined text-verde-texto transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-sm md:text-base text-slate-600 leading-relaxed">
+                Todas las opciones incluyen reunión de coordinación con el área de ventas, publicación de diseños y videos en redes sociales, gestión de campañas publicitarias e informes de resultados. Además, las Opciones 2 y 3 suman jornada de grabación presencial y Perfil de Negocio en Google.
+              </p>
+            </details>
+
+            <details class="group rounded-xl border border-slate-200 bg-white px-6 py-4 shadow-sm">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-base md:text-lg font-bold text-azul-profundo">
+                <span>¿La inversión publicitaria está incluida en los planes?</span>
+                <span class="material-symbols-outlined text-verde-texto transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-sm md:text-base text-slate-600 leading-relaxed">
+                No. El presupuesto destinado a publicidad en redes sociales se paga por separado directamente en las plataformas según los objetivos de tu empresa. Nosotros nos encargamos de la configuración, optimización, seguimiento e informes de resultados.
+              </p>
+            </details>
+
+            <details class="group rounded-xl border border-slate-200 bg-white px-6 py-4 shadow-sm">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-base md:text-lg font-bold text-azul-profundo">
+                <span>¿Cómo se realiza la producción de videos y diseños?</span>
+                <span class="material-symbols-outlined text-verde-texto transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-sm md:text-base text-slate-600 leading-relaxed">
+                Nosotros nos encargamos de todas las creatividades: en la Opción 1 producimos 12 piezas (3 videos con inteligencia artificial y 9 diseños publicitarios); en la Opción 2, 13 piezas (1 jornada presencial con 2 videos y 11 diseños); y en la Opción 3, 18 piezas (1 jornada presencial con 3 videos, 3 videos con inteligencia artificial y 12 diseños).
+              </p>
+            </details>
+
+            <details class="group rounded-xl border border-slate-200 bg-white px-6 py-4 shadow-sm">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-base md:text-lg font-bold text-azul-profundo">
+                <span>¿En cuánto tiempo veré resultados?</span>
+                <span class="material-symbols-outlined text-verde-texto transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-sm md:text-base text-slate-600 leading-relaxed">
+                Desde las primeras semanas de activación de campañas comenzamos a generar conversaciones y prospectos hacia tu empresa. Con las reuniones de coordinación e informes de resultados ajustamos continuamente para mejorar tu retorno.
+              </p>
+            </details>
+
+            <details class="group rounded-xl border border-slate-200 bg-white px-6 py-4 shadow-sm">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-display text-base md:text-lg font-bold text-azul-profundo">
+                <span>¿Qué pasa si aún no sé qué opción elegir?</span>
+                <span class="material-symbols-outlined text-verde-texto transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-sm md:text-base text-slate-600 leading-relaxed">
+                Puedes llenar el formulario seleccionando «Aún no lo tengo claro, necesito asesoría». Un asesor de Expándete Más se comunicará contigo para conocer tu negocio y ayudarte a elegir entre la Opción 1, Opción 2 o Opción 3.
+              </p>
+            </details>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER OFICIAL -->
+    <footer id="contacto-footer" class="w-full bg-azul-profundo text-white border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-16">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-10 border-b border-white/15">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <a href="../descubre-oficial/DescubreOficial.html" class="flex items-center gap-gutter-sm w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verde-acento rounded">
+              <img src="images/image_1.png" alt="Logotipo Expándete Más" class="w-10 h-10 rounded object-cover">
+            </a>
+            <p class="font-headline text-body-md font-bold text-white">
+              Generamos crecimiento empresarial.
+            </p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-white/85 text-pretty max-w-sm">
+              Marketing, gestión empresarial, capacitación y tecnología para acompañar a emprendedores y empresas en cada etapa de su desarrollo.
+            </p>
+          </div>
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              SERVICIOS
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="../agenda-rentable/AgendaRentable.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Agenda Rentable</a></li>
+              <li><a href="#top" class="font-body text-body-sm text-verde-acento font-semibold hover:text-white transition-colors duration-state-change">Impulso Comercial</a></li>
+              <li><a href="../sitios-web/SitiosWeb.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Sitios Web</a></li>
+              <li><a href="../tiendas-en-linea/TiendasEnLinea.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Tiendas en Línea</a></li>
+              <li><a href="../crea/Crea.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">CREA — Gestión Empresarial</a></li>
+              <li><a href="../afina/Afina.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">AFINA — Capacitación</a></li>
+              <li><a href="../descubre-oficial/DescubreOficial.html#servicios-tecnologia" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Soluciones Tecnológicas</a></li>
+            </ul>
+          </div>
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              COMUNIDAD Y RECURSOS
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="../descubre-oficial/DescubreOficial.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Descubre</a></li>
+              <li><a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Gimnasio Empresarial</a></li>
+              <li><a href="../recursos-gratis/RecursosGratis.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Recursos Gratis</a></li>
+              <li><a href="../descubre-oficial/DescubreOficial.html#club" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Club Expándete Más</a></li>
+            </ul>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              CONTACTO
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="mailto:contacto@expandetemas.com" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">contacto@expandetemas.com</a></li>
+              <li class="font-body text-body-sm text-white/90">Teléfono: Por definir</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-white/80">
+            © Expándete Más. Todos los derechos reservados.
+          </p>
+          <a href="#top" class="font-body text-body-sm text-white/80 hover:text-verde-acento transition-colors duration-state-change">
+            Volver arriba ↑
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Aviso discreto para videos preparados -->
+  <div id="route-notice" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 max-w-sm bg-azul-profundo text-light-on-secondary px-gutter-lg py-gutter-md rounded-md shadow-lg border border-azul-principal">
+    <div class="flex items-start gap-gutter-sm">
+      <span class="material-symbols-outlined text-xl text-verde-acento shrink-0" aria-hidden="true">check_circle</span>
+      <p id="route-notice-text" data-design-text-token="body-sm" class="font-body text-body-sm"></p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      var icon = document.getElementById('mobile-menu-icon');
+      var mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (toggle && menu && icon) {
+        toggle.addEventListener('click', function () {
+          var isHidden = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden');
+          toggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+          icon.textContent = isHidden ? 'close' : 'menu';
+        });
+
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            menu.classList.add('hidden');
+            toggle.setAttribute('aria-expanded', 'false');
+            icon.textContent = 'menu';
+          });
+        });
+      }
+
+      var notice = document.getElementById('route-notice');
+      var noticeText = document.getElementById('route-notice-text');
+      var noticeTimer = null;
+
+      document.querySelectorAll('.route-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var dest = btn.getAttribute('data-destination');
+          if (!notice || !noticeText || !dest) return;
+          noticeText.textContent = 'Espacio preparado para reproducir: ' + dest;
+          notice.classList.remove('hidden');
+          if (noticeTimer) clearTimeout(noticeTimer);
+          noticeTimer = setTimeout(function () {
+            notice.classList.add('hidden');
+          }, 3000);
+        });
+      });
+
+      // Traslado suave al formulario al hacer clic en los botones de planes y paquetes, seleccionando automáticamente el servicio correspondiente
+      var formSection = document.getElementById('formulario-plan');
+      var leadForm = document.getElementById('form-ventas-whatsapp');
+      var selectPlan = document.getElementById('select-plan');
+      var paquetesMap = {
+        'Videos creados con inteligencia artificial|3 videos (S/550)': 'Videos con IA: 3 videos – S/550',
+        'Videos creados con inteligencia artificial|5 videos (S/900)': 'Videos con IA: 5 videos – S/900',
+        'Videos creados con inteligencia artificial|8 videos (S/1,200)': 'Videos con IA: 8 videos – S/1,200',
+        'Producción audiovisual presencial|2 videos (S/700)': 'Producción presencial: 2 videos – S/700',
+        'Producción audiovisual presencial|4 videos (S/1,000)': 'Producción presencial: 4 videos – S/1,000',
+        'Producción audiovisual presencial|6 videos (S/1,400)': 'Producción presencial: 6 videos – S/1,400'
+      };
+      document.querySelectorAll('.plan-select-btn').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          var servicio = btn.getAttribute('data-servicio');
+          var modalidad = btn.getAttribute('data-modalidad');
+          var paquete = btn.getAttribute('data-paquete');
+          var targetOption = servicio || (modalidad && paquete ? paquetesMap[modalidad + '|' + paquete] : '');
+          if (selectPlan && targetOption) {
+            selectPlan.value = targetOption;
+          }
+          if (leadForm) {
+            if (modalidad && paquete) {
+              leadForm.dataset.modalidadSeleccionada = modalidad;
+              leadForm.dataset.paqueteSeleccionado = paquete;
+            } else {
+              delete leadForm.dataset.modalidadSeleccionada;
+              delete leadForm.dataset.paqueteSeleccionado;
+            }
+          }
+          if (formSection) {
+            formSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+          setTimeout(function () {
+            var input = document.getElementById('lead-nombre');
+            if (input) input.focus();
+          }, 350);
+        });
+      });
+
+      // Manejo del formulario único preparado para CRM (solicitud de reunión)
+      window.__solicitudesReunion = window.__solicitudesReunion || [];
+      document.querySelectorAll('.lead-form').forEach(function (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          if (typeof form.reportValidity === 'function' && !form.reportValidity()) {
+            return;
+          }
+
+          var nombreField = form.querySelector('#lead-nombre');
+          var actividadField = form.querySelector('#lead-actividad');
+          var whatsappField = form.querySelector('#lead-whatsapp');
+          var ciudadField = form.querySelector('#lead-ciudad');
+          var planField = form.querySelector('#select-plan');
+
+          var solicitud = {
+            tipo: 'solicitud_reunion',
+            estado: 'pendiente_coordinacion',
+            nombresApellidos: nombreField ? nombreField.value.trim() : '',
+            actividadEmpresa: actividadField ? actividadField.value.trim() : '',
+            whatsapp: whatsappField ? whatsappField.value.trim() : '',
+            ciudad: ciudadField ? ciudadField.value.trim() : '',
+            planInteres: planField ? planField.value : '',
+            modalidadAudiovisual: form.dataset.modalidadSeleccionada || '',
+            paqueteAudiovisual: form.dataset.paqueteSeleccionado || '',
+            fechaRegistro: new Date().toISOString()
+          };
+
+          window.__solicitudesReunion.push(solicitud);
+          form.dataset.lastSubmission = JSON.stringify(solicitud);
+          form.dispatchEvent(new CustomEvent('solicitud-reunion', { detail: solicitud, bubbles: true }));
+
+          var feedback = form.querySelector('.form-feedback');
+          if (feedback) {
+            feedback.textContent = '¡Gracias por contactarnos! Hemos recibido tus datos. Un asesor de Expándete Más se comunicará contigo pronto.';
+            feedback.classList.remove('hidden');
+          }
+          if (notice && noticeText) {
+            noticeText.textContent = '¡Gracias por contactarnos! Un asesor de Expándete Más se contactará contigo pronto.';
+            notice.classList.remove('hidden');
+            if (noticeTimer) clearTimeout(noticeTimer);
+            noticeTimer = setTimeout(function () {
+              notice.classList.add('hidden');
+            }, 5000);
+          }
+          form.reset();
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

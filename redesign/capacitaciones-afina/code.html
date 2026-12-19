@@ -1,0 +1,796 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AFINA — Capacitación Empresarial | Expándete Más</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'azul-principal': '#134387',
+        'azul-profundo': '#0B2C5C',
+        'verde-acento': '#43AA33',
+        'on-verde-acento': '#012200',
+        'verde-texto': '#056E00',
+        'verde-suave': '#F7FFEE',
+        'azul-suave': '#EDF0FF',
+        'azul-borde': '#D8E2FF',
+        'light-primary': '#134387',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EDF0FF',
+        'light-on-primary-container': '#0B2C5C',
+        'light-secondary': '#0B2C5C',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-low': '#FEFBFF',
+        'light-surface-container': '#F1F0F7',
+        'light-surface-container-high': '#E2E2E8',
+        'light-on-surface': '#1A1B20',
+        'light-on-surface-variant': '#45474C',
+        'light-outline': '#76777C',
+        'light-outline-variant': '#DFE2EE',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'hover-card': '220ms',
+        'state-change': '200ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'hover-card': '0ms',
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'hover-card': 'cubic-bezier(0.2, 0, 0, 1)',
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes afinaMarquee {
+      0% {
+        transform: translate3d(0, 0, 0);
+      }
+      100% {
+        transform: translate3d(-50%, 0, 0);
+      }
+    }
+    .afina-marquee-track {
+      display: flex;
+      width: max-content;
+      animation: afinaMarquee 26s linear infinite;
+      will-change: transform;
+    }
+    .afina-marquee-viewport:hover .afina-marquee-track,
+    .afina-marquee-viewport:focus-within .afina-marquee-track {
+      animation-play-state: paused;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .afina-marquee-track {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body id="top" class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-azul-principal selection:text-white">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- HEADER OFICIAL -->
+    <header class="sticky top-0 z-50 w-full bg-light-surface/95 backdrop-blur-sm border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-6 h-20 flex items-center justify-between gap-6">
+        <a href="../descubre-oficial/DescubreOficial.html#portada" aria-label="Volver a Descubre" title="Volver a Descubre" class="flex items-center shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal rounded">
+          <img src="images/image_1.png" alt="Expándete Más" class="h-11 w-auto object-contain">
+        </a>
+        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-7">
+          <a href="../descubre-oficial/DescubreOficial.html#portada" class="font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal transition-colors duration-state-change whitespace-nowrap pb-1">
+            DESCUBRE
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#servicios" class="font-label text-label-sm tracking-wider text-azul-principal font-semibold border-b-2 border-verde-acento pb-1 whitespace-nowrap">
+            SERVICIOS
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#club" class="font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal transition-colors duration-state-change whitespace-nowrap pb-1">
+            CLUB EXPÁNDETE MÁS
+          </a>
+          <a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal transition-colors duration-state-change whitespace-nowrap pb-1">
+            EL GIMNASIO EMPRESARIAL
+          </a>
+          <a href="../recursos-gratis/RecursosGratis.html" class="font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal transition-colors duration-state-change whitespace-nowrap pb-1">
+            RECURSOS DIGITALES
+          </a>
+        </nav>
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú de navegación" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-light-outline-variant text-azul-principal hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-2xl" aria-hidden="true">menu</span>
+        </button>
+      </div>
+      <nav id="mobile-menu" aria-label="Menú móvil" class="hidden lg:hidden bg-light-surface border-t border-light-outline-variant px-6 py-4">
+        <div class="flex flex-col gap-3">
+          <a href="../descubre-oficial/DescubreOficial.html#portada" class="mobile-nav-link font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal py-2 border-b border-light-outline-variant/60">
+            DESCUBRE
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#servicios" class="mobile-nav-link font-label text-label-sm tracking-wider text-azul-principal font-semibold py-2 border-b border-light-outline-variant/60">
+            SERVICIOS
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#club" class="mobile-nav-link font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal py-2 border-b border-light-outline-variant/60">
+            CLUB EXPÁNDETE MÁS
+          </a>
+          <a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="mobile-nav-link font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal py-2 border-b border-light-outline-variant/60">
+            EL GIMNASIO EMPRESARIAL
+          </a>
+          <a href="../recursos-gratis/RecursosGratis.html" class="mobile-nav-link font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal py-2">
+            RECURSOS DIGITALES
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1 flex flex-col">
+
+      <!-- 1. HERO PRINCIPAL (BLANCO) -->
+      <section class="w-full bg-light-surface text-light-on-surface py-14 md:py-20 border-b border-light-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-6 flex flex-col items-start gap-6">
+            
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-azul-principal tracking-tight text-balance">
+              Tu equipo tiene potencial. Ayúdalo a dar lo mejor.
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Talleres presenciales a medida .Evaluamos el nivel de tu equipo y armamos el plan exacto para mejorar su desempeño y los resultados de tu empresa.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <a href="#cotizar-afina" class="inline-flex items-center justify-center px-7 py-3.5 rounded bg-verde-acento text-on-verde-acento font-label text-label-lg font-semibold tracking-wide hover:bg-azul-profundo hover:text-white transition-colors duration-state-change shadow-sm">
+                <span data-design-text-token="label-lg">Agendar reunión</span>
+              </a>
+              <a href="#programas" class="inline-flex items-center justify-center px-7 py-3.5 rounded bg-azul-principal text-white font-label text-label-lg font-semibold tracking-wide hover:bg-azul-profundo transition-colors duration-state-change shadow-sm">
+                <span data-design-text-token="label-lg">Ver programas</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container shadow-lg">
+              <img src="images/image_2.png" alt="AFINA — Instructor guiando un taller presencial de capacitación empresarial en la región San Martín" class="w-full aspect-[4/3] object-cover object-center">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. PROGRAMAS DE FORMACIÓN (AZUL CORPORATIVO) -->
+      <section id="programas" class="w-full bg-azul-principal text-white py-16 md:py-24 scroll-mt-20">
+        <div class="max-w-[1280px] mx-auto px-6 flex flex-col gap-12">
+          <div class="max-w-3xl mx-auto text-center flex flex-col gap-3">
+            
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-white tracking-tight text-balance">
+              Programas de formación presencial
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-white/85 text-pretty">
+              Armamos tu programa según tus necesidades y lo que buscas lograr. Comenzamos con un diagnóstico.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+            <!-- Programa 1: Ventas -->
+            <article class="rounded-lg border border-white/15 bg-light-surface text-light-on-surface overflow-hidden flex flex-col shadow-lg hover:border-verde-acento/60 transition-colors duration-hover-card">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                <img src="images/image_3.png" alt="Taller presencial de ventas y negociación para equipos comerciales" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 md:p-8 flex-1 flex flex-col gap-3">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-azul-principal">
+                  De la consulta al cierre
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                  Convierte más cotizaciones en ventas cerradas sin perder clientes por falta de seguimiento.
+                </p>
+              </div>
+            </article>
+
+            <!-- Programa 2: Servicio y fidelización -->
+            <article class="rounded-lg border border-white/15 bg-light-surface text-light-on-surface overflow-hidden flex flex-col shadow-lg hover:border-verde-acento/60 transition-colors duration-hover-card">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                <img src="images/image_4.png" alt="Taller presencial de servicio al cliente y experiencia memorable" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 md:p-8 flex-1 flex flex-col gap-3">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-azul-principal">
+                  Construyendo experiencias memorables
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                  Logra clientes que vuelvan, te recomienden y elijan tu atención frente a la competencia.
+                </p>
+              </div>
+            </article>
+
+            <!-- Programa 3: Gestión de equipos -->
+            <article class="rounded-lg border border-white/15 bg-light-surface text-light-on-surface overflow-hidden flex flex-col shadow-lg hover:border-verde-acento/60 transition-colors duration-hover-card">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                <img src="images/image_5.png" alt="Taller presencial de comunicación interna y coordinación de equipos" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 md:p-8 flex-1 flex flex-col gap-3">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-azul-principal">
+                  De la comunicación a la acción
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                  Ordena tus áreas para que cumplan acuerdos, eviten errores repetidos y trabajen con claridad.
+                </p>
+              </div>
+            </article>
+
+            <!-- Programa 4: Liderazgo y cultura -->
+            <article class="rounded-lg border border-white/15 bg-light-surface text-light-on-surface overflow-hidden flex flex-col shadow-lg hover:border-verde-acento/60 transition-colors duration-hover-card">
+              <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                <img src="images/image_6.png" alt="Taller presencial de liderazgo práctico y cultura organizacional" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 md:p-8 flex-1 flex flex-col gap-3">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-azul-principal">
+                  El ADN de un gran equipo
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                  Forma lideres  que guíen con firmeza y ordenen el día a día sin depender de ti en todo.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. CÓMO ARMAMOS TU PROGRAMA (BLANCO) -->
+      <section class="w-full bg-light-surface text-light-on-surface py-20 md:py-28 border-b border-light-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-6 flex flex-col gap-14">
+          <div class="max-w-3xl mx-auto text-center flex flex-col gap-3">
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-azul-principal tracking-tight text-balance">
+              Cómo armamos tu programa
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-light-on-surface-variant text-pretty">
+              Primero medimos tu nivel. Luego definimos tus sesiones.
+            </p>
+          </div>
+
+          <div class="afina-marquee-viewport relative overflow-hidden py-3">
+            <!-- Conector horizontal en escritorio -->
+            <div class="hidden lg:block absolute top-40 inset-x-0 h-0.5 bg-azul-principal/20 z-0" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute inset-y-0 left-0 w-4 sm:w-10 md:w-16 bg-gradient-to-r from-light-surface to-transparent z-20" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute inset-y-0 right-0 w-4 sm:w-10 md:w-16 bg-gradient-to-l from-light-surface to-transparent z-20" aria-hidden="true"></div>
+
+            <div class="afina-marquee-track relative z-10">
+              <!-- Set principal -->
+              <div class="flex items-start gap-8 md:gap-12 pr-8 md:pr-12">
+                <!-- 1 -->
+                <article class="w-[280px] sm:w-[320px] shrink-0 flex flex-col items-center text-center gap-5">
+                  <div class="relative shrink-0">
+                    <div class="w-64 h-80 rounded-xl overflow-hidden border-4 border-white ring-2 ring-azul-principal shadow-lg bg-white">
+                      <img src="images/image_7.png" alt="Empresaria respondiendo datos iniciales para evaluar el nivel de su equipo" class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-3 -right-3 z-10 w-10 h-10 rounded-full bg-azul-principal border-2 border-white text-white font-display text-base font-bold flex items-center justify-center shadow-md tabular-nums">1</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <h3 data-design-text-token="headline-sm" class="font-headline text-lg md:text-xl font-bold text-azul-principal leading-snug">
+                      Diagnóstico inicial
+                    </h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant leading-relaxed max-w-xs">
+                      Evaluamos a tu equipo antes de empezar.
+                    </p>
+                  </div>
+                </article>
+
+                <!-- 2 -->
+                <article class="w-[280px] sm:w-[320px] shrink-0 flex flex-col items-center text-center gap-5">
+                  <div class="relative shrink-0">
+                    <div class="w-64 h-80 rounded-xl overflow-hidden border-4 border-white ring-2 ring-azul-principal shadow-lg bg-white">
+                      <img src="images/image_8.png" alt="Equipo revisando metas y definiendo el plan de sesiones a medida" class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-3 -right-3 z-10 w-10 h-10 rounded-full bg-azul-principal border-2 border-white text-white font-display text-base font-bold flex items-center justify-center shadow-md tabular-nums">2</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <h3 data-design-text-token="headline-sm" class="font-headline text-lg md:text-xl font-bold text-azul-principal leading-snug">
+                      Plan a medida
+                    </h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant leading-relaxed max-w-xs">
+                      Definimos cuántas sesiones necesitas.
+                    </p>
+                  </div>
+                </article>
+
+                <!-- 3 -->
+                <article class="w-[280px] sm:w-[320px] shrink-0 flex flex-col items-center text-center gap-5">
+                  <div class="relative shrink-0">
+                    <div class="w-64 h-80 rounded-xl overflow-hidden border-4 border-white ring-2 ring-azul-principal shadow-lg bg-white">
+                      <img src="images/image_9.png" alt="Colaboradores participando en talleres presenciales prácticos" class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-3 -right-3 z-10 w-10 h-10 rounded-full bg-azul-principal border-2 border-white text-white font-display text-base font-bold flex items-center justify-center shadow-md tabular-nums">3</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <h3 data-design-text-token="headline-sm" class="font-headline text-lg md:text-xl font-bold text-azul-principal leading-snug">
+                      Talleres en práctica
+                    </h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant leading-relaxed max-w-xs">
+                      Sesiones presenciales con casos de tu negocio.
+                    </p>
+                  </div>
+                </article>
+
+                <!-- 4 -->
+                <article class="w-[280px] sm:w-[320px] shrink-0 flex flex-col items-center text-center gap-5">
+                  <div class="relative shrink-0">
+                    <div class="w-64 h-80 rounded-xl overflow-hidden border-4 border-white ring-2 ring-azul-principal shadow-lg bg-white">
+                      <img src="images/image_10.png" alt="Equipo logrando mejores resultados y orden operativo en su empresa" class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-3 -right-3 z-10 w-10 h-10 rounded-full bg-azul-principal border-2 border-white text-white font-display text-base font-bold flex items-center justify-center shadow-md tabular-nums">4</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <h3 data-design-text-token="headline-sm" class="font-headline text-lg md:text-xl font-bold text-azul-principal leading-snug">
+                      Impacto en tu negocio
+                    </h3>
+                    <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant leading-relaxed max-w-xs">
+                      Más cierres, mejor atención y orden diario.
+                    </p>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Set duplicado para bucle continuo -->
+              <div class="flex items-start gap-8 md:gap-12 pr-8 md:pr-12" aria-hidden="true">
+                <article class="w-[280px] sm:w-[320px] shrink-0 flex flex-col items-center text-center gap-5">
+                  <div class="relative shrink-0">
+                    <div class="w-64 h-80 rounded-xl overflow-hidden border-4 border-white ring-2 ring-azul-principal shadow-lg bg-white">
+                      <img src="images/image_7.png" alt class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-3 -right-3 z-10 w-10 h-10 rounded-full bg-azul-principal border-2 border-white text-white font-display text-base font-bold flex items-center justify-center shadow-md tabular-nums">1</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <h3 class="font-headline text-lg md:text-xl font-bold text-azul-principal leading-snug">
+                      Diagnóstico inicial
+                    </h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant leading-relaxed max-w-xs">
+                      Evaluamos a tu equipo antes de empezar.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="w-[280px] sm:w-[320px] shrink-0 flex flex-col items-center text-center gap-5">
+                  <div class="relative shrink-0">
+                    <div class="w-64 h-80 rounded-xl overflow-hidden border-4 border-white ring-2 ring-azul-principal shadow-lg bg-white">
+                      <img src="images/image_8.png" alt class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-3 -right-3 z-10 w-10 h-10 rounded-full bg-azul-principal border-2 border-white text-white font-display text-base font-bold flex items-center justify-center shadow-md tabular-nums">2</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <h3 class="font-headline text-lg md:text-xl font-bold text-azul-principal leading-snug">
+                      Plan a medida
+                    </h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant leading-relaxed max-w-xs">
+                      Definimos cuántas sesiones necesitas.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="w-[280px] sm:w-[320px] shrink-0 flex flex-col items-center text-center gap-5">
+                  <div class="relative shrink-0">
+                    <div class="w-64 h-80 rounded-xl overflow-hidden border-4 border-white ring-2 ring-azul-principal shadow-lg bg-white">
+                      <img src="images/image_9.png" alt class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-3 -right-3 z-10 w-10 h-10 rounded-full bg-azul-principal border-2 border-white text-white font-display text-base font-bold flex items-center justify-center shadow-md tabular-nums">3</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <h3 class="font-headline text-lg md:text-xl font-bold text-azul-principal leading-snug">
+                      Talleres en práctica
+                    </h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant leading-relaxed max-w-xs">
+                      Sesiones presenciales con casos de tu negocio.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="w-[280px] sm:w-[320px] shrink-0 flex flex-col items-center text-center gap-5">
+                  <div class="relative shrink-0">
+                    <div class="w-64 h-80 rounded-xl overflow-hidden border-4 border-white ring-2 ring-azul-principal shadow-lg bg-white">
+                      <img src="images/image_10.png" alt class="w-full h-full object-cover object-center">
+                    </div>
+                    <span class="absolute -bottom-3 -right-3 z-10 w-10 h-10 rounded-full bg-azul-principal border-2 border-white text-white font-display text-base font-bold flex items-center justify-center shadow-md tabular-nums">4</span>
+                  </div>
+                  <div class="flex flex-col items-center gap-1.5">
+                    <h3 class="font-headline text-lg md:text-xl font-bold text-azul-principal leading-snug">
+                      Impacto en tu negocio
+                    </h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant leading-relaxed max-w-xs">
+                      Más cierres, mejor atención y orden diario.
+                    </p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center">
+            <a href="#cotizar-afina" class="inline-flex items-center justify-center px-8 py-4 rounded bg-azul-principal text-white font-label text-label-lg font-bold tracking-wide hover:bg-azul-profundo transition-colors duration-state-change shadow-sm">
+              <span>Agendar reunión</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. FORMULARIO DE AGENDAMIENTO (AZUL CORPORATIVO) -->
+      <section id="cotizar-afina" class="w-full bg-azul-principal text-white py-16 md:py-24 scroll-mt-20">
+        <div class="max-w-[1280px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <div class="lg:col-span-5 flex flex-col gap-5">
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-white tracking-tight text-balance">
+              Agenda tu reunión de claridad
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-white/85 leading-relaxed">
+              Déjanos tus datos para coordinar una reunión y definir la mejor ruta para tu equipo.
+            </p>
+            <div class="rounded-lg border border-white/20 bg-azul-profundo p-6 flex flex-col gap-3.5">
+              <p class="font-headline text-base md:text-lg font-bold text-white">
+                Conversemos sobre:
+              </p>
+              <ul class="flex flex-col gap-2.5 font-body text-base md:text-[17px] text-white leading-snug">
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Las áreas que tu empresa necesita fortalecer</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Cómo funciona nuestro diagnóstico y plan a medida</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-xl text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Alcance, fechas y propuesta de inversión</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <form id="afina-form" class="rounded-lg border border-white/20 bg-light-surface text-light-on-surface p-6 md:p-8 shadow-xl flex flex-col gap-5">
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-sm text-azul-principal">1. ¿Qué área te urge reforzar hoy?</span>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5" role="group" aria-label="Área prioritaria">
+                  <label class="cursor-pointer">
+                    <input type="radio" name="area" value="ventas" class="peer sr-only" checked>
+                    <span class="block rounded border border-light-outline-variant bg-white px-4 py-2.5 font-body text-body-sm text-light-on-surface peer-checked:border-azul-principal peer-checked:bg-azul-suave peer-checked:text-azul-principal peer-checked:font-semibold transition-colors">
+                      Ventas y cierres
+                    </span>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="area" value="servicio" class="peer sr-only">
+                    <span class="block rounded border border-light-outline-variant bg-white px-4 py-2.5 font-body text-body-sm text-light-on-surface peer-checked:border-azul-principal peer-checked:bg-azul-suave peer-checked:text-azul-principal peer-checked:font-semibold transition-colors">
+                      Atención al cliente
+                    </span>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="area" value="equipos" class="peer sr-only">
+                    <span class="block rounded border border-light-outline-variant bg-white px-4 py-2.5 font-body text-body-sm text-light-on-surface peer-checked:border-azul-principal peer-checked:bg-azul-suave peer-checked:text-azul-principal peer-checked:font-semibold transition-colors">
+                      Coordinación interna
+                    </span>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="area" value="liderazgo" class="peer sr-only">
+                    <span class="block rounded border border-light-outline-variant bg-white px-4 py-2.5 font-body text-body-sm text-light-on-surface peer-checked:border-azul-principal peer-checked:bg-azul-suave peer-checked:text-azul-principal peer-checked:font-semibold transition-colors">
+                      Liderazgo de jefes
+                    </span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-sm text-azul-principal">2. ¿Cuántos colaboradores son?</span>
+                <div class="grid grid-cols-3 gap-2 sm:gap-2.5" role="group" aria-label="Cantidad de colaboradores">
+                  <label class="cursor-pointer">
+                    <input type="radio" name="participantes" value="4-8" class="peer sr-only" checked>
+                    <span class="block text-center rounded border border-light-outline-variant bg-white px-2 sm:px-3 py-2.5 font-body text-body-sm whitespace-nowrap text-light-on-surface peer-checked:border-azul-principal peer-checked:bg-azul-suave peer-checked:text-azul-principal peer-checked:font-semibold transition-colors">
+                      4 a 8
+                    </span>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="participantes" value="9-15" class="peer sr-only">
+                    <span class="block text-center rounded border border-light-outline-variant bg-white px-2 sm:px-3 py-2.5 font-body text-body-sm whitespace-nowrap text-light-on-surface peer-checked:border-azul-principal peer-checked:bg-azul-suave peer-checked:text-azul-principal peer-checked:font-semibold transition-colors">
+                      9 a 15
+                    </span>
+                  </label>
+                  <label class="cursor-pointer">
+                    <input type="radio" name="participantes" value="16+" class="peer sr-only">
+                    <span class="block text-center rounded border border-light-outline-variant bg-white px-2 sm:px-3 py-2.5 font-body text-body-sm whitespace-nowrap text-light-on-surface peer-checked:border-azul-principal peer-checked:bg-azul-suave peer-checked:text-azul-principal peer-checked:font-semibold transition-colors">
+                      Más de 15
+                    </span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="afina-reto" class="font-label text-label-sm text-azul-principal">3. ¿Cuál es el principal reto hoy?</label>
+                <select id="afina-reto" name="reto" class="rounded border-light-outline-variant bg-white font-body text-body-md text-light-on-surface focus:border-azul-principal focus:ring-azul-principal">
+                  <option value="ventas_seguimiento">Se pierden cotizaciones por falta de seguimiento</option>
+                  <option value="ventas_objeciones">Les cuesta defender el precio y cerrar la venta</option>
+                  <option value="ventas_prospeccion">Dependen solo de clientes que llegan solos</option>
+                </select>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="flex flex-col gap-1.5">
+                  <label for="afina-nombre" class="font-label text-label-sm text-azul-principal">Tu nombre</label>
+                  <input id="afina-nombre" name="nombre" type="text" required placeholder="Ej. Carlos Mendoza" class="rounded border-light-outline-variant bg-white font-body text-body-md text-light-on-surface focus:border-azul-principal focus:ring-azul-principal">
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <label for="afina-puesto" class="font-label text-label-sm text-azul-principal">Tu puesto en la empresa</label>
+                  <select id="afina-puesto" name="puesto" required class="rounded border-light-outline-variant bg-white font-body text-body-md text-light-on-surface focus:border-azul-principal focus:ring-azul-principal">
+                    <option value="fundador">Fundador</option>
+                    <option value="gerente">Gerente</option>
+                    <option value="administrador">Administrador</option>
+                    <option value="jefe_area">Jefe de área</option>
+                    <option value="otro">Otro</option>
+                  </select>
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <label for="afina-empresa" class="font-label text-label-sm text-azul-principal">Empresa</label>
+                  <input id="afina-empresa" name="empresa" type="text" required placeholder="Tu negocio" class="rounded border-light-outline-variant bg-white font-body text-body-md text-light-on-surface focus:border-azul-principal focus:ring-azul-principal">
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <label for="afina-whatsapp" class="font-label text-label-sm text-azul-principal">WhatsApp</label>
+                  <input id="afina-whatsapp" name="whatsapp" type="tel" required placeholder="999 000 000" class="rounded border-light-outline-variant bg-white font-body text-body-md text-light-on-surface focus:border-azul-principal focus:ring-azul-principal">
+                </div>
+              </div>
+
+              <button type="submit" class="w-full inline-flex items-center justify-center px-7 py-4 rounded bg-verde-acento text-on-verde-acento font-label text-label-lg font-bold tracking-wide hover:bg-azul-profundo hover:text-white transition-colors duration-state-change shadow-sm">
+                <span>Enviar datos y agendar reunión</span>
+              </button>
+
+              <p id="afina-feedback" class="hidden rounded bg-verde-suave border border-verde-acento/40 px-4 py-3 font-body text-body-sm text-verde-texto font-medium">
+                ¡Listo! Recibimos tus datos. Te escribiremos por WhatsApp para coordinar la reunión y definir la propuesta para tu empresa en la región San Martín.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. PREGUNTAS FRECUENTES (BLANCO) -->
+      <section class="w-full bg-light-surface text-light-on-surface py-16 md:py-24 border-b border-light-outline-variant">
+        <div class="max-w-4xl mx-auto px-6 flex flex-col gap-10">
+          <div class="text-center flex flex-col gap-2">
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-azul-principal tracking-tight">
+              Preguntas frecuentes
+            </h2>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <details class="group rounded-lg border border-light-outline-variant bg-light-surface-container-low px-6 py-4 shadow-sm" open>
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-base md:text-lg font-semibold text-azul-principal">
+                <span>¿Los talleres son presenciales en la región San Martín?</span>
+                <span class="material-symbols-outlined text-xl text-verde-texto transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-sm md:text-body-md text-light-on-surface-variant leading-relaxed">
+                Sí. En esta etapa todos los talleres de AFINA se realizan de manera presencial en la región San Martín para trabajar directamente con tu equipo mediante dinámicas y casos reales.
+              </p>
+            </details>
+
+            <details class="group rounded-lg border border-light-outline-variant bg-light-surface-container-low px-6 py-4 shadow-sm">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-base md:text-lg font-semibold text-azul-principal">
+                <span>¿Pueden dictar el taller dentro de nuestra propia empresa?</span>
+                <span class="material-symbols-outlined text-xl text-verde-texto transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-sm md:text-body-md text-light-on-surface-variant leading-relaxed">
+                Sí. Podemos ir a tus instalaciones si cuentas con un espacio cómodo para tu equipo, o coordinar el taller en una sala equipada en la región San Martín.
+              </p>
+            </details>
+
+            <details class="group rounded-lg border border-light-outline-variant bg-light-surface-container-low px-6 py-4 shadow-sm">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-base md:text-lg font-semibold text-azul-principal">
+                <span>¿Cuántas personas pueden participar por taller?</span>
+                <span class="material-symbols-outlined text-xl text-verde-texto transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-sm md:text-body-md text-light-on-surface-variant leading-relaxed">
+                Trabajamos con grupos pequeños desde 4 colaboradores hasta equipos completos de 20 o más personas, dividiendo por áreas cuando es necesario para mantener la práctica personalizada.
+              </p>
+            </details>
+
+            <details class="group rounded-lg border border-light-outline-variant bg-light-surface-container-low px-6 py-4 shadow-sm">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-base md:text-lg font-semibold text-azul-principal">
+                <span>¿Se adaptan los ejemplos y ejercicios a nuestro rubro?</span>
+                <span class="material-symbols-outlined text-xl text-verde-texto transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-sm md:text-body-md text-light-on-surface-variant leading-relaxed">
+                Totalmente. Antes de la sesión realizamos una breve reunión de diagnóstico para conocer tus productos, tipo de clientes y retos actuales, y así preparar ejercicios aplicables a tu negocio.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER OFICIAL -->
+    <footer id="contacto-footer" class="w-full bg-azul-profundo text-white border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-16">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-10 border-b border-white/15">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <a href="../descubre-oficial/DescubreOficial.html" class="flex items-center gap-gutter-sm w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verde-acento rounded">
+              <img src="images/image_1.png" alt="Logotipo Expándete Más" class="w-10 h-10 rounded object-cover">
+            </a>
+            <p class="font-headline text-body-md font-bold text-white">
+              Generamos crecimiento empresarial.
+            </p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-white/85 text-pretty max-w-sm">
+              Marketing, gestión empresarial, capacitación y tecnología para acompañar a emprendedores y empresas en cada etapa de su desarrollo.
+            </p>
+          </div>
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              SERVICIOS
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="../agenda-rentable/AgendaRentable.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Agenda Rentable</a></li>
+              <li><a href="../ventas-whatsapp/VentasWhatsapp.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Impulso Comercial</a></li>
+              <li><a href="../sitios-web/SitiosWeb.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Sitios Web</a></li>
+              <li><a href="../tiendas-en-linea/TiendasEnLinea.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Tiendas en Línea</a></li>
+              <li><a href="../crea/Crea.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">CREA — Gestión Empresarial</a></li>
+              <li><a href="#top" class="font-body text-body-sm text-verde-acento font-semibold hover:text-white transition-colors duration-state-change">AFINA — Capacitación</a></li>
+              <li><a href="../descubre-oficial/DescubreOficial.html#servicios-tecnologia" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Soluciones Tecnológicas</a></li>
+            </ul>
+          </div>
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              COMUNIDAD Y RECURSOS
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="../descubre-oficial/DescubreOficial.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Descubre</a></li>
+              <li><a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Gimnasio Empresarial</a></li>
+              <li><a href="../recursos-gratis/RecursosGratis.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Recursos Gratis</a></li>
+              <li><a href="../descubre-oficial/DescubreOficial.html#club" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Club Expándete Más</a></li>
+            </ul>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              CONTACTO
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="mailto:contacto@expandetemas.com" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">contacto@expandetemas.com</a></li>
+              <li class="font-body text-body-sm text-white/90">Teléfono: Por definir</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-white/80">
+            © Expándete Más. Todos los derechos reservados.
+          </p>
+          <a href="#top" class="font-body text-body-sm text-white/80 hover:text-verde-acento transition-colors duration-state-change">
+            Volver arriba ↑
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-btn');
+      var menu = document.getElementById('mobile-menu');
+      var links = document.querySelectorAll('.mobile-nav-link');
+      if (btn && menu) {
+        btn.addEventListener('click', function () {
+          var isExpanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!isExpanded));
+          menu.classList.toggle('hidden');
+        });
+        links.forEach(function (link) {
+          link.addEventListener('click', function () {
+            btn.setAttribute('aria-expanded', 'false');
+            menu.classList.add('hidden');
+          });
+        });
+      }
+
+      var retosPorArea = {
+        ventas: [
+          { value: 'ventas_seguimiento', label: 'Se pierden cotizaciones por falta de seguimiento' },
+          { value: 'ventas_objeciones', label: 'Les cuesta defender el precio y cerrar la venta' },
+          { value: 'ventas_prospeccion', label: 'Dependen solo de clientes que llegan solos' }
+        ],
+        servicio: [
+          { value: 'servicio_quejas', label: 'Demoras o quejas frecuentes en la atención' },
+          { value: 'servicio_recompra', label: 'Los clientes compran una vez y no regresan' },
+          { value: 'servicio_estandar', label: 'Cada asesor atiende a su manera sin un estándar' }
+        ],
+        equipos: [
+          { value: 'equipos_acuerdos', label: 'No se cumplen acuerdos entre áreas y hay retrasos' },
+          { value: 'equipos_errores', label: 'Se repiten errores y nadie asume la responsabilidad' },
+          { value: 'equipos_comunicacion', label: 'Falta comunicación clara en el día a día' }
+        ],
+        liderazgo: [
+          { value: 'liderazgo_dependencia', label: 'Todo depende de ti y no resuelven sin consultarte' },
+          { value: 'liderazgo_firmeza', label: 'Jefes sin firmeza para exigir metas y corregir fallas' },
+          { value: 'liderazgo_delegacion', label: 'No saben delegar ni dar seguimiento a su equipo' }
+        ]
+      };
+
+      var areaInputs = document.querySelectorAll('input[name="area"]');
+      var retoSelect = document.getElementById('afina-reto');
+
+      function actualizarRetos(area) {
+        if (!retoSelect || !retosPorArea[area]) return;
+        retoSelect.innerHTML = '';
+        retosPorArea[area].forEach(function (item) {
+          var opt = document.createElement('option');
+          opt.value = item.value;
+          opt.textContent = item.label;
+          retoSelect.appendChild(opt);
+        });
+      }
+
+      areaInputs.forEach(function (input) {
+        input.addEventListener('change', function () {
+          if (input.checked) {
+            actualizarRetos(input.value);
+          }
+        });
+      });
+
+      var form = document.getElementById('afina-form');
+      var feedback = document.getElementById('afina-feedback');
+      if (form && feedback) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          feedback.classList.remove('hidden');
+          form.reset();
+          actualizarRetos('ventas');
+        });
+      }
+    })();
+  </script>
+
+<iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><div data-snapdom-internal id="snapdom-sandbox" data-snapdom-sandbox="true" aria-hidden="true" style="position: absolute; left: -9999px; top: -9999px; width: 0px; height: 0px; overflow: hidden;"></div><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe></body></html>

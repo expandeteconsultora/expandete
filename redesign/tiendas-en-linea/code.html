@@ -1,0 +1,1125 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TIENDAS EN LÍNEA | Expándete Más</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'azul-principal': '#134387',
+        'azul-profundo': '#0B2C5C',
+        'verde-acento': '#43AA33',
+        'on-verde-acento': '#012200',
+        'verde-texto': '#056E00',
+        'verde-suave': '#F7FFEE',
+        'azul-suave': '#EDF0FF',
+        'azul-borde': '#D8E2FF',
+        'light-primary': '#134387',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EDF0FF',
+        'light-on-primary-container': '#0B2C5C',
+        'light-secondary': '#0B2C5C',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-low': '#FEFBFF',
+        'light-surface-container': '#F1F0F7',
+        'light-surface-container-high': '#E2E2E8',
+        'light-on-surface': '#1A1B20',
+        'light-on-surface-variant': '#45474C',
+        'light-outline': '#76777C',
+        'light-outline-variant': '#DFE2EE',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+      },
+      fontFamily: {
+        'display': ['"Sora"', 'sans-serif'],
+        'headline': ['"Sora"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'hover-card': '220ms',
+        'state-change': '200ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'hover-card': '0ms',
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'hover-card': 'cubic-bezier(0.2, 0, 0, 1)',
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes beneficiosMarquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .beneficios-marquee-track {
+      display: flex;
+      width: max-content;
+      animation: beneficiosMarquee 26s linear infinite;
+      will-change: transform;
+    }
+    .beneficios-marquee-viewport:hover .beneficios-marquee-track,
+    .beneficios-marquee-viewport:focus-within .beneficios-marquee-track {
+      animation-play-state: paused;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .beneficios-marquee-track {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body id="top" class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- HEADER OFICIAL -->
+    <header class="sticky top-0 z-50 w-full bg-light-surface/95 backdrop-blur-sm border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-6 h-20 flex items-center justify-between gap-6">
+        <a href="../descubre-oficial/DescubreOficial.html#portada" aria-label="Volver a Descubre" title="Volver a Descubre" class="flex items-center shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal rounded">
+          <img src="images/image_1.png" alt="Expándete Más" class="h-11 w-auto object-contain">
+        </a>
+        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-7">
+          <a href="../descubre-oficial/DescubreOficial.html#portada" class="font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal transition-colors duration-state-change whitespace-nowrap pb-1">
+            DESCUBRE
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#servicios" class="font-label text-label-sm tracking-wider text-azul-principal font-semibold border-b-2 border-verde-acento pb-1 whitespace-nowrap">
+            SERVICIOS
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#club" class="font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal transition-colors duration-state-change whitespace-nowrap pb-1">
+            CLUB EXPÁNDETE MÁS
+          </a>
+          <a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal transition-colors duration-state-change whitespace-nowrap pb-1">
+            EL GIMNASIO EMPRESARIAL
+          </a>
+          <a href="../recursos-gratis/RecursosGratis.html" class="font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal transition-colors duration-state-change whitespace-nowrap pb-1">
+            RECURSOS DIGITALES
+          </a>
+        </nav>
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú de navegación" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded border border-light-outline-variant text-azul-principal hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+      <nav id="mobile-menu" aria-label="Menú móvil" class="hidden lg:hidden bg-light-surface border-t border-light-outline-variant px-6 py-4">
+        <div class="flex flex-col gap-3">
+          <a href="../descubre-oficial/DescubreOficial.html#portada" class="mobile-nav-link font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal py-2 border-b border-light-outline-variant/60">
+            DESCUBRE
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#servicios" class="mobile-nav-link font-label text-label-sm tracking-wider text-azul-principal font-semibold py-2 border-b border-light-outline-variant/60">
+            SERVICIOS
+          </a>
+          <a href="../descubre-oficial/DescubreOficial.html#club" class="mobile-nav-link font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal py-2 border-b border-light-outline-variant/60">
+            CLUB EXPÁNDETE MÁS
+          </a>
+          <a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="mobile-nav-link font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal py-2 border-b border-light-outline-variant/60">
+            EL GIMNASIO EMPRESARIAL
+          </a>
+          <a href="../recursos-gratis/RecursosGratis.html" class="mobile-nav-link font-label text-label-sm tracking-wider text-light-on-surface hover:text-azul-principal py-2">
+            RECURSOS DIGITALES
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1 flex flex-col">
+
+      <!-- BLOQUE 01 — HERO PRINCIPAL (AZUL PRINCIPAL) -->
+      <section class="bg-azul-principal text-white py-14 md:py-20">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <!-- Texto a la izquierda -->
+            <div class="lg:col-span-5 flex flex-col items-start gap-6">
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-white tracking-tight text-balance">
+                Vende tus productos las 24 horas con tu propia tienda en línea.
+              </h1>
+              <div class="flex flex-wrap items-center gap-4 pt-1">
+                <a href="#planes" class="inline-flex items-center justify-center px-7 py-3.5 rounded bg-verde-acento text-on-verde-acento font-label text-label-lg font-bold tracking-wide hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white transition-colors duration-state-change shadow-md">
+                  Ver precios
+                </a>
+                <a href="#proyectos" class="inline-flex items-center justify-center px-7 py-3.5 rounded border border-white/40 text-white font-label text-label-lg font-semibold tracking-wide hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white transition-colors duration-state-change">
+                  Ver proyectos
+                </a>
+              </div>
+            </div>
+
+            <!-- Mockup visual de tienda en línea a la derecha -->
+            <div class="lg:col-span-7 flex items-center justify-center">
+              <div class="relative w-full rounded-xl overflow-hidden shadow-2xl border border-white/15">
+                <img src="images/image_2.png" alt="Tienda en línea profesional en computadora y celular con catálogo de productos y carrito de compras" class="block w-full h-auto max-w-full object-cover">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 02 — PROYECTOS REALIZADOS (BLANCO) -->
+      <section id="proyectos" class="bg-light-surface text-light-on-surface py-16 md:py-24 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12">
+          <div class="max-w-3xl mx-auto text-center flex flex-col gap-3">
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-azul-principal tracking-tight text-balance">
+              Algunos proyectos que hemos desarrollado.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+            <!-- Proyecto 1 -->
+            <article class="rounded-xl border border-light-outline-variant bg-light-surface overflow-hidden flex flex-col shadow-sm hover:border-azul-principal/40 transition-colors duration-state-change">
+              <div class="aspect-[16/10] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                <img src="images/image_3.png" alt="Captura ilustrativa de tienda en línea de moda y accesorios en computadora portátil" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 md:p-7 flex-1 flex flex-col gap-3">
+                <span class="inline-flex items-center self-start px-3 py-1 rounded-full bg-azul-suave text-azul-principal font-label text-label-sm font-semibold">
+                  Moda y Accesorios
+                </span>
+                <h3 class="font-headline text-headline-sm text-azul-principal">
+                  Tienda Online Moda &amp; Estilo 01
+                </h3>
+                <p class="font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                  Catálogo visual por tallas y colores, carrito ágil y pagos integrados para convertir visitas de redes sociales en pedidos confirmados.
+                </p>
+              </div>
+            </article>
+
+            <!-- Proyecto 2 -->
+            <article class="rounded-xl border border-light-outline-variant bg-light-surface overflow-hidden flex flex-col shadow-sm hover:border-azul-principal/40 transition-colors duration-state-change">
+              <div class="aspect-[16/10] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                <img src="images/image_4.png" alt="Captura ilustrativa de tienda en línea de salud y cuidado personal en laptop" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 md:p-7 flex-1 flex flex-col gap-3">
+                <span class="inline-flex items-center self-start px-3 py-1 rounded-full bg-azul-suave text-azul-principal font-label text-label-sm font-semibold">
+                  Salud y Cuidado Personal
+                </span>
+                <h3 class="font-headline text-headline-sm text-azul-principal">
+                  Tienda Online Bienestar 02
+                </h3>
+                <p class="font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                  Tienda diseñada para presentar líneas de productos, packs promocionales, cálculo de envíos y checkout directo en pocos pasos.
+                </p>
+              </div>
+            </article>
+
+            <!-- Proyecto 3 -->
+            <article class="rounded-xl border border-light-outline-variant bg-light-surface overflow-hidden flex flex-col shadow-sm hover:border-azul-principal/40 transition-colors duration-state-change">
+              <div class="aspect-[16/10] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                <img src="images/image_5.png" alt="Captura ilustrativa de tienda en línea de hogar y equipamiento en pantalla de escritorio" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 md:p-7 flex-1 flex flex-col gap-3">
+                <span class="inline-flex items-center self-start px-3 py-1 rounded-full bg-azul-suave text-azul-principal font-label text-label-sm font-semibold">
+                  Hogar y Equipamiento
+                </span>
+                <h3 class="font-headline text-headline-sm text-azul-principal">
+                  Tienda Online Hogar &amp; Diseño 03
+                </h3>
+                <p class="font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                  Arquitectura multi-categoría con filtros de búsqueda, fichas técnicas claras y gestión centralizada de inventario y entregas.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 03 — BENEFICIOS DE TENER UNA TIENDA EN LÍNEA (AZUL PRINCIPAL) -->
+      <section class="bg-azul-principal text-white py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-10 md:gap-12">
+          <div class="max-w-3xl mx-auto text-center">
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-white tracking-tight text-balance">
+              Tu negocio necesita un canal propio para vender sin límites.
+            </h2>
+          </div>
+
+          <div class="beneficios-marquee-viewport relative overflow-hidden py-2">
+            <div class="pointer-events-none absolute inset-y-0 left-0 w-10 md:w-16 bg-gradient-to-r from-azul-principal to-transparent z-10" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute inset-y-0 right-0 w-10 md:w-16 bg-gradient-to-l from-azul-principal to-transparent z-10" aria-hidden="true"></div>
+
+            <div class="beneficios-marquee-track">
+              <!-- Set principal -->
+              <div class="flex items-stretch gap-6 md:gap-8 pr-6 md:pr-8">
+                <article class="w-[270px] sm:w-[300px] shrink-0 rounded-xl bg-white/10 border border-white/15 overflow-hidden flex flex-col">
+                  <div class="aspect-[3/2] w-full overflow-hidden bg-azul-profundo">
+                    <img src="images/image_6.png" alt="Catálogo disponible 24/7" class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="p-5 text-center">
+                    <h3 class="font-headline text-headline-sm text-white">Catálogo disponible 24/7</h3>
+                  </div>
+                </article>
+
+                <article class="w-[270px] sm:w-[300px] shrink-0 rounded-xl bg-white/10 border border-white/15 overflow-hidden flex flex-col">
+                  <div class="aspect-[3/2] w-full overflow-hidden bg-azul-profundo">
+                    <img src="images/image_7.png" alt="Cobros seguros y variados" class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="p-5 text-center">
+                    <h3 class="font-headline text-headline-sm text-white">Cobros seguros y variados</h3>
+                  </div>
+                </article>
+
+                <article class="w-[270px] sm:w-[300px] shrink-0 rounded-xl bg-white/10 border border-white/15 overflow-hidden flex flex-col">
+                  <div class="aspect-[3/2] w-full overflow-hidden bg-azul-profundo">
+                    <img src="images/image_8.png" alt="Control de pedidos y stock" class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="p-5 text-center">
+                    <h3 class="font-headline text-headline-sm text-white">Control de pedidos y stock</h3>
+                  </div>
+                </article>
+
+                <article class="w-[270px] sm:w-[300px] shrink-0 rounded-xl bg-white/10 border border-white/15 overflow-hidden flex flex-col">
+                  <div class="aspect-[3/2] w-full overflow-hidden bg-azul-profundo">
+                    <img src="images/image_9.png" alt="Mayor confianza al comprar" class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="p-5 text-center">
+                    <h3 class="font-headline text-headline-sm text-white">Mayor confianza al comprar</h3>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Set duplicado para bucle continuo -->
+              <div class="flex items-stretch gap-6 md:gap-8 pr-6 md:pr-8" aria-hidden="true">
+                <article class="w-[270px] sm:w-[300px] shrink-0 rounded-xl bg-white/10 border border-white/15 overflow-hidden flex flex-col">
+                  <div class="aspect-[3/2] w-full overflow-hidden bg-azul-profundo">
+                    <img src="images/image_6.png" alt class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="p-5 text-center">
+                    <h3 class="font-headline text-headline-sm text-white">Catálogo disponible 24/7</h3>
+                  </div>
+                </article>
+
+                <article class="w-[270px] sm:w-[300px] shrink-0 rounded-xl bg-white/10 border border-white/15 overflow-hidden flex flex-col">
+                  <div class="aspect-[3/2] w-full overflow-hidden bg-azul-profundo">
+                    <img src="images/image_7.png" alt class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="p-5 text-center">
+                    <h3 class="font-headline text-headline-sm text-white">Cobros seguros y variados</h3>
+                  </div>
+                </article>
+
+                <article class="w-[270px] sm:w-[300px] shrink-0 rounded-xl bg-white/10 border border-white/15 overflow-hidden flex flex-col">
+                  <div class="aspect-[3/2] w-full overflow-hidden bg-azul-profundo">
+                    <img src="images/image_8.png" alt class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="p-5 text-center">
+                    <h3 class="font-headline text-headline-sm text-white">Control de pedidos y stock</h3>
+                  </div>
+                </article>
+
+                <article class="w-[270px] sm:w-[300px] shrink-0 rounded-xl bg-white/10 border border-white/15 overflow-hidden flex flex-col">
+                  <div class="aspect-[3/2] w-full overflow-hidden bg-azul-profundo">
+                    <img src="images/image_9.png" alt class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="p-5 text-center">
+                    <h3 class="font-headline text-headline-sm text-white">Mayor confianza al comprar</h3>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 04 — TIPOS DE TIENDAS EN LÍNEA (BLANCO) -->
+      <section class="bg-light-surface text-light-on-surface py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12">
+          <div class="max-w-3xl mx-auto text-center flex flex-col gap-3">
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-azul-principal tracking-tight text-balance">
+              Desarrollamos tiendas en línea según las necesidades de tu negocio.
+            </h2>
+          </div>
+
+          <div class="beneficios-marquee-viewport relative overflow-hidden py-2">
+            <div class="pointer-events-none absolute inset-y-0 left-0 w-10 md:w-16 bg-gradient-to-r from-light-surface to-transparent z-10" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute inset-y-0 right-0 w-10 md:w-16 bg-gradient-to-l from-light-surface to-transparent z-10" aria-hidden="true"></div>
+
+            <div class="beneficios-marquee-track">
+              <!-- Set principal -->
+              <div class="flex items-stretch gap-6 md:gap-8 pr-6 md:pr-8">
+                <!-- Tipo 1: Catálogo con WhatsApp -->
+                <article class="w-[310px] sm:w-[360px] shrink-0 rounded-xl border border-light-outline-variant bg-light-surface overflow-hidden flex flex-col shadow-sm">
+                  <div class="aspect-[16/10] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                    <img src="images/image_10.png" alt="Tienda catálogo con pedidos directos por WhatsApp mostrada en computadora y celular" class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="p-6 flex-1 flex flex-col gap-2">
+                    <h3 class="font-headline text-headline-sm text-azul-principal">Catálogo con WhatsApp</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+                      Muestra tus productos con precios y recibe pedidos directos a tu WhatsApp.
+                    </p>
+                  </div>
+                </article>
+
+                <!-- Tipo 2: Tienda con Pasarela de Pagos -->
+                <article class="w-[310px] sm:w-[360px] shrink-0 rounded-xl border border-light-outline-variant bg-light-surface overflow-hidden flex flex-col shadow-sm">
+                  <div class="aspect-[16/10] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                    <img src="images/image_11.png" alt="Tienda online con pasarela de pagos y carrito de compras en computadora" class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="p-6 flex-1 flex flex-col gap-2">
+                    <h3 class="font-headline text-headline-sm text-azul-principal">Tienda con Pasarela de Pagos</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+                      Vende en automático con carrito de compras y cobros con tarjeta, Yape o Plin.
+                    </p>
+                  </div>
+                </article>
+
+                <!-- Tipo 3: Tienda Multi-categoría y B2B -->
+                <article class="w-[310px] sm:w-[360px] shrink-0 rounded-xl border border-light-outline-variant bg-light-surface overflow-hidden flex flex-col shadow-sm">
+                  <div class="aspect-[16/10] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                    <img src="images/image_12.png" alt="Tienda en línea multi-categoría y mayorista en monitor de escritorio" class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="p-6 flex-1 flex flex-col gap-2">
+                    <h3 class="font-headline text-headline-sm text-azul-principal">Tienda Multi-categoría y B2B</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+                      Catálogos amplios, precios por volumen e integraciones con pasarela de pagos y ERP.
+                    </p>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Set duplicado para bucle continuo -->
+              <div class="flex items-stretch gap-6 md:gap-8 pr-6 md:pr-8" aria-hidden="true">
+                <article class="w-[310px] sm:w-[360px] shrink-0 rounded-xl border border-light-outline-variant bg-light-surface overflow-hidden flex flex-col shadow-sm">
+                  <div class="aspect-[16/10] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                    <img src="images/image_10.png" alt class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="p-6 flex-1 flex flex-col gap-2">
+                    <h3 class="font-headline text-headline-sm text-azul-principal">Catálogo con WhatsApp</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+                      Muestra tus productos con precios y recibe pedidos directos a tu WhatsApp.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="w-[310px] sm:w-[360px] shrink-0 rounded-xl border border-light-outline-variant bg-light-surface overflow-hidden flex flex-col shadow-sm">
+                  <div class="aspect-[16/10] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                    <img src="images/image_11.png" alt class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="p-6 flex-1 flex flex-col gap-2">
+                    <h3 class="font-headline text-headline-sm text-azul-principal">Tienda con Pasarela de Pagos</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+                      Vende en automático con carrito de compras y cobros con tarjeta, Yape o Plin.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="w-[310px] sm:w-[360px] shrink-0 rounded-xl border border-light-outline-variant bg-light-surface overflow-hidden flex flex-col shadow-sm">
+                  <div class="aspect-[16/10] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                    <img src="images/image_12.png" alt class="w-full h-full object-cover object-center">
+                  </div>
+                  <div class="p-6 flex-1 flex flex-col gap-2">
+                    <h3 class="font-headline text-headline-sm text-azul-principal">Tienda Multi-categoría y B2B</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-variant leading-relaxed">
+                      Catálogos amplios, precios por volumen e integraciones con pasarela de pagos y ERP.
+                    </p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 05 — CARACTERÍSTICAS Y FUNCIONALIDADES (AZUL PRINCIPAL) -->
+      <section class="bg-azul-principal text-white py-20 md:py-24">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12 md:gap-14">
+          <div class="max-w-4xl mx-auto text-center">
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-white tracking-tight text-balance">
+              Todo lo que tu negocio necesita para vender por internet de forma profesional.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-7 items-stretch">
+            <!-- 1. Diseño profesional y adaptable -->
+            <article class="h-full rounded-xl bg-azul-profundo/60 border border-white/15 hover:border-verde-acento/60 overflow-hidden flex flex-col transition-colors duration-state-change">
+              <div class="aspect-[3/2] w-full overflow-hidden bg-azul-profundo">
+                <img src="images/image_13.png" alt="Diseño profesional y adaptable a celulares, tablets y computadoras" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 flex flex-col gap-2 text-center">
+                <h3 class="font-headline text-headline-sm text-white">Diseño profesional y adaptable</h3>
+                <p class="font-body text-body-sm text-azul-suave leading-relaxed">
+                  Vitrina moderna optimizada para celulares, tablets y computadoras.
+                </p>
+              </div>
+            </article>
+
+            <!-- 2. 100% Autoadministrable -->
+            <article class="h-full rounded-xl bg-azul-profundo/60 border border-white/15 hover:border-verde-acento/60 overflow-hidden flex flex-col transition-colors duration-state-change">
+              <div class="aspect-[3/2] w-full overflow-hidden bg-azul-profundo">
+                <img src="images/image_14.png" alt="Panel autoadministrable para gestionar productos, precios y pedidos" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 flex flex-col gap-2 text-center">
+                <h3 class="font-headline text-headline-sm text-white">100% Autoadministrable</h3>
+                <p class="font-body text-body-sm text-azul-suave leading-relaxed">
+                  Sube productos, edita precios y gestiona pedidos desde un panel intuitivo.
+                </p>
+              </div>
+            </article>
+
+            <!-- 3. Carrito y Pasarela de Pagos -->
+            <article class="h-full rounded-xl bg-azul-profundo/60 border border-white/15 hover:border-verde-acento/60 overflow-hidden flex flex-col transition-colors duration-state-change">
+              <div class="aspect-[3/2] w-full overflow-hidden bg-azul-profundo">
+                <img src="images/image_15.png" alt="Carrito de compras y pasarela de pagos con tarjetas, Yape y Plin" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 flex flex-col gap-2 text-center">
+                <h3 class="font-headline text-headline-sm text-white">Carrito y Pasarela de Pagos</h3>
+                <p class="font-body text-body-sm text-azul-suave leading-relaxed">
+                  Cobra en línea con tarjetas, Yape, Plin, transferencias o cupones.
+                </p>
+              </div>
+            </article>
+
+            <!-- 4. Stock y Variantes -->
+            <article class="h-full rounded-xl bg-azul-profundo/60 border border-white/15 hover:border-verde-acento/60 overflow-hidden flex flex-col transition-colors duration-state-change">
+              <div class="aspect-[3/2] w-full overflow-hidden bg-azul-profundo">
+                <img src="images/image_16.png" alt="Control de inventario, tallas, colores y variantes en tiempo real" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 flex flex-col gap-2 text-center">
+                <h3 class="font-headline text-headline-sm text-white">Stock y Variantes</h3>
+                <p class="font-body text-body-sm text-azul-suave leading-relaxed">
+                  Controla tallas, colores y disponibilidad de inventario en tiempo real.
+                </p>
+              </div>
+            </article>
+
+            <!-- 5. Zonas y Tarifas de Envío -->
+            <article class="h-full rounded-xl bg-azul-profundo/60 border border-white/15 hover:border-verde-acento/60 overflow-hidden flex flex-col transition-colors duration-state-change">
+              <div class="aspect-[3/2] w-full overflow-hidden bg-azul-profundo">
+                <img src="images/image_17.png" alt="Configuración de zonas de reparto, tarifas de envío y recojo en tienda" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 flex flex-col gap-2 text-center">
+                <h3 class="font-headline text-headline-sm text-white">Zonas y Tarifas de Envío</h3>
+                <p class="font-body text-body-sm text-azul-suave leading-relaxed">
+                  Configura tarifas por distrito, provincia o recojo en tienda.
+                </p>
+              </div>
+            </article>
+
+            <!-- 6. SEO y Reportes de Ventas -->
+            <article class="h-full rounded-xl bg-azul-profundo/60 border border-white/15 hover:border-verde-acento/60 overflow-hidden flex flex-col transition-colors duration-state-change">
+              <div class="aspect-[3/2] w-full overflow-hidden bg-azul-profundo">
+                <img src="images/image_18.png" alt="Optimización SEO en Google y reportes claros de ventas" class="w-full h-full object-cover object-center">
+              </div>
+              <div class="p-6 flex flex-col gap-2 text-center">
+                <h3 class="font-headline text-headline-sm text-white">SEO y Reportes de Ventas</h3>
+                <p class="font-body text-body-sm text-azul-suave leading-relaxed">
+                  Mejora tu visibilidad en Google y sigue tus ingresos y productos más vendidos.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 07 — NUESTRO PROCESO (BLANCO) -->
+      <section class="bg-light-surface text-light-on-surface py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-10 md:gap-12">
+          <div class="max-w-3xl mx-auto text-center">
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-azul-principal tracking-tight text-balance">
+              Así desarrollamos tu tienda en línea
+            </h2>
+          </div>
+
+          <!-- Timeline horizontal de 4 etapas visibles -->
+          <div class="relative">
+            <div class="hidden lg:block absolute top-5 left-[12.5%] right-[12.5%] h-0.5 bg-light-outline-variant z-0" aria-hidden="true"></div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch relative z-10">
+              <!-- Etapa 01 -->
+              <article class="flex flex-col h-full">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="w-10 h-10 rounded-full bg-azul-principal text-white ring-4 ring-light-surface font-headline text-body-sm font-bold flex items-center justify-center tabular-nums shadow-sm shrink-0">01</span>
+                  <span class="px-3 py-1 rounded-full bg-light-surface border border-light-outline-variant ring-4 ring-light-surface font-label text-label-sm font-semibold text-azul-principal">Días 1–2</span>
+                </div>
+                <div class="flex-1 flex flex-col bg-light-surface-container border border-light-outline-variant rounded-2xl overflow-hidden shadow-sm">
+                  <div class="aspect-[3/2] w-full overflow-hidden bg-light-surface">
+                    <img src="images/image_19.png" alt="Organización de catálogo de productos, categorías y zonas de envío" class="w-full h-full object-cover">
+                  </div>
+                  <div class="p-5 flex-1 flex flex-col gap-3">
+                    <h3 class="font-headline text-headline-sm text-azul-principal font-bold leading-snug">
+                      Diagnóstico y catálogo
+                    </h3>
+                    <ul class="mt-auto pt-3 border-t border-light-outline-variant flex flex-col gap-2 font-body text-body-sm text-light-on-surface">
+                      <li class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-base text-verde-acento shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                        <span>Categorías y productos</span>
+                      </li>
+                      <li class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-base text-verde-acento shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                        <span>Pagos y zonas de envío</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Etapa 02 -->
+              <article class="flex flex-col h-full">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="w-10 h-10 rounded-full bg-azul-principal text-white ring-4 ring-light-surface font-headline text-body-sm font-bold flex items-center justify-center tabular-nums shadow-sm shrink-0">02</span>
+                  <span class="px-3 py-1 rounded-full bg-light-surface border border-light-outline-variant ring-4 ring-light-surface font-label text-label-sm font-semibold text-azul-principal">Días 3–7</span>
+                </div>
+                <div class="flex-1 flex flex-col bg-light-surface-container border border-light-outline-variant rounded-2xl overflow-hidden shadow-sm">
+                  <div class="aspect-[3/2] w-full overflow-hidden bg-light-surface">
+                    <img src="images/image_20.png" alt="Diseño visual de la tienda en línea y configuración de pasarelas de pago" class="w-full h-full object-cover">
+                  </div>
+                  <div class="p-5 flex-1 flex flex-col gap-3">
+                    <h3 class="font-headline text-headline-sm text-azul-principal font-bold leading-snug">
+                      Diseño y configuración
+                    </h3>
+                    <ul class="mt-auto pt-3 border-t border-light-outline-variant flex flex-col gap-2 font-body text-body-sm text-light-on-surface">
+                      <li class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-base text-verde-acento shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                        <span>Vitrina con tu marca</span>
+                      </li>
+                      <li class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-base text-verde-acento shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                        <span>Pasarela de pagos y delivery</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Etapa 03 -->
+              <article class="flex flex-col h-full">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="w-10 h-10 rounded-full bg-azul-principal text-white ring-4 ring-light-surface font-headline text-body-sm font-bold flex items-center justify-center tabular-nums shadow-sm shrink-0">03</span>
+                  <span class="px-3 py-1 rounded-full bg-light-surface border border-light-outline-variant ring-4 ring-light-surface font-label text-label-sm font-semibold text-azul-principal">Días 8–9</span>
+                </div>
+                <div class="flex-1 flex flex-col bg-light-surface-container border border-light-outline-variant rounded-2xl overflow-hidden shadow-sm">
+                  <div class="aspect-[3/2] w-full overflow-hidden bg-light-surface">
+                    <img src="images/image_21.png" alt="Pruebas reales de compra en celular y computadora antes del lanzamiento" class="w-full h-full object-cover">
+                  </div>
+                  <div class="p-5 flex-1 flex flex-col gap-3">
+                    <h3 class="font-headline text-headline-sm text-azul-principal font-bold leading-snug">
+                      Pruebas de compra
+                    </h3>
+                    <ul class="mt-auto pt-3 border-t border-light-outline-variant flex flex-col gap-2 font-body text-body-sm text-light-on-surface">
+                      <li class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-base text-verde-acento shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                        <span>Simulación de pagos</span>
+                      </li>
+                      <li class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-base text-verde-acento shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                        <span>Revisión en celular y PC</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Etapa 04 -->
+              <article class="flex flex-col h-full">
+                <div class="flex items-center justify-between gap-2 mb-4">
+                  <span class="w-10 h-10 rounded-full bg-verde-acento text-on-verde-acento ring-4 ring-light-surface font-headline text-body-sm font-bold flex items-center justify-center tabular-nums shadow-sm shrink-0">04</span>
+                  <span class="px-3 py-1 rounded-full bg-light-surface border border-light-outline-variant ring-4 ring-light-surface font-label text-label-sm font-semibold text-azul-principal">Día 10</span>
+                </div>
+                <div class="flex-1 flex flex-col bg-light-surface-container border border-light-outline-variant rounded-2xl overflow-hidden shadow-sm">
+                  <div class="aspect-[3/2] w-full overflow-hidden bg-light-surface">
+                    <img src="images/image_22.png" alt="Lanzamiento de tienda en línea y capacitación para gestionar pedidos" class="w-full h-full object-cover">
+                  </div>
+                  <div class="p-5 flex-1 flex flex-col gap-3">
+                    <h3 class="font-headline text-headline-sm text-azul-principal font-bold leading-snug">
+                      Lanzamiento y entrega
+                    </h3>
+                    <ul class="mt-auto pt-3 border-t border-light-outline-variant flex flex-col gap-2 font-body text-body-sm text-light-on-surface">
+                      <li class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-base text-verde-acento shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                        <span>Dominio propio y SSL</span>
+                      </li>
+                      <li class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-base text-verde-acento shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                        <span>Capacitación de uso</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 08B — PLANES Y PRECIOS (BLANCO) -->
+      <section id="planes" class="bg-light-surface text-light-on-surface py-16 md:py-24 border-t border-light-outline-variant scroll-mt-10">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12">
+          <div class="text-center">
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-azul-principal tracking-tight">
+              Planes y precios
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+            <!-- Plan Catálogo -->
+            <article class="rounded-2xl border border-light-outline-variant bg-light-surface p-7 md:p-8 shadow-sm flex flex-col gap-6">
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-headline-md text-azul-principal">Plan Catálogo</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Catálogo Digital + Pedidos por WhatsApp</p>
+              </div>
+
+              <div class="flex items-baseline gap-1 text-azul-principal tabular-nums">
+                <span class="font-headline text-headline-sm font-bold">S/</span>
+                <span class="font-display text-display-lg font-extrabold tracking-tight">900</span>
+              </div>
+
+              <ul class="flex flex-col gap-2.5 font-body text-body-sm text-light-on-surface-variant">
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Reservas hoy con el 50% · el saldo se cancela a la entrega</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Dominio .com, Alojamiento Web y SSL</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>100% Autoadministrable</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Carga inicial de hasta 25 productos</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Organización por categorías y buscador</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Resumen de pedido directo a WhatsApp</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Optimizado para PCs, Tablets y Smartphones</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Enlaces a redes sociales y Google Maps</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Capacitación incluida y garantía de 6 meses</span>
+                </li>
+              </ul>
+
+              <a href="#cierre-comercial" class="mt-2 w-full inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-azul-principal text-white font-label text-label-lg font-bold tracking-wide hover:bg-azul-profundo focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal transition-colors duration-state-change">
+                Reservar mi tienda
+              </a>
+            </article>
+
+            <!-- Plan Tienda Pro -->
+            <article class="rounded-2xl border border-light-outline-variant bg-light-surface p-7 md:p-8 shadow-sm flex flex-col gap-6">
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-headline-md text-azul-principal">Plan Tienda Pro</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Tienda Online + Pasarela de Pagos</p>
+              </div>
+
+              <div class="flex items-baseline gap-1 text-azul-principal tabular-nums">
+                <span class="font-headline text-headline-sm font-bold">S/</span>
+                <span class="font-display text-display-lg font-extrabold tracking-tight">1600</span>
+              </div>
+
+              <ul class="flex flex-col gap-2.5 font-body text-body-sm text-light-on-surface-variant">
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Reservas hoy con el 50% · el saldo se cancela a la entrega</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Dominio .com, Alojamiento Web y SSL</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>100% Autoadministrable con control de stock</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Carga inicial de hasta 60 productos con variantes</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Carrito de compras y checkout automatizado</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Pasarela de pagos (Tarjetas, Yape, Plin)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Configuración de zonas y tarifas de envío</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Cupones de descuento y promociones</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Optimización SEO básica y reportes de ventas</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Capacitación incluida y garantía de 6 meses</span>
+                </li>
+              </ul>
+
+              <a href="#cierre-comercial" class="mt-2 w-full inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-azul-principal text-white font-label text-label-lg font-bold tracking-wide hover:bg-azul-profundo focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal transition-colors duration-state-change">
+                Reservar mi tienda
+              </a>
+            </article>
+
+            <!-- Plan Personalizado -->
+            <article class="rounded-2xl border border-light-outline-variant bg-light-surface p-7 md:p-8 shadow-sm flex flex-col gap-6">
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-headline-md text-azul-principal">Plan Personalizado</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Tienda e-commerce a medida</p>
+              </div>
+
+              <div class="flex items-baseline text-verde-texto">
+                <span class="font-display text-headline-lg font-extrabold tracking-tight">¡COTIZA!</span>
+              </div>
+
+              <ul class="flex flex-col gap-2.5 font-body text-body-sm text-light-on-surface-variant">
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Dominio .com, Alojamiento Web y Certificado SSL</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Diseño 100% personalizado a tu marca</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Catálogo amplio sin límite de categorías</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Integraciones especiales (ERP, facturación, CRM)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Precios mayoristas o listas diferenciadas B2B</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Múltiples almacenes o sucursales de despacho</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Optimización avanzada en SEO y analítica</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-lg text-verde-acento shrink-0 mt-0.5" aria-hidden="true">check</span>
+                  <span>Acompañamiento técnico completo y garantía a medida</span>
+                </li>
+              </ul>
+
+              <a href="#cierre-comercial" class="mt-2 w-full inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-azul-principal text-white font-label text-label-lg font-bold tracking-wide hover:bg-azul-profundo focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal transition-colors duration-state-change">
+                Agendar reunión
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 09 — CIERRE COMERCIAL (AZUL PRINCIPAL) -->
+      <section id="cierre-comercial" class="bg-azul-principal text-white py-16 md:py-24 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            <!-- Columna izquierda: Título y llamado a llenar el formulario -->
+            <div class="lg:col-span-5 flex flex-col gap-5">
+              <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-white tracking-tight text-balance">
+                Tu próximo paso para vender más comienza con tu tienda en línea.
+              </h2>
+              <p class="font-body text-body-md md:text-body-lg text-azul-suave leading-relaxed text-pretty">
+                Llena el formulario y un asesor te contactará para orientarte sobre qué tipo de tienda en línea es ideal para tu negocio.
+              </p>
+            </div>
+
+            <!-- Columna derecha: Formulario de contacto -->
+            <div class="lg:col-span-7">
+              <div class="rounded-2xl bg-light-surface text-light-on-surface p-6 sm:p-8 shadow-2xl border border-light-outline-variant">
+                <form id="tiendas-form" class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div class="flex flex-col gap-1.5">
+                    <label for="nombre" class="font-label text-label-sm font-semibold text-azul-principal">Nombre</label>
+                    <input id="nombre" name="nombre" type="text" required placeholder="Tu nombre completo" class="rounded-lg border-light-outline-variant text-body-md focus:border-azul-principal focus:ring-azul-principal">
+                  </div>
+
+                  <div class="flex flex-col gap-1.5">
+                    <label for="empresa" class="font-label text-label-sm font-semibold text-azul-principal">Empresa</label>
+                    <input id="empresa" name="empresa" type="text" required placeholder="Nombre de tu empresa" class="rounded-lg border-light-outline-variant text-body-md focus:border-azul-principal focus:ring-azul-principal">
+                  </div>
+
+                  <div class="flex flex-col gap-1.5">
+                    <label for="tipo-tienda" class="font-label text-label-sm font-semibold text-azul-principal">Tipo de tienda</label>
+                    <select id="tipo-tienda" name="tipo-tienda" required class="rounded-lg border-light-outline-variant text-body-md focus:border-azul-principal focus:ring-azul-principal">
+                      <option value>Selecciona una opción</option>
+                      <option value="catalogo">Catálogo con pedidos por WhatsApp</option>
+                      <option value="pasarela">Tienda Online con Pasarela de Pagos</option>
+                      <option value="b2b">Tienda Multi-categoría y B2B</option>
+                      <option value="orientacion">Aún no estoy seguro, necesito orientación</option>
+                    </select>
+                  </div>
+
+                  <div class="flex flex-col gap-1.5">
+                    <label for="whatsapp" class="font-label text-label-sm font-semibold text-azul-principal">WhatsApp</label>
+                    <input id="whatsapp" name="whatsapp" type="tel" required placeholder="+51 900 000 000" class="rounded-lg border-light-outline-variant text-body-md focus:border-azul-principal focus:ring-azul-principal">
+                  </div>
+
+                  <div class="sm:col-span-2 flex flex-col gap-1.5">
+                    <label for="descripcion" class="font-label text-label-sm font-semibold text-azul-principal">Descripción del proyecto</label>
+                    <textarea id="descripcion" name="descripcion" rows="3" required placeholder="Cuéntanos brevemente qué productos vendes y cómo te gustaría cobrar y entregar" class="rounded-lg border-light-outline-variant text-body-md focus:border-azul-principal focus:ring-azul-principal"></textarea>
+                  </div>
+
+                  <div class="sm:col-span-2 pt-1">
+                    <button type="submit" class="w-full inline-flex items-center justify-center px-8 py-4 rounded-lg bg-verde-acento text-on-verde-acento font-label text-label-lg font-bold tracking-wide hover:bg-azul-principal hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal transition-colors duration-state-change shadow-md cursor-pointer">
+                      Quiero agendar una reunión
+                    </button>
+                  </div>
+
+                  <div id="form-feedback" class="sm:col-span-2 hidden rounded-lg bg-verde-suave border border-verde-acento p-4 flex items-start gap-2.5 text-azul-profundo font-body text-body-sm" role="status" aria-live="polite">
+                    <span class="material-symbols-outlined text-xl text-verde-acento shrink-0" aria-hidden="true">check_circle</span>
+                    <span>¡Gracias por contactarnos! Hemos recibido tus datos y un asesor de Expándete Más se contactará contigo pronto.</span>
+                  </div>
+                </form>
+              </div>
+              <div id="tiendas-form-toast" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 max-w-sm bg-azul-profundo text-white px-5 py-4 rounded-lg shadow-2xl border border-verde-acento">
+                <div class="flex items-start gap-3">
+                  <span class="material-symbols-outlined text-xl text-verde-acento shrink-0" aria-hidden="true">check_circle</span>
+                  <p class="font-body text-body-sm leading-snug">¡Gracias por contactarnos! Un asesor de Expándete Más se contactará contigo pronto.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOQUE 08 — PREGUNTAS FRECUENTES (BLANCO) -->
+      <section class="bg-light-surface text-light-on-surface py-16 md:py-24">
+        <div class="max-w-4xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-10">
+          <div class="text-center">
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-azul-principal tracking-tight">
+              Preguntas frecuentes.
+            </h2>
+          </div>
+
+          <div class="flex flex-col divide-y divide-light-outline-variant border-t border-b border-light-outline-variant">
+            <details class="group py-5" open>
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-headline-sm text-azul-principal">
+                <span>¿Cómo se define la inversión de una tienda en línea?</span>
+                <span class="material-symbols-outlined text-verde-acento transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                Depende del tipo de tienda (catálogo por WhatsApp, tienda con pasarela de pagos o proyecto B2B a medida), la cantidad inicial de productos y las integraciones de pago o envío que requiera tu negocio.
+              </p>
+            </details>
+
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-headline-sm text-azul-principal">
+                <span>¿Qué métodos de pago puedo aceptar en mi tienda?</span>
+                <span class="material-symbols-outlined text-verde-acento transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                Integramos pasarelas de pago compatibles con tarjetas de crédito y débito, Yape, Plin, transferencias bancarias y pago contra entrega según tu operación.
+              </p>
+            </details>
+
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-headline-sm text-azul-principal">
+                <span>¿Puedo subir nuevos productos y controlar mi stock?</span>
+                <span class="material-symbols-outlined text-verde-acento transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                Sí. Tu tienda es 100% autoadministrable: podrás agregar productos, editar precios, gestionar variantes, activar ofertas y revisar el estado de cada pedido con capacitación incluida.
+              </p>
+            </details>
+
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-headline-sm text-azul-principal">
+                <span>¿Cómo se configuran los envíos y entregas?</span>
+                <span class="material-symbols-outlined text-verde-acento transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                Configuramos tarifas diferenciadas por zona, distrito o provincia, opción de recojo en tienda y reglas de envío gratis según el monto de compra.
+              </p>
+            </details>
+
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-headline-sm text-azul-principal">
+                <span>¿Qué pasa con el dominio, hosting y certificado SSL?</span>
+                <span class="material-symbols-outlined text-verde-acento transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                Incluimos la configuración de tu dominio propio, alojamiento web y certificado de seguridad SSL para que tus clientes naveguen y paguen con total confianza.
+              </p>
+            </details>
+
+            <details class="group py-5">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-headline text-headline-sm text-azul-principal">
+                <span>¿Puedo conectar la tienda con campañas de publicidad digital?</span>
+                <span class="material-symbols-outlined text-verde-acento transition-transform duration-200 group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="pt-3 font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                Sí. Dejamos la tienda lista para conectarse con Meta Ads, Google Ads y herramientas de analítica para medir visitas, carritos iniciados y compras completadas.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER OFICIAL -->
+    <footer id="contacto-footer" class="w-full bg-azul-profundo text-white border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-16">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-10 border-b border-white/15">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <a href="../descubre-oficial/DescubreOficial.html" class="flex items-center gap-gutter-sm w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verde-acento rounded">
+              <img src="images/image_1.png" alt="Logotipo Expándete Más" class="w-10 h-10 rounded object-cover">
+            </a>
+            <p class="font-headline text-body-md font-bold text-white">
+              Generamos crecimiento empresarial.
+            </p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-white/85 text-pretty max-w-sm">
+              Marketing, gestión empresarial, capacitación y tecnología para acompañar a emprendedores y empresas en cada etapa de su desarrollo.
+            </p>
+          </div>
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              SERVICIOS
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="../agenda-rentable/AgendaRentable.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Agenda Rentable</a></li>
+              <li><a href="../ventas-whatsapp/VentasWhatsapp.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Impulso Comercial</a></li>
+              <li><a href="../sitios-web/SitiosWeb.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Sitios Web</a></li>
+              <li><a href="#top" class="font-body text-body-sm text-verde-acento font-semibold hover:text-white transition-colors duration-state-change">Tiendas en Línea</a></li>
+              <li><a href="../crea/Crea.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">CREA — Gestión Empresarial</a></li>
+              <li><a href="../afina/Afina.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">AFINA — Capacitación</a></li>
+              <li><a href="../descubre-oficial/DescubreOficial.html#servicios-tecnologia" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Soluciones Tecnológicas</a></li>
+            </ul>
+          </div>
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              COMUNIDAD Y RECURSOS
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="../descubre-oficial/DescubreOficial.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Descubre</a></li>
+              <li><a href="../gimnasio-empresarial/GimnasioEmpresarial.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Gimnasio Empresarial</a></li>
+              <li><a href="../recursos-gratis/RecursosGratis.html" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Recursos Gratis</a></li>
+              <li><a href="../descubre-oficial/DescubreOficial.html#club" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">Club Expándete Más</a></li>
+            </ul>
+          </div>
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm font-bold text-white/80 uppercase tracking-widest">
+              CONTACTO
+            </h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="mailto:contacto@expandetemas.com" class="font-body text-body-sm text-white/90 hover:text-verde-acento transition-colors duration-state-change">contacto@expandetemas.com</a></li>
+              <li class="font-body text-body-sm text-white/90">Teléfono: Por definir</li>
+            </ul>
+          </div>
+        </div>
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-white/80">
+            © Expándete Más. Todos los derechos reservados.
+          </p>
+          <a href="#top" class="font-body text-body-sm text-white/80 hover:text-verde-acento transition-colors duration-state-change">
+            Volver arriba ↑
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var form = document.getElementById('tiendas-form');
+      var feedback = document.getElementById('form-feedback');
+      var toast = document.getElementById('tiendas-form-toast');
+      if (form && feedback) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          feedback.classList.remove('hidden');
+          if (toast) {
+            toast.classList.remove('hidden');
+            clearTimeout(window.__tiendasToastTimer);
+            window.__tiendasToastTimer = setTimeout(function () {
+              toast.classList.add('hidden');
+            }, 5000);
+          }
+          form.reset();
+        });
+      }
+
+      var mBtn = document.getElementById('mobile-menu-btn');
+      var mMenu = document.getElementById('mobile-menu');
+      if (mBtn && mMenu) {
+        mBtn.addEventListener('click', function () {
+          var isExp = mBtn.getAttribute('aria-expanded') === 'true';
+          mBtn.setAttribute('aria-expanded', String(!isExp));
+          mMenu.classList.toggle('hidden');
+        });
+        mMenu.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mBtn.setAttribute('aria-expanded', 'false');
+            mMenu.classList.add('hidden');
+          });
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
