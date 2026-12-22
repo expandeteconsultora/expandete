@@ -444,7 +444,7 @@ export function ImpulsoComercialPage() {
             <article className="group h-full rounded-2xl border border-slate-200 bg-white p-7 md:p-8 shadow-sm flex flex-col gap-6 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
               <div className="flex flex-col gap-2 pb-5 border-b border-slate-100 transition-colors duration-300 group-hover:border-white/15">
                 <h3 className="font-display text-base sm:text-lg font-bold uppercase tracking-wide text-[#134487] leading-snug transition-colors duration-300 group-hover:text-white">
-                  PLAN 2: GESTIÓN DE REDES CON VIDEOS IA Y GRABACIÓN PRESENCIAL 1
+                  PLAN 2: GESTIÓN DE REDES Y GRABACIÓN PRESENCIAL 1
                 </h3>
                 <div className="flex items-baseline gap-2 text-[#134487] transition-colors duration-300 group-hover:text-white">
                   <span className="font-display text-4xl font-extrabold tracking-tight tabular-nums">S/ 1000</span>
@@ -496,7 +496,7 @@ export function ImpulsoComercialPage() {
             <article className="group h-full rounded-2xl border border-slate-200 bg-white p-7 md:p-8 shadow-sm flex flex-col gap-6 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
               <div className="flex flex-col gap-2 pb-5 border-b border-slate-100 transition-colors duration-300 group-hover:border-white/15">
                 <h3 className="font-display text-base sm:text-lg font-bold uppercase tracking-wide text-[#134487] leading-snug transition-colors duration-300 group-hover:text-white">
-                  PLAN 3: GESTIÓN DE REDES CON VIDEOS IA Y GRABACIÓN PRESENCIAL 2
+                  PLAN 3: GESTIÓN DE REDES CON VIDEOS IA Y GRABACIÓN PRESENCIAL
                 </h3>
                 <div className="flex items-baseline gap-2 text-[#134487] transition-colors duration-300 group-hover:text-white">
                   <span className="font-display text-4xl font-extrabold tracking-tight tabular-nums">S/ 1,800</span>
