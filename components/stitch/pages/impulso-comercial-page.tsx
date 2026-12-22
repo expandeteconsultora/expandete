@@ -749,9 +749,9 @@ export function ImpulsoComercialPage() {
                 <select id="select-plan" name="plan" required className="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm font-semibold text-azul-profundo focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors" defaultValue="">
                   <option value="" disabled>Selecciona una opción</option>
                   <optgroup label="PLANES DE GESTIÓN DE REDES SOCIALES">
-                    <option value="Plan 1: S/ 700 – Gestión de Redes con Videos IA">Plan 1: S/ 700 – Gestión de Redes con Videos IA</option>
-                    <option value="Plan 2: S/ 950 – Gestión de Redes con Videos IA y Grabación Presencial 1">Plan 2: S/ 950 – Gestión de Redes con Videos IA y Grabación Presencial 1</option>
-                    <option value="Plan 3: S/ 1,500 – Gestión de Redes con Videos IA y Grabación Presencial 2">Plan 3: S/ 1,500 – Gestión de Redes con Videos IA y Grabación Presencial 2</option>
+                    <option value="Plan 1: S/ 700 – Gestión de Redes con Videos IA">Plan 1: S/ 800 – Gestión de Redes con Videos IA</option>
+                    <option value="Plan 2: S/ 950 – Gestión de Redes con Videos IA y Grabación Presencial 1">Plan 2: S/ 1000 – Gestión de Redes con Videos IA y Grabación Presencial 1</option>
+                    <option value="Plan 3: S/ 1,500 – Gestión de Redes con Videos IA y Grabación Presencial 2">Plan 3: S/ 1,800 – Gestión de Redes con Videos IA y Grabación Presencial 2</option>
                   </optgroup>
                   <optgroup label="VIDEOS CON IA">
                     <option value="Videos con IA: 3 videos – S/550">3 videos – S/550</option>
