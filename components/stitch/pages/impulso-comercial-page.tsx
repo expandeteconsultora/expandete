@@ -399,7 +399,7 @@ export function ImpulsoComercialPage() {
                   PLAN 1: GESTIÓN DE REDES CON VIDEOS IA
                 </h3>
                 <div className="flex items-baseline gap-2 text-[#134487] transition-colors duration-300 group-hover:text-white">
-                  <span className="font-display text-4xl font-extrabold tracking-tight tabular-nums">S/ 700</span>
+                  <span className="font-display text-4xl font-extrabold tracking-tight tabular-nums">S/ 800</span>
                   <span className="font-body text-base font-medium text-slate-500 transition-colors duration-300 group-hover:text-slate-200">mensuales</span>
                 </div>
               </div>
@@ -435,7 +435,7 @@ export function ImpulsoComercialPage() {
                 </li>
               </ul>
 
-              <a href="#formulario-plan" data-servicio="Plan 1: S/ 700 – Gestión de Redes con Videos IA" className="plan-select-btn mt-auto w-full inline-flex items-center justify-center rounded-lg bg-[#134487] text-white px-6 py-3.5 font-display text-sm font-bold uppercase tracking-wider shadow-sm hover:bg-[#0B2C5C] group-hover:bg-verde-acento group-hover:text-azul-profundo group-hover:hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-300">
+              <a href="#formulario-plan" data-servicio="Plan 1: S/ 800 – Gestión de Redes con Videos IA" className="plan-select-btn mt-auto w-full inline-flex items-center justify-center rounded-lg bg-[#134487] text-white px-6 py-3.5 font-display text-sm font-bold uppercase tracking-wider shadow-sm hover:bg-[#0B2C5C] group-hover:bg-verde-acento group-hover:text-azul-profundo group-hover:hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-300">
                 ME INTERESA
               </a>
             </article>
@@ -447,7 +447,7 @@ export function ImpulsoComercialPage() {
                   PLAN 2: GESTIÓN DE REDES CON VIDEOS IA Y GRABACIÓN PRESENCIAL 1
                 </h3>
                 <div className="flex items-baseline gap-2 text-[#134487] transition-colors duration-300 group-hover:text-white">
-                  <span className="font-display text-4xl font-extrabold tracking-tight tabular-nums">S/ 950</span>
+                  <span className="font-display text-4xl font-extrabold tracking-tight tabular-nums">S/ 1000</span>
                   <span className="font-body text-base font-medium text-slate-500 transition-colors duration-300 group-hover:text-slate-200">mensuales</span>
                 </div>
               </div>
@@ -479,11 +479,7 @@ export function ImpulsoComercialPage() {
                 </li>
                 <li className="flex items-start gap-2.5">
                   <span className="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
-                  <span>1 video publicitario generado con inteligencia artificial (hasta 30 segundos).</span>
-                </li>
-                <li className="flex items-start gap-2.5">
-                  <span className="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
-                  <span>11 diseños publicitarios.</span>
+                  <span>12 diseños publicitarios.</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <span className="material-symbols-outlined text-xl text-[#42AA34] shrink-0 mt-0.5 transition-colors duration-300 group-hover:text-verde-acento" aria-hidden="true">check</span>
@@ -491,7 +487,7 @@ export function ImpulsoComercialPage() {
                 </li>
               </ul>
 
-              <a href="#formulario-plan" data-servicio="Plan 2: S/ 950 – Gestión de Redes con Videos IA y Grabación Presencial 1" className="plan-select-btn mt-auto w-full inline-flex items-center justify-center rounded-lg bg-[#134487] text-white px-6 py-3.5 font-display text-sm font-bold uppercase tracking-wider shadow-sm hover:bg-[#0B2C5C] group-hover:bg-verde-acento group-hover:text-azul-profundo group-hover:hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-300">
+              <a href="#formulario-plan" data-servicio="Plan 2: S/ 1000 - Gestión de Redes con Videos IA y Grabación Presencial 1" className="plan-select-btn mt-auto w-full inline-flex items-center justify-center rounded-lg bg-[#134487] text-white px-6 py-3.5 font-display text-sm font-bold uppercase tracking-wider shadow-sm hover:bg-[#0B2C5C] group-hover:bg-verde-acento group-hover:text-azul-profundo group-hover:hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-300">
                 ME INTERESA
               </a>
             </article>
@@ -503,7 +499,7 @@ export function ImpulsoComercialPage() {
                   PLAN 3: GESTIÓN DE REDES CON VIDEOS IA Y GRABACIÓN PRESENCIAL 2
                 </h3>
                 <div className="flex items-baseline gap-2 text-[#134487] transition-colors duration-300 group-hover:text-white">
-                  <span className="font-display text-4xl font-extrabold tracking-tight tabular-nums">S/ 1,500</span>
+                  <span className="font-display text-4xl font-extrabold tracking-tight tabular-nums">S/ 1,800</span>
                   <span className="font-body text-base font-medium text-slate-500 transition-colors duration-300 group-hover:text-slate-200">mensuales</span>
                 </div>
               </div>
@@ -547,7 +543,7 @@ export function ImpulsoComercialPage() {
                 </li>
               </ul>
 
-              <a href="#formulario-plan" data-servicio="Plan 3: S/ 1,500 – Gestión de Redes con Videos IA y Grabación Presencial 2" className="plan-select-btn mt-auto w-full inline-flex items-center justify-center rounded-lg bg-[#134487] text-white px-6 py-3.5 font-display text-sm font-bold uppercase tracking-wider shadow-sm hover:bg-[#0B2C5C] group-hover:bg-verde-acento group-hover:text-azul-profundo group-hover:hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-300">
+              <a href="#formulario-plan" data-servicio="Plan 3: S/ 1,800 – Gestión de Redes con Videos IA y Grabación Presencial 2" className="plan-select-btn mt-auto w-full inline-flex items-center justify-center rounded-lg bg-[#134487] text-white px-6 py-3.5 font-display text-sm font-bold uppercase tracking-wider shadow-sm hover:bg-[#0B2C5C] group-hover:bg-verde-acento group-hover:text-azul-profundo group-hover:hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-300">
                 ME INTERESA
               </a>
             </article>
