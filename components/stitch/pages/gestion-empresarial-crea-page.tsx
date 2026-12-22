@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
+import { CalendarBookingCta } from "@/components/stitch/calendar-booking-modal";
 import { StitchPageShell } from "@/components/stitch/stitch-behaviors";
 
 export function GestionEmpresarialCreaPage() {
@@ -591,71 +592,19 @@ export function GestionEmpresarialCreaPage() {
               </p>
             </div>
 
-            {/* Columna derecha: Formulario protagonista */}
+            {/* Columna derecha: Botón de agendamiento con popup responsivo */}
             <div className="lg:col-span-7">
-              <form action="#formulario-crea" method="post" className="bg-white border border-slate-200 border-t-4 border-t-verde-acento rounded-sm p-7 sm:p-9 md:p-10 shadow-xl flex flex-col gap-6">
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  <div className="flex flex-col gap-2">
-                    <label htmlFor="crea-nombre" className="font-body text-sm font-semibold text-azul-profundo">
-                      Nombre y apellido
-                    </label>
-                    <input id="crea-nombre" name="nombre" type="text" required placeholder="Ej. Carlos Mendoza" className="w-full rounded-sm border border-slate-300 bg-white px-4 py-3 font-body text-base text-azul-profundo placeholder:text-slate-400 focus:border-azul-principal focus:outline-none focus:ring-1 focus:ring-azul-principal"  autoComplete="name" />
-                  </div>
-
-                  <div className="flex flex-col gap-2">
-                    <label htmlFor="crea-empresa" className="font-body text-sm font-semibold text-azul-profundo">
-                      Empresa
-                    </label>
-                    <input id="crea-empresa" name="empresa" type="text" required placeholder="Nombre de tu empresa" className="w-full rounded-sm border border-slate-300 bg-white px-4 py-3 font-body text-base text-azul-profundo placeholder:text-slate-400 focus:border-azul-principal focus:outline-none focus:ring-1 focus:ring-azul-principal"  autoComplete="organization" />
-                  </div>
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  <div className="flex flex-col gap-2">
-                    <label htmlFor="crea-cargo" className="font-body text-sm font-semibold text-azul-profundo">
-                      Cargo
-                    </label>
-                    <input id="crea-cargo" name="cargo" type="text" required placeholder="Ej. Gerente general" className="w-full rounded-sm border border-slate-300 bg-white px-4 py-3 font-body text-base text-azul-profundo placeholder:text-slate-400 focus:border-azul-principal focus:outline-none focus:ring-1 focus:ring-azul-principal" />
-                  </div>
-
-                  <div className="flex flex-col gap-2">
-                    <label htmlFor="crea-whatsapp" className="font-body text-sm font-semibold text-azul-profundo">
-                      Número de WhatsApp
-                    </label>
-                    <input id="crea-whatsapp" name="whatsapp" type="tel" required placeholder="+51 999 999 999" className="w-full rounded-sm border border-slate-300 bg-white px-4 py-3 font-body text-base text-azul-profundo placeholder:text-slate-400 focus:border-azul-principal focus:outline-none focus:ring-1 focus:ring-azul-principal"  autoComplete="tel" />
-                  </div>
-                </div>
-
-                <div className="flex flex-col gap-2">
-                  <label htmlFor="crea-correo" className="font-body text-sm font-semibold text-azul-profundo">
-                    Correo electrónico
-                  </label>
-                  <input id="crea-correo" name="correo" type="email" required placeholder="nombre@tuempresa.com" className="w-full rounded-sm border border-slate-300 bg-white px-4 py-3 font-body text-base text-azul-profundo placeholder:text-slate-400 focus:border-azul-principal focus:outline-none focus:ring-1 focus:ring-azul-principal"  autoComplete="email" />
-                </div>
-
-                <div className="flex flex-col gap-2">
-                  <label htmlFor="crea-desafio" className="font-body text-sm font-semibold text-azul-profundo">
-                    Principal desafío de tu empresa
-                  </label>
-                  <textarea id="crea-desafio" name="desafio" rows={4} required placeholder="Cuéntanos brevemente qué buscas ordenar o mejorar..." className="w-full rounded-sm border border-slate-300 bg-white px-4 py-3 font-body text-base text-azul-profundo placeholder:text-slate-400 focus:border-azul-principal focus:outline-none focus:ring-1 focus:ring-azul-principal resize-y"></textarea>
-                </div>
-
-                <div className="pt-2 flex flex-col gap-3">
-                  <button type="submit" data-design-component="button-primary" className="w-full sm:w-auto sm:self-start inline-flex items-center justify-center rounded-sm bg-azul-principal text-white px-9 py-4 font-display text-sm md:text-base font-bold uppercase tracking-wider shadow-md transition-colors duration-state-change hover:bg-azul-profundo focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-azul-principal">
-                    SOLICITAR ASESORÍA
-                  </button>
-                  <div id="crea-form-feedback" className="hidden rounded-lg bg-verde-suave border border-[#42AA34] p-4 flex items-start gap-2.5 text-azul-profundo font-body text-sm font-medium" role="status" aria-live="polite">
-                    <span className="material-symbols-outlined text-xl text-verde-texto shrink-0" aria-hidden="true">check_circle</span>
-                    <span>¡Gracias por contactarnos! Hemos recibido tus datos y un asesor de Expándete Más se contactará contigo pronto.</span>
-                  </div>
-                </div>
-              </form>
-              <div id="crea-form-toast" role="status" aria-live="polite" className="hidden fixed bottom-6 right-6 z-50 max-w-sm bg-azul-profundo text-white px-5 py-4 rounded-lg shadow-2xl border border-verde-acento">
-                <div className="flex items-start gap-3">
-                  <span className="material-symbols-outlined text-xl text-verde-acento shrink-0" aria-hidden="true">check_circle</span>
-                  <p className="font-body text-sm leading-snug">¡Gracias por contactarnos! Un asesor de Expándete Más se contactará contigo pronto.</p>
-                </div>
-              </div>
+              <CalendarBookingCta
+                publicUrl="https://calendar.app.google/hkAZmWEvFgspkJPA6"
+                embedUrl="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2P4_YW91DgvUTYF75daJz-kTLZWutbVcAkIgOPCdEKRCwC93k-yNKUCAfURfI-CgkNfDuIMpqB?gv=true"
+                buttonLabel="Agendar una reunión"
+                modalTitle="Agendar una reunión"
+                modalSubtitle="Expándete Más — CREA Gestión Empresarial"
+                cardTitle="Agenda tu sesión de diagnóstico"
+                cardDescription="Elige el día y horario que mejor te convenga directamente desde nuestro calendario para conversar sobre tu empresa."
+                footerNote="Reunión personalizada con un asesor de CREA — Expándete Más"
+                listenToPlanEvent={false}
+              />
             </div>
 
           </div>
@@ -719,7 +668,7 @@ export function GestionEmpresarialCreaPage() {
                 <span className="material-symbols-outlined text-verde-texto transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
               </summary>
               <p className="pt-3 font-body text-sm md:text-base text-slate-600 leading-relaxed">
-                Completa el formulario de esta página contándonos el principal desafío de tu empresa. Nuestro equipo se comunicará contigo para coordinar una reunión de evaluación.
+                Haz clic en «Agendar una reunión» en esta página para elegir el día y horario que mejor te convenga y coordinar tu reunión de evaluación con nuestro equipo.
               </p>
             </details>
           </div>

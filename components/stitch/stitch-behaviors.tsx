@@ -345,26 +345,6 @@ export function StitchPageShell({ page, children }: StitchPageShellProps) {
           timers.push(noticeTimer);
         });
       });
-
-      let creaToastTimer: ReturnType<typeof setTimeout> | null = null;
-      const creaForm = root.querySelector<HTMLFormElement>("#formulario-crea form");
-      if (creaForm) {
-        on(creaForm, "submit", (e) => {
-          e.preventDefault();
-          const fb = root.querySelector<HTMLElement>("#crea-form-feedback");
-          fb?.classList.remove("hidden");
-          const toast = root.querySelector<HTMLElement>("#crea-form-toast");
-          if (toast) {
-            toast.classList.remove("hidden");
-            if (creaToastTimer) clearTimeout(creaToastTimer);
-            creaToastTimer = setTimeout(() => {
-              toast.classList.add("hidden");
-            }, 5000);
-            timers.push(creaToastTimer);
-          }
-          creaForm.reset();
-        });
-      }
     }
 
     if (page === "gimnasio-empresarial") {
@@ -424,8 +404,6 @@ export function StitchPageShell({ page, children }: StitchPageShellProps) {
       });
 
       const formSection = root.querySelector<HTMLElement>("#formulario-plan");
-      const leadForm = root.querySelector<HTMLFormElement>("#form-ventas-whatsapp");
-      const selectPlan = root.querySelector<HTMLSelectElement>("#select-plan");
 
       root.querySelectorAll<HTMLElement>(".plan-select-btn").forEach((btn) => {
         on(btn, "click", (e) => {
@@ -437,78 +415,20 @@ export function StitchPageShell({ page, children }: StitchPageShellProps) {
             servicio ||
             (modalidad && paquete ? IMPULSO_PAQUETES_MAP[`${modalidad}|${paquete}`] : "");
 
-          if (selectPlan && targetOption) {
-            selectPlan.value = targetOption;
-          }
-          if (leadForm) {
-            if (modalidad && paquete) {
-              leadForm.dataset.modalidadSeleccionada = modalidad;
-              leadForm.dataset.paqueteSeleccionado = paquete;
-            } else {
-              delete leadForm.dataset.modalidadSeleccionada;
-              delete leadForm.dataset.paqueteSeleccionado;
-            }
+          if (targetOption) {
+            window.dispatchEvent(
+              new CustomEvent("impulso-plan-selected", {
+                detail: { plan: targetOption },
+              })
+            );
           }
           formSection?.scrollIntoView({ behavior: "smooth", block: "start" });
           timers.push(
             setTimeout(() => {
-              const input = root.querySelector<HTMLElement>("#lead-nombre");
-              input?.focus();
+              const bookingBtn = root.querySelector<HTMLElement>("#open-calendar-booking-btn");
+              bookingBtn?.focus();
             }, 350)
           );
-        });
-      });
-
-      window.__solicitudesReunion = window.__solicitudesReunion || [];
-      root.querySelectorAll<HTMLFormElement>(".lead-form").forEach((form) => {
-        on(form, "submit", (e) => {
-          e.preventDefault();
-          if (typeof form.reportValidity === "function" && !form.reportValidity()) {
-            return;
-          }
-
-          const nombreField = form.querySelector<HTMLInputElement>("#lead-nombre");
-          const actividadField = form.querySelector<HTMLInputElement>("#lead-actividad");
-          const whatsappField = form.querySelector<HTMLInputElement>("#lead-whatsapp");
-          const ciudadField = form.querySelector<HTMLInputElement>("#lead-ciudad");
-          const planField = form.querySelector<HTMLSelectElement>("#select-plan");
-
-          const solicitud = {
-            tipo: "solicitud_reunion",
-            estado: "pendiente_coordinacion",
-            nombresApellidos: nombreField ? nombreField.value.trim() : "",
-            actividadEmpresa: actividadField ? actividadField.value.trim() : "",
-            whatsapp: whatsappField ? whatsappField.value.trim() : "",
-            ciudad: ciudadField ? ciudadField.value.trim() : "",
-            planInteres: planField ? planField.value : "",
-            modalidadAudiovisual: form.dataset.modalidadSeleccionada || "",
-            paqueteAudiovisual: form.dataset.paqueteSeleccionado || "",
-            fechaRegistro: new Date().toISOString(),
-          };
-
-          window.__solicitudesReunion?.push(solicitud);
-          form.dataset.lastSubmission = JSON.stringify(solicitud);
-          form.dispatchEvent(
-            new CustomEvent("solicitud-reunion", { detail: solicitud, bubbles: true })
-          );
-
-          const feedback = form.querySelector<HTMLElement>(".form-feedback");
-          if (feedback) {
-            feedback.textContent =
-              "¡Gracias por contactarnos! Hemos recibido tus datos. Un asesor de Expándete Más se comunicará contigo pronto.";
-            feedback.classList.remove("hidden");
-          }
-          if (notice && noticeText) {
-            noticeText.textContent =
-              "¡Gracias por contactarnos! Un asesor de Expándete Más se contactará contigo pronto.";
-            notice.classList.remove("hidden");
-            if (noticeTimer) clearTimeout(noticeTimer);
-            noticeTimer = setTimeout(() => {
-              notice.classList.add("hidden");
-            }, 5000);
-            timers.push(noticeTimer);
-          }
-          form.reset();
         });
       });
     }

@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
+import { CalendarBookingCta } from "@/components/stitch/calendar-booking-modal";
 import { StitchPageShell } from "@/components/stitch/stitch-behaviors";
 
 export function ImpulsoComercialPage() {
@@ -708,7 +709,7 @@ export function ImpulsoComercialPage() {
         </div>
       </section>
 
-      {/* SECCIÓN 6. FORMULARIO DE CAPTACIÓN (BLANCO) */}
+      {/* SECCIÓN 6. AGENDAMIENTO DE REUNIÓN (BLANCO) */}
       <section id="formulario-plan" className="bg-light-surface text-light-on-surface py-16 md:py-24 scroll-mt-20">
         <div className="max-w-3xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-10">
 
@@ -717,71 +718,11 @@ export function ImpulsoComercialPage() {
               HAGAMOS CRECER TU EMPRESA CON PUBLICIDAD DIGITAL.
             </h2>
             <p className="font-body text-base md:text-lg text-slate-600 leading-relaxed max-w-xl mx-auto text-pretty">
-              Cuéntanos sobre tu empresa y el plan que te interesa. Un asesor de Expándete Más se comunicará contigo para conocer tus necesidades y coordinar una reunión.
+              Elige el día y horario que mejor te convenga para conversar con un asesor de Expándete Más sobre tu empresa y el plan que te interesa.
             </p>
           </div>
 
-          <form id="form-ventas-whatsapp" data-crm-form="impulso-comercial" className="lead-form bg-white text-azul-profundo rounded-2xl border border-slate-200 border-t-4 border-t-verde-acento p-6 sm:p-10 shadow-xl flex flex-col gap-6">
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
-              <div className="flex flex-col gap-2">
-                <label htmlFor="lead-nombre" className="font-display text-xs font-bold uppercase tracking-wider text-azul-profundo">
-                  Nombres y apellidos
-                </label>
-                <input id="lead-nombre" name="nombres_apellidos" type="text" required placeholder="Tus nombres y apellidos" className="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm text-azul-profundo placeholder:text-slate-400 focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors"  autoComplete="name" />
-              </div>
-
-              <div className="flex flex-col gap-2">
-                <label htmlFor="lead-actividad" className="font-display text-xs font-bold uppercase tracking-wider text-azul-profundo">
-                  ¿A qué se dedica tu empresa?
-                </label>
-                <input id="lead-actividad" name="actividad_empresa" type="text" required placeholder="Cuéntanos brevemente a qué se dedica tu empresa" className="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm text-azul-profundo placeholder:text-slate-400 focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors" />
-              </div>
-
-              <div className="flex flex-col gap-2">
-                <label htmlFor="lead-whatsapp" className="font-display text-xs font-bold uppercase tracking-wider text-azul-profundo">
-                  Número de WhatsApp
-                </label>
-                <input id="lead-whatsapp" name="whatsapp" type="tel" required placeholder="Ej. 999 999 999" className="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm text-azul-profundo placeholder:text-slate-400 focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors"  autoComplete="tel" />
-              </div>
-
-              <div className="flex flex-col gap-2">
-                <label htmlFor="lead-ciudad" className="font-display text-xs font-bold uppercase tracking-wider text-azul-profundo">
-                  Ciudad
-                </label>
-                <input id="lead-ciudad" name="ciudad" type="text" required placeholder="Escribe tu ciudad" className="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm text-azul-profundo placeholder:text-slate-400 focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors"  autoComplete="address-level2" />
-              </div>
-
-              <div className="sm:col-span-2 flex flex-col gap-2">
-                <label htmlFor="select-plan" className="font-display text-xs font-bold uppercase tracking-wider text-azul-profundo">
-                  ¿Qué servicio te interesa?
-                </label>
-                <select id="select-plan" name="plan" required className="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm font-semibold text-azul-profundo focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors" defaultValue="">
-                  <option value="" disabled>Selecciona una opción</option>
-                  <optgroup label="PLANES DE GESTIÓN DE REDES SOCIALES">
-                    <option value="Plan 1: S/ 800 – Gestión de Redes con Videos IA">Plan 1: S/ 800 – Gestión de Redes con Videos IA</option>
-                    <option value="Plan 2: S/ 1000 – Gestión de Redes con Videos IA y Grabación Presencial 1">Plan 2: S/ 1000 – Gestión de Redes con Videos IA y Grabación Presencial 1</option>
-                    <option value="Plan 3: S/ 1,800 – Gestión de Redes con Videos IA y Grabación Presencial 2">Plan 3: S/ 1,800 – Gestión de Redes con Videos IA y Grabación Presencial 2</option>
-                  </optgroup>
-                  <optgroup label="VIDEOS CON IA">
-                    <option value="Videos con IA: 3 videos – S/550">3 videos – S/550</option>
-                    <option value="Videos con IA: 5 videos – S/900">5 videos – S/900</option>
-                    <option value="Videos con IA: 8 videos – S/1,200">8 videos – S/1,200</option>
-                  </optgroup>
-                  <optgroup label="PRODUCCIÓN PRESENCIAL">
-                    <option value="Producción presencial: 2 videos – S/700">2 videos – S/700</option>
-                    <option value="Producción presencial: 4 videos – S/1,000">4 videos – S/1,000</option>
-                    <option value="Producción presencial: 6 videos – S/1,400">6 videos – S/1,400</option>
-                  </optgroup>
-                  <option value="Aún no lo tengo claro, necesito asesoría">Aún no lo tengo claro, necesito asesoría</option>
-                </select>
-              </div>
-            </div>
-
-            <button type="submit" className="w-full inline-flex items-center justify-center rounded-lg bg-azul-principal text-white px-6 py-4 font-display text-sm md:text-base font-bold uppercase tracking-wider shadow-lg transition-colors duration-state-change hover:bg-azul-profundo hover:text-white">
-              SOLICITAR UNA REUNIÓN
-            </button>
-            <p className="form-feedback hidden font-body text-sm font-semibold text-verde-texto text-center" role="status" aria-live="polite"></p>
-          </form>
+          <CalendarBookingCta />
 
         </div>
       </section>
@@ -843,7 +784,7 @@ export function ImpulsoComercialPage() {
                 <span className="material-symbols-outlined text-verde-texto transition-transform duration-200 group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
               </summary>
               <p className="pt-3 font-body text-sm md:text-base text-slate-600 leading-relaxed">
-                Puedes llenar el formulario seleccionando «Aún no lo tengo claro, necesito asesoría». Un asesor de Expándete Más se comunicará contigo para conocer tu negocio y ayudarte a elegir entre la Opción 1, Opción 2 o Opción 3.
+                Puedes hacer clic en «Agendar una reunión» para elegir el horario que mejor te convenga. Un asesor de Expándete Más conversará contigo sobre tu negocio y te ayudará a elegir entre la Opción 1, Opción 2 o Opción 3.
               </p>
             </details>
           </div>
