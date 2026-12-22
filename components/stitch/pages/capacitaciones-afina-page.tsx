@@ -5,10 +5,14 @@ import { StitchPageShell } from "@/components/stitch/stitch-behaviors";
 export function CapacitacionesAfinaPage() {
   return (
     <StitchPageShell page="capacitaciones-afina">
-      <div className="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<div className="min-h-screen flex flex-col">
+
+    {/* HEADER OFICIAL */}
+    
+
     <main className="flex-1 flex flex-col">
 
-      
+      {/* 1. HERO PRINCIPAL (BLANCO) */}
       <section className="w-full bg-light-surface text-light-on-surface py-14 md:py-20 border-b border-light-outline-variant">
         <div className="max-w-[1280px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div className="lg:col-span-6 flex flex-col items-start gap-6">
@@ -20,7 +24,7 @@ export function CapacitacionesAfinaPage() {
               Talleres presenciales a medida .Evaluamos el nivel de tu equipo y armamos el plan exacto para mejorar su desempeño y los resultados de tu empresa.
             </p>
             <div className="flex flex-wrap items-center gap-4 pt-1">
-              <a href="#cotizar-afina" className="inline-flex items-center justify-center px-7 py-3.5 rounded bg-verde-acento text-on-verde-acento font-label text-label-lg font-semibold tracking-wide hover:bg-azul-profundo hover:text-white transition-colors duration-state-change shadow-sm">
+              <a href="#cotizar-afina" className="inline-flex items-center justify-center px-7 py-3.5 rounded bg-azul-principal text-white font-label text-label-lg font-semibold tracking-wide hover:bg-azul-profundo hover:text-white transition-colors duration-state-change shadow-sm">
                 <span data-design-text-token="label-lg">Agendar reunión</span>
               </a>
               <a href="#programas" className="inline-flex items-center justify-center px-7 py-3.5 rounded bg-azul-principal text-white font-label text-label-lg font-semibold tracking-wide hover:bg-azul-profundo transition-colors duration-state-change shadow-sm">
@@ -31,13 +35,13 @@ export function CapacitacionesAfinaPage() {
 
           <div className="lg:col-span-6">
             <div className="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container shadow-lg">
-              <img src="/stitch/capacitaciones-afina/image_2.webp" alt="AFINA — Instructor guiando un taller presencial de capacitación empresarial en la región San Martín" className="w-full aspect-[4/3] object-cover object-center" />
+              <img src="/stitch-v2/uploads/afina-1-9a49af.webp" alt="AFINA — Manos entregando una bombilla encendida como símbolo de capacitación, impulso del talento y transferencia de conocimiento en el equipo" className="w-full aspect-[4/3] object-cover object-center" fetchPriority="high" />
             </div>
           </div>
         </div>
       </section>
 
-      
+      {/* 2. PROGRAMAS DE FORMACIÓN (AZUL CORPORATIVO) */}
       <section id="programas" className="w-full bg-azul-principal text-white py-16 md:py-24 scroll-mt-20">
         <div className="max-w-[1280px] mx-auto px-6 flex flex-col gap-12">
           <div className="max-w-3xl mx-auto text-center flex flex-col gap-3">
@@ -51,10 +55,10 @@ export function CapacitacionesAfinaPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
-            
+            {/* Programa 1: Ventas */}
             <article className="rounded-lg border border-white/15 bg-light-surface text-light-on-surface overflow-hidden flex flex-col shadow-lg hover:border-verde-acento/60 transition-colors duration-hover-card">
               <div className="aspect-[4/3] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
-                <img src="/stitch/capacitaciones-afina/image_3.webp" alt="Taller presencial de ventas y negociación para equipos comerciales" className="w-full h-full object-cover object-center" />
+                <img src="/stitch-v2/uploads/afina-1-1-0c98b6.webp" alt="Conversación de WhatsApp mostrando el proceso desde la consulta inicial del cliente hasta el cierre de la venta" className="w-full h-full object-cover object-center" loading="lazy" />
               </div>
               <div className="p-6 md:p-8 flex-1 flex flex-col gap-3">
                 <h3 data-design-text-token="headline-md" className="font-headline text-headline-md text-azul-principal">
@@ -66,10 +70,10 @@ export function CapacitacionesAfinaPage() {
               </div>
             </article>
 
-            
+            {/* Programa 2: Servicio y fidelización */}
             <article className="rounded-lg border border-white/15 bg-light-surface text-light-on-surface overflow-hidden flex flex-col shadow-lg hover:border-verde-acento/60 transition-colors duration-hover-card">
               <div className="aspect-[4/3] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
-                <img src="/stitch/capacitaciones-afina/image_4.webp" alt="Taller presencial de servicio al cliente y experiencia memorable" className="w-full h-full object-cover object-center" />
+                <img src="/stitch-v2/images/afina_taller_servicio.webp" alt="Taller presencial de servicio al cliente y experiencia memorable" className="w-full h-full object-cover object-center" loading="lazy" />
               </div>
               <div className="p-6 md:p-8 flex-1 flex flex-col gap-3">
                 <h3 data-design-text-token="headline-md" className="font-headline text-headline-md text-azul-principal">
@@ -81,10 +85,10 @@ export function CapacitacionesAfinaPage() {
               </div>
             </article>
 
-            
+            {/* Programa 3: Gestión de equipos */}
             <article className="rounded-lg border border-white/15 bg-light-surface text-light-on-surface overflow-hidden flex flex-col shadow-lg hover:border-verde-acento/60 transition-colors duration-hover-card">
               <div className="aspect-[4/3] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
-                <img src="/stitch/capacitaciones-afina/image_5.webp" alt="Taller presencial de comunicación interna y coordinación de equipos" className="w-full h-full object-cover object-center" />
+                <img src="/stitch-v2/images/afina_taller_equipos.webp" alt="Taller presencial de comunicación interna y coordinación de equipos" className="w-full h-full object-cover object-center" loading="lazy" />
               </div>
               <div className="p-6 md:p-8 flex-1 flex flex-col gap-3">
                 <h3 data-design-text-token="headline-md" className="font-headline text-headline-md text-azul-principal">
@@ -96,10 +100,10 @@ export function CapacitacionesAfinaPage() {
               </div>
             </article>
 
-            
+            {/* Programa 4: Liderazgo y cultura */}
             <article className="rounded-lg border border-white/15 bg-light-surface text-light-on-surface overflow-hidden flex flex-col shadow-lg hover:border-verde-acento/60 transition-colors duration-hover-card">
               <div className="aspect-[4/3] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
-                <img src="/stitch/capacitaciones-afina/image_6.webp" alt="Taller presencial de liderazgo práctico y cultura organizacional" className="w-full h-full object-cover object-center" />
+                <img src="/stitch-v2/images/afina_taller_liderazgo.webp" alt="Taller presencial de liderazgo práctico y cultura organizacional" className="w-full h-full object-cover object-center" loading="lazy" />
               </div>
               <div className="p-6 md:p-8 flex-1 flex flex-col gap-3">
                 <h3 data-design-text-token="headline-md" className="font-headline text-headline-md text-azul-principal">
@@ -114,7 +118,7 @@ export function CapacitacionesAfinaPage() {
         </div>
       </section>
 
-      
+      {/* 3. CÓMO ARMAMOS TU PROGRAMA (BLANCO) */}
       <section className="w-full bg-light-surface text-light-on-surface py-20 md:py-28 border-b border-light-outline-variant">
         <div className="max-w-[1280px] mx-auto px-6 flex flex-col gap-14">
           <div className="max-w-3xl mx-auto text-center flex flex-col gap-3">
@@ -127,19 +131,19 @@ export function CapacitacionesAfinaPage() {
           </div>
 
           <div className="afina-marquee-viewport relative overflow-hidden py-3">
-            
+            {/* Conector horizontal en escritorio */}
             <div className="hidden lg:block absolute top-40 inset-x-0 h-0.5 bg-azul-principal/20 z-0" aria-hidden="true"></div>
             <div className="pointer-events-none absolute inset-y-0 left-0 w-4 sm:w-10 md:w-16 bg-gradient-to-r from-light-surface to-transparent z-20" aria-hidden="true"></div>
             <div className="pointer-events-none absolute inset-y-0 right-0 w-4 sm:w-10 md:w-16 bg-gradient-to-l from-light-surface to-transparent z-20" aria-hidden="true"></div>
 
             <div className="afina-marquee-track relative z-10">
-              
+              {/* Set principal */}
               <div className="flex items-start gap-8 md:gap-12 pr-8 md:pr-12">
-                
+                {/* 1 */}
                 <article className="w-[280px] sm:w-[320px] shrink-0 flex flex-col items-center text-center gap-5">
                   <div className="relative shrink-0">
                     <div className="w-64 h-80 rounded-xl overflow-hidden border-4 border-white ring-2 ring-azul-principal shadow-lg bg-white">
-                      <img src="/stitch/capacitaciones-afina/image_7.webp" alt="Empresaria respondiendo datos iniciales para evaluar el nivel de su equipo" className="w-full h-full object-cover object-center" />
+                      <img src="/stitch-v2/images/sitios_proc_reunion.webp" alt="Empresaria respondiendo datos iniciales para evaluar el nivel de su equipo" className="w-full h-full object-cover object-center" loading="lazy" />
                     </div>
                     <span className="absolute -bottom-3 -right-3 z-10 w-10 h-10 rounded-full bg-azul-principal border-2 border-white text-white font-display text-base font-bold flex items-center justify-center shadow-md tabular-nums">1</span>
                   </div>
@@ -153,11 +157,11 @@ export function CapacitacionesAfinaPage() {
                   </div>
                 </article>
 
-                
+                {/* 2 */}
                 <article className="w-[280px] sm:w-[320px] shrink-0 flex flex-col items-center text-center gap-5">
                   <div className="relative shrink-0">
                     <div className="w-64 h-80 rounded-xl overflow-hidden border-4 border-white ring-2 ring-azul-principal shadow-lg bg-white">
-                      <img src="/stitch/capacitaciones-afina/image_8.webp" alt="Equipo revisando metas y definiendo el plan de sesiones a medida" className="w-full h-full object-cover object-center" />
+                      <img src="/stitch-v2/images/crea_organizada_peru.webp" alt="Equipo revisando metas y definiendo el plan de sesiones a medida" className="w-full h-full object-cover object-center" loading="lazy" />
                     </div>
                     <span className="absolute -bottom-3 -right-3 z-10 w-10 h-10 rounded-full bg-azul-principal border-2 border-white text-white font-display text-base font-bold flex items-center justify-center shadow-md tabular-nums">2</span>
                   </div>
@@ -171,11 +175,11 @@ export function CapacitacionesAfinaPage() {
                   </div>
                 </article>
 
-                
+                {/* 3 */}
                 <article className="w-[280px] sm:w-[320px] shrink-0 flex flex-col items-center text-center gap-5">
                   <div className="relative shrink-0">
                     <div className="w-64 h-80 rounded-xl overflow-hidden border-4 border-white ring-2 ring-azul-principal shadow-lg bg-white">
-                      <img src="/stitch/capacitaciones-afina/image_9.webp" alt="Colaboradores participando en talleres presenciales prácticos" className="w-full h-full object-cover object-center" />
+                      <img src="/stitch-v2/images/cultura_talleres.webp" alt="Colaboradores participando en talleres presenciales prácticos" className="w-full h-full object-cover object-center" loading="lazy" />
                     </div>
                     <span className="absolute -bottom-3 -right-3 z-10 w-10 h-10 rounded-full bg-azul-principal border-2 border-white text-white font-display text-base font-bold flex items-center justify-center shadow-md tabular-nums">3</span>
                   </div>
@@ -189,11 +193,11 @@ export function CapacitacionesAfinaPage() {
                   </div>
                 </article>
 
-                
+                {/* 4 */}
                 <article className="w-[280px] sm:w-[320px] shrink-0 flex flex-col items-center text-center gap-5">
                   <div className="relative shrink-0">
                     <div className="w-64 h-80 rounded-xl overflow-hidden border-4 border-white ring-2 ring-azul-principal shadow-lg bg-white">
-                      <img src="/stitch/capacitaciones-afina/image_10.webp" alt="Equipo logrando mejores resultados y orden operativo en su empresa" className="w-full h-full object-cover object-center" />
+                      <img src="/stitch-v2/images/crea_hero_peru_reunion.webp" alt="Equipo logrando mejores resultados y orden operativo en su empresa" className="w-full h-full object-cover object-center" loading="lazy" />
                     </div>
                     <span className="absolute -bottom-3 -right-3 z-10 w-10 h-10 rounded-full bg-azul-principal border-2 border-white text-white font-display text-base font-bold flex items-center justify-center shadow-md tabular-nums">4</span>
                   </div>
@@ -208,12 +212,12 @@ export function CapacitacionesAfinaPage() {
                 </article>
               </div>
 
-              
+              {/* Set duplicado para bucle continuo */}
               <div className="flex items-start gap-8 md:gap-12 pr-8 md:pr-12" aria-hidden="true">
                 <article className="w-[280px] sm:w-[320px] shrink-0 flex flex-col items-center text-center gap-5">
                   <div className="relative shrink-0">
                     <div className="w-64 h-80 rounded-xl overflow-hidden border-4 border-white ring-2 ring-azul-principal shadow-lg bg-white">
-                      <img src="/stitch/capacitaciones-afina/image_7.webp" alt="" className="w-full h-full object-cover object-center" />
+                      <img src="/stitch-v2/images/sitios_proc_reunion.webp" alt="" className="w-full h-full object-cover object-center" loading="lazy" />
                     </div>
                     <span className="absolute -bottom-3 -right-3 z-10 w-10 h-10 rounded-full bg-azul-principal border-2 border-white text-white font-display text-base font-bold flex items-center justify-center shadow-md tabular-nums">1</span>
                   </div>
@@ -230,7 +234,7 @@ export function CapacitacionesAfinaPage() {
                 <article className="w-[280px] sm:w-[320px] shrink-0 flex flex-col items-center text-center gap-5">
                   <div className="relative shrink-0">
                     <div className="w-64 h-80 rounded-xl overflow-hidden border-4 border-white ring-2 ring-azul-principal shadow-lg bg-white">
-                      <img src="/stitch/capacitaciones-afina/image_8.webp" alt="" className="w-full h-full object-cover object-center" />
+                      <img src="/stitch-v2/images/crea_organizada_peru.webp" alt="" className="w-full h-full object-cover object-center" loading="lazy" />
                     </div>
                     <span className="absolute -bottom-3 -right-3 z-10 w-10 h-10 rounded-full bg-azul-principal border-2 border-white text-white font-display text-base font-bold flex items-center justify-center shadow-md tabular-nums">2</span>
                   </div>
@@ -247,7 +251,7 @@ export function CapacitacionesAfinaPage() {
                 <article className="w-[280px] sm:w-[320px] shrink-0 flex flex-col items-center text-center gap-5">
                   <div className="relative shrink-0">
                     <div className="w-64 h-80 rounded-xl overflow-hidden border-4 border-white ring-2 ring-azul-principal shadow-lg bg-white">
-                      <img src="/stitch/capacitaciones-afina/image_9.webp" alt="" className="w-full h-full object-cover object-center" />
+                      <img src="/stitch-v2/images/cultura_talleres.webp" alt="" className="w-full h-full object-cover object-center" loading="lazy" />
                     </div>
                     <span className="absolute -bottom-3 -right-3 z-10 w-10 h-10 rounded-full bg-azul-principal border-2 border-white text-white font-display text-base font-bold flex items-center justify-center shadow-md tabular-nums">3</span>
                   </div>
@@ -264,7 +268,7 @@ export function CapacitacionesAfinaPage() {
                 <article className="w-[280px] sm:w-[320px] shrink-0 flex flex-col items-center text-center gap-5">
                   <div className="relative shrink-0">
                     <div className="w-64 h-80 rounded-xl overflow-hidden border-4 border-white ring-2 ring-azul-principal shadow-lg bg-white">
-                      <img src="/stitch/capacitaciones-afina/image_10.webp" alt="" className="w-full h-full object-cover object-center" />
+                      <img src="/stitch-v2/images/crea_hero_peru_reunion.webp" alt="" className="w-full h-full object-cover object-center" loading="lazy" />
                     </div>
                     <span className="absolute -bottom-3 -right-3 z-10 w-10 h-10 rounded-full bg-azul-principal border-2 border-white text-white font-display text-base font-bold flex items-center justify-center shadow-md tabular-nums">4</span>
                   </div>
@@ -289,7 +293,7 @@ export function CapacitacionesAfinaPage() {
         </div>
       </section>
 
-      
+      {/* 4. FORMULARIO DE AGENDAMIENTO (AZUL CORPORATIVO) */}
       <section id="cotizar-afina" className="w-full bg-azul-principal text-white py-16 md:py-24 scroll-mt-20">
         <div className="max-w-[1280px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           <div className="lg:col-span-5 flex flex-col gap-5">
@@ -388,7 +392,7 @@ export function CapacitacionesAfinaPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="flex flex-col gap-1.5">
                   <label htmlFor="afina-nombre" className="font-label text-label-sm text-azul-principal">Tu nombre</label>
-                  <input id="afina-nombre" name="nombre" type="text" required placeholder="Ej. Carlos Mendoza" className="rounded border-light-outline-variant bg-white font-body text-body-md text-light-on-surface focus:border-azul-principal focus:ring-azul-principal" />
+                  <input id="afina-nombre" name="nombre" type="text" required placeholder="Ej. Carlos Mendoza" className="rounded border-light-outline-variant bg-white font-body text-body-md text-light-on-surface focus:border-azul-principal focus:ring-azul-principal"  autoComplete="name" />
                 </div>
                 <div className="flex flex-col gap-1.5">
                   <label htmlFor="afina-puesto" className="font-label text-label-sm text-azul-principal">Tu puesto en la empresa</label>
@@ -402,15 +406,15 @@ export function CapacitacionesAfinaPage() {
                 </div>
                 <div className="flex flex-col gap-1.5">
                   <label htmlFor="afina-empresa" className="font-label text-label-sm text-azul-principal">Empresa</label>
-                  <input id="afina-empresa" name="empresa" type="text" required placeholder="Tu negocio" className="rounded border-light-outline-variant bg-white font-body text-body-md text-light-on-surface focus:border-azul-principal focus:ring-azul-principal" />
+                  <input id="afina-empresa" name="empresa" type="text" required placeholder="Tu negocio" className="rounded border-light-outline-variant bg-white font-body text-body-md text-light-on-surface focus:border-azul-principal focus:ring-azul-principal"  autoComplete="organization" />
                 </div>
                 <div className="flex flex-col gap-1.5">
                   <label htmlFor="afina-whatsapp" className="font-label text-label-sm text-azul-principal">WhatsApp</label>
-                  <input id="afina-whatsapp" name="whatsapp" type="tel" required placeholder="999 000 000" className="rounded border-light-outline-variant bg-white font-body text-body-md text-light-on-surface focus:border-azul-principal focus:ring-azul-principal" />
+                  <input id="afina-whatsapp" name="whatsapp" type="tel" required placeholder="999 000 000" className="rounded border-light-outline-variant bg-white font-body text-body-md text-light-on-surface focus:border-azul-principal focus:ring-azul-principal"  autoComplete="tel" />
                 </div>
               </div>
 
-              <button type="submit" className="w-full inline-flex items-center justify-center px-7 py-4 rounded bg-verde-acento text-on-verde-acento font-label text-label-lg font-bold tracking-wide hover:bg-azul-profundo hover:text-white transition-colors duration-state-change shadow-sm">
+              <button type="submit" className="w-full inline-flex items-center justify-center px-7 py-4 rounded bg-azul-principal text-white font-label text-label-lg font-bold tracking-wide hover:bg-azul-profundo hover:text-white transition-colors duration-state-change shadow-sm">
                 <span>Enviar datos y agendar reunión</span>
               </button>
 
@@ -422,7 +426,7 @@ export function CapacitacionesAfinaPage() {
         </div>
       </section>
 
-      
+      {/* 5. PREGUNTAS FRECUENTES (BLANCO) */}
       <section className="w-full bg-light-surface text-light-on-surface py-16 md:py-24 border-b border-light-outline-variant">
         <div className="max-w-4xl mx-auto px-6 flex flex-col gap-10">
           <div className="text-center flex flex-col gap-2">
@@ -477,13 +481,13 @@ export function CapacitacionesAfinaPage() {
 
     </main>
 
-    
+    {/* FOOTER OFICIAL */}
     <footer id="contacto-footer" className="w-full bg-azul-profundo text-white border-t border-white/10">
       <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-16">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-10 border-b border-white/15">
           <div className="lg:col-span-4 flex flex-col gap-gutter-md">
             <Link href="/" className="flex items-center gap-gutter-sm w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verde-acento rounded">
-              <img src="/stitch/capacitaciones-afina/image_1.webp" alt="Logotipo Expándete Más" className="w-10 h-10 rounded object-cover" />
+              <img src="/brand/icon-expandete.png" alt="Logotipo Expándete Más" width={51} height={51} className="w-10 h-10 rounded-lg object-contain ring-1 ring-white/15" loading="lazy" />
             </Link>
             <p className="font-headline text-body-md font-bold text-white">
               Generamos crecimiento empresarial.

@@ -5,34 +5,38 @@ import { StitchPageShell } from "@/components/stitch/stitch-behaviors";
 export function ImpulsoComercialPage() {
   return (
     <StitchPageShell page="impulso-comercial">
-      <div className="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<div className="min-h-screen flex flex-col">
+
+    {/* NAVEGACIÓN PRINCIPAL */}
+    
+
     <main className="flex-1">
 
-      
-      <section className="bg-azul-principal text-light-on-primary py-16 md:py-20 lg:py-24">
+      {/* SECCIÓN 1. PORTADA PRINCIPAL (BLANCO) */}
+      <section className="bg-light-surface text-light-on-surface py-16 md:py-20 lg:py-24 border-b border-light-outline-variant">
         <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
 
-            
+            {/* Columna izquierda */}
             <div className="lg:col-span-5 flex flex-col gap-6">
-              <h1 data-design-text-token="display-lg" className="font-display text-display-lg-mobile md:text-display-lg font-bold text-light-on-primary tracking-tight text-balance">
-                Haz que tus redes sociales generen más <span className="text-verde-acento">oportunidades de venta</span>.
+              <h1 data-design-text-token="display-lg" className="font-display text-display-lg-mobile md:text-display-lg font-bold text-azul-profundo tracking-tight text-balance">
+                Haz que tus redes sociales generen más <span className="text-verde-texto">oportunidades de venta</span>.
               </h1>
 
-              <p data-design-text-token="body-lg" className="font-body text-body-md md:text-body-lg text-slate-100 leading-relaxed text-pretty max-w-xl">
-                Impulsa la presencia digital de tu empresa con videos  y campañas publicitarias.</p>
+              <p data-design-text-token="body-lg" className="font-body text-body-md md:text-body-lg text-slate-600 leading-relaxed text-pretty max-w-xl">
+                Impulsa la presencia digital de tu empresa con videos y campañas publicitarias.</p>
 
               <div className="pt-2">
-                <a href="#planes" data-design-component="button-primary" className="inline-flex items-center justify-center rounded-sm bg-verde-acento text-azul-profundo px-9 py-4 font-label text-label-lg font-bold uppercase tracking-wider shadow-lg transition-colors duration-state-change hover:bg-light-surface hover:text-azul-profundo focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-verde-acento">
+                <a href="#planes" data-design-component="button-primary" className="inline-flex items-center justify-center rounded-sm bg-azul-principal text-white px-9 py-4 font-label text-label-lg font-bold uppercase tracking-wider shadow-lg transition-colors duration-state-change hover:bg-azul-profundo hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-azul-principal">
                   VER PLANES
                 </a>
               </div>
             </div>
 
-            
+            {/* Columna derecha */}
             <div className="lg:col-span-7 flex items-center justify-center">
               <div className="relative w-full">
-                <img src="/stitch/impulso-comercial/image_2.webp" alt="Laptop con página de Facebook empresarial, reacciones de redes sociales y mensajes de clientes interesados por WhatsApp" className="block w-full h-auto max-w-full object-contain" />
+                <img src="/stitch-v2/uploads/imagen-1-c4e85d.webp" alt="Laptop con página de Facebook empresarial, reacciones de redes sociales y mensajes de clientes interesados por WhatsApp" className="block w-full h-auto max-w-full object-contain" fetchPriority="high" />
               </div>
             </div>
 
@@ -40,21 +44,21 @@ export function ImpulsoComercialPage() {
         </div>
       </section>
 
-      
-      <section className="bg-light-surface text-light-on-surface py-16 md:py-24">
+      {/* SECCIÓN 2. LA EXPERIENCIA DE TRABAJAR CON EXPÁNDETE MÁS (AZUL) */}
+      <section className="bg-azul-principal text-white py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12">
 
           <div className="max-w-3xl mx-auto text-center">
-            <h2 className="font-display text-[28px] leading-tight md:text-[36px] lg:text-[40px] font-bold text-azul-profundo tracking-tight text-balance">
+            <h2 className="font-display text-[28px] leading-tight md:text-[36px] lg:text-[40px] font-bold text-white tracking-tight text-balance">
               LA EXPERIENCIA DE TRABAJAR CON EXPÁNDETE MÁS
             </h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
-            
+            {/* Video Testimonial 1: Tasty Chicken */}
             <article className="flex flex-col gap-4 group">
-              <div className="relative aspect-video w-full overflow-hidden rounded-lg bg-azul-profundo shadow-md">
-                <img src="/stitch/impulso-comercial/image_3.webp" alt="Testimonio en video de Tasty Chicken sobre su experiencia con Expándete Más" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" />
+              <div className="relative aspect-video w-full overflow-hidden rounded-lg bg-azul-profundo shadow-md border border-white/15">
+                <img src="/stitch-v2/images/ventas_testimonio_tasty.webp" alt="Testimonio en video de Tasty Chicken sobre su experiencia con Expándete Más" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
                 <div className="absolute inset-0 bg-azul-profundo/30 pointer-events-none" aria-hidden="true"></div>
                 <button type="button" data-destination="Video testimonial Tasty Chicken" aria-label="Reproducir testimonio de Tasty Chicken" className="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
                   <span className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
@@ -63,15 +67,15 @@ export function ImpulsoComercialPage() {
                 </button>
               </div>
               <div className="flex items-center justify-between px-1">
-                <h3 className="font-display text-xl font-bold text-azul-profundo">Tasty Chicken</h3>
-                <span className="font-body text-sm font-medium text-slate-500">Testimonio en video</span>
+                <h3 className="font-display text-xl font-bold text-white">Tasty Chicken</h3>
+                <span className="font-body text-sm font-medium text-white/80">Testimonio en video</span>
               </div>
             </article>
 
-            
+            {/* Video Testimonial 2: America Tour */}
             <article className="flex flex-col gap-4 group">
-              <div className="relative aspect-video w-full overflow-hidden rounded-lg bg-azul-profundo shadow-md">
-                <img src="/stitch/impulso-comercial/image_4.webp" alt="Testimonio en video de America Tour sobre su experiencia con Expándete Más" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" />
+              <div className="relative aspect-video w-full overflow-hidden rounded-lg bg-azul-profundo shadow-md border border-white/15">
+                <img src="/stitch-v2/images/ventas_testimonio_america.webp" alt="Testimonio en video de America Tour sobre su experiencia con Expándete Más" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
                 <div className="absolute inset-0 bg-azul-profundo/30 pointer-events-none" aria-hidden="true"></div>
                 <button type="button" data-destination="Video testimonial America Tour" aria-label="Reproducir testimonio de America Tour" className="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
                   <span className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
@@ -80,46 +84,51 @@ export function ImpulsoComercialPage() {
                 </button>
               </div>
               <div className="flex items-center justify-between px-1">
-                <h3 className="font-display text-xl font-bold text-azul-profundo">America Tour</h3>
-                <span className="font-body text-sm font-medium text-slate-500">Testimonio en video</span>
+                <h3 className="font-display text-xl font-bold text-white">America Tour</h3>
+                <span className="font-body text-sm font-medium text-white/80">Testimonio en video</span>
               </div>
             </article>
           </div>
 
           <div className="flex justify-center pt-2">
-            <a href="#planes" className="inline-flex items-center justify-center rounded-sm bg-azul-principal text-white px-9 py-4 font-label text-label-lg font-bold uppercase tracking-wider shadow-md transition-colors duration-state-change hover:bg-azul-profundo focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-azul-principal">
-              VER PLANES
-            </a>
+            <div className="w-full max-w-2xl rounded-2xl bg-white text-light-on-surface px-6 py-6 md:px-8 md:py-7 shadow-xl flex flex-col items-center text-center gap-4">
+              <p className="font-body text-base md:text-lg font-medium text-azul-profundo max-w-xl">
+                Conoce nuestros planes de producción audiovisual y campañas publicitarias.
+              </p>
+              <a href="#planes" className="inline-flex items-center justify-center rounded-sm bg-azul-principal text-white px-9 py-4 font-label text-label-lg font-bold uppercase tracking-wider shadow-md transition-colors duration-state-change hover:bg-azul-profundo hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-azul-principal">
+                VER PLANES
+              </a>
+            </div>
           </div>
 
         </div>
       </section>
 
-      
-      <section className="bg-azul-principal text-white py-16 md:py-24">
+      {/* SECCIÓN 3A. PRODUCCIÓN AUDIOVISUAL (BLANCO) */}
+      <section className="bg-light-surface text-light-on-surface py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12">
 
           <div className="max-w-3xl mx-auto text-center flex flex-col gap-3">
-            <h2 className="font-display text-[28px] leading-tight md:text-[36px] lg:text-[40px] font-bold text-white tracking-tight text-balance">
+            <h2 className="font-display text-[28px] leading-tight md:text-[36px] lg:text-[40px] font-bold text-azul-profundo tracking-tight text-balance">
               PRODUCCIÓN AUDIOVISUAL
             </h2>
-            <p className="font-body text-base md:text-lg text-slate-100 leading-relaxed text-pretty">
+            <p className="font-body text-base md:text-lg text-slate-600 leading-relaxed text-pretty">
               Videos publicitarios grabados para marcas y empresas.
             </p>
           </div>
 
           <div className="impulso-marquee-wrapper relative overflow-hidden py-2">
-            
-            <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 sm:w-16 bg-gradient-to-r from-azul-principal to-transparent" aria-hidden="true"></div>
-            <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 sm:w-16 bg-gradient-to-l from-azul-principal to-transparent" aria-hidden="true"></div>
+            {/* Difuminado lateral para transición suave */}
+            <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 sm:w-16 bg-gradient-to-r from-light-surface to-transparent" aria-hidden="true"></div>
+            <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 sm:w-16 bg-gradient-to-l from-light-surface to-transparent" aria-hidden="true"></div>
 
             <div className="impulso-marquee-track">
-              
+              {/* Conjunto principal */}
               <div className="flex items-start gap-6 pr-6 shrink-0">
-                
+                {/* Marca 1: D'Cecy Cafetería */}
                 <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
                   <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
-                    <img src="/stitch/impulso-comercial/image_5.webp" alt="Video publicitario vertical para D'Cecy Cafetería" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" />
+                    <img src="/stitch-v2/images/ventas_reel_dcecy.webp" alt="Video publicitario vertical para D'Cecy Cafetería" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
                     <div className="absolute inset-0 bg-azul-profundo/25 pointer-events-none" aria-hidden="true"></div>
                     <button type="button" data-destination="Video publicitario D'Cecy Cafetería" aria-label="Reproducir video publicitario de D'Cecy Cafetería" className="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
                       <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
@@ -127,27 +136,27 @@ export function ImpulsoComercialPage() {
                       </span>
                     </button>
                   </div>
-                  <h3 className="font-display text-lg font-bold text-white text-center">D&apos;Cecy Cafetería</h3>
+                  <h3 className="font-display text-lg font-bold text-azul-profundo text-center">D&apos;Cecy Cafetería</h3>
                 </article>
 
-                
+                {/* Marca 2: Corporación Romero Abogados & Consultores */}
                 <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
                   <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
-                    <img src="/stitch/impulso-comercial/image_6.webp" alt="Video publicitario vertical para Corporación Romero Abogados & Consultores" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" />
+                    <img src="/stitch-v2/images/ventas_reel_romero.webp" alt="Video publicitario vertical para Corporación Romero Abogados &amp; Consultores" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
                     <div className="absolute inset-0 bg-azul-profundo/25 pointer-events-none" aria-hidden="true"></div>
-                    <button type="button" data-destination="Video publicitario Corporación Romero Abogados & Consultores" aria-label="Reproducir video publicitario de Corporación Romero Abogados & Consultores" className="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
+                    <button type="button" data-destination="Video publicitario Corporación Romero Abogados &amp; Consultores" aria-label="Reproducir video publicitario de Corporación Romero Abogados &amp; Consultores" className="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
                       <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
                         <span className="material-symbols-outlined text-[32px] ml-0.5" aria-hidden="true">play_arrow</span>
                       </span>
                     </button>
                   </div>
-                  <h3 className="font-display text-lg font-bold text-white text-center">Corporación Romero Abogados & Consultores</h3>
+                  <h3 className="font-display text-lg font-bold text-azul-profundo text-center">Corporación Romero Abogados &amp; Consultores</h3>
                 </article>
 
-                
+                {/* Marca 3: Brigitte Podología */}
                 <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
                   <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
-                    <img src="/stitch/impulso-comercial/image_7.webp" alt="Video publicitario vertical para Brigitte Podología" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" />
+                    <img src="/stitch-v2/images/ventas_reel_brigitte.webp" alt="Video publicitario vertical para Brigitte Podología" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
                     <div className="absolute inset-0 bg-azul-profundo/25 pointer-events-none" aria-hidden="true"></div>
                     <button type="button" data-destination="Video publicitario Brigitte Podología" aria-label="Reproducir video publicitario de Brigitte Podología" className="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
                       <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
@@ -155,13 +164,13 @@ export function ImpulsoComercialPage() {
                       </span>
                     </button>
                   </div>
-                  <h3 className="font-display text-lg font-bold text-white text-center">Brigitte Podología</h3>
+                  <h3 className="font-display text-lg font-bold text-azul-profundo text-center">Brigitte Podología</h3>
                 </article>
 
-                
+                {/* Marca 4: Tasty Chicken */}
                 <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
                   <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
-                    <img src="/stitch/impulso-comercial/image_8.webp" alt="Video publicitario vertical para Tasty Chicken" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" />
+                    <img src="/stitch-v2/images/ventas_reel_tasty.webp" alt="Video publicitario vertical para Tasty Chicken" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
                     <div className="absolute inset-0 bg-azul-profundo/25 pointer-events-none" aria-hidden="true"></div>
                     <button type="button" data-destination="Video publicitario Tasty Chicken" aria-label="Reproducir video publicitario de Tasty Chicken" className="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
                       <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
@@ -169,15 +178,15 @@ export function ImpulsoComercialPage() {
                       </span>
                     </button>
                   </div>
-                  <h3 className="font-display text-lg font-bold text-white text-center">Tasty Chicken</h3>
+                  <h3 className="font-display text-lg font-bold text-azul-profundo text-center">Tasty Chicken</h3>
                 </article>
               </div>
 
-              
+              {/* Conjunto duplicado para bucle continuo sin cortes */}
               <div className="flex items-start gap-6 pr-6 shrink-0" aria-hidden="true">
                 <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
                   <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
-                    <img src="/stitch/impulso-comercial/image_5.webp" alt="" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" />
+                    <img src="/stitch-v2/images/ventas_reel_dcecy.webp" alt="" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
                     <div className="absolute inset-0 bg-azul-profundo/25 pointer-events-none"></div>
                     <button type="button" tabIndex={-1} data-destination="Video publicitario D'Cecy Cafetería" className="route-btn absolute inset-0 flex items-center justify-center">
                       <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
@@ -185,25 +194,25 @@ export function ImpulsoComercialPage() {
                       </span>
                     </button>
                   </div>
-                  <h3 className="font-display text-lg font-bold text-white text-center">D&apos;Cecy Cafetería</h3>
+                  <h3 className="font-display text-lg font-bold text-azul-profundo text-center">D&apos;Cecy Cafetería</h3>
                 </article>
 
                 <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
                   <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
-                    <img src="/stitch/impulso-comercial/image_6.webp" alt="" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" />
+                    <img src="/stitch-v2/images/ventas_reel_romero.webp" alt="" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
                     <div className="absolute inset-0 bg-azul-profundo/25 pointer-events-none"></div>
-                    <button type="button" tabIndex={-1} data-destination="Video publicitario Corporación Romero Abogados & Consultores" className="route-btn absolute inset-0 flex items-center justify-center">
+                    <button type="button" tabIndex={-1} data-destination="Video publicitario Corporación Romero Abogados &amp; Consultores" className="route-btn absolute inset-0 flex items-center justify-center">
                       <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
                         <span className="material-symbols-outlined text-[32px] ml-0.5">play_arrow</span>
                       </span>
                     </button>
                   </div>
-                  <h3 className="font-display text-lg font-bold text-white text-center">Corporación Romero Abogados & Consultores</h3>
+                  <h3 className="font-display text-lg font-bold text-azul-profundo text-center">Corporación Romero Abogados &amp; Consultores</h3>
                 </article>
 
                 <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
                   <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
-                    <img src="/stitch/impulso-comercial/image_7.webp" alt="" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" />
+                    <img src="/stitch-v2/images/ventas_reel_brigitte.webp" alt="" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
                     <div className="absolute inset-0 bg-azul-profundo/25 pointer-events-none"></div>
                     <button type="button" tabIndex={-1} data-destination="Video publicitario Brigitte Podología" className="route-btn absolute inset-0 flex items-center justify-center">
                       <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
@@ -211,12 +220,12 @@ export function ImpulsoComercialPage() {
                       </span>
                     </button>
                   </div>
-                  <h3 className="font-display text-lg font-bold text-white text-center">Brigitte Podología</h3>
+                  <h3 className="font-display text-lg font-bold text-azul-profundo text-center">Brigitte Podología</h3>
                 </article>
 
                 <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
                   <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
-                    <img src="/stitch/impulso-comercial/image_8.webp" alt="" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" />
+                    <img src="/stitch-v2/images/ventas_reel_tasty.webp" alt="" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
                     <div className="absolute inset-0 bg-azul-profundo/25 pointer-events-none"></div>
                     <button type="button" tabIndex={-1} data-destination="Video publicitario Tasty Chicken" className="route-btn absolute inset-0 flex items-center justify-center">
                       <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
@@ -224,7 +233,7 @@ export function ImpulsoComercialPage() {
                       </span>
                     </button>
                   </div>
-                  <h3 className="font-display text-lg font-bold text-white text-center">Tasty Chicken</h3>
+                  <h3 className="font-display text-lg font-bold text-azul-profundo text-center">Tasty Chicken</h3>
                 </article>
               </div>
             </div>
@@ -233,8 +242,8 @@ export function ImpulsoComercialPage() {
         </div>
       </section>
 
-      
-      <section className="bg-azul-principal text-white py-16 md:py-24 border-t border-white/15">
+      {/* SECCIÓN 3B. VIDEOS CON INTELIGENCIA ARTIFICIAL (AZUL) */}
+      <section className="bg-azul-principal text-white py-16 md:py-24">
         <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12">
 
           <div className="max-w-3xl mx-auto text-center flex flex-col gap-3">
@@ -247,14 +256,14 @@ export function ImpulsoComercialPage() {
           </div>
 
           <div className="impulso-marquee-wrapper relative overflow-hidden py-2">
-            
+            {/* Difuminado lateral para transición suave */}
             <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 sm:w-16 bg-gradient-to-r from-azul-principal to-transparent" aria-hidden="true"></div>
             <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 sm:w-16 bg-gradient-to-l from-azul-principal to-transparent" aria-hidden="true"></div>
 
             <div className="impulso-marquee-track-slow">
-              
+              {/* Conjunto principal */}
               <div className="flex items-start gap-6 pr-6 shrink-0">
-                
+                {/* Ejemplo IA 1 */}
                 <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
                   <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
                     <span className="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
@@ -269,7 +278,7 @@ export function ImpulsoComercialPage() {
                   <h3 className="font-display text-lg font-bold text-white text-center">Anuncio comercial con IA</h3>
                 </article>
 
-                
+                {/* Ejemplo IA 2 */}
                 <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
                   <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
                     <span className="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
@@ -284,7 +293,7 @@ export function ImpulsoComercialPage() {
                   <h3 className="font-display text-lg font-bold text-white text-center">Presentador virtual</h3>
                 </article>
 
-                
+                {/* Ejemplo IA 3 */}
                 <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
                   <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
                     <span className="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
@@ -299,7 +308,7 @@ export function ImpulsoComercialPage() {
                   <h3 className="font-display text-lg font-bold text-white text-center">Producto en movimiento</h3>
                 </article>
 
-                
+                {/* Ejemplo IA 4 */}
                 <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
                   <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
                     <span className="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
@@ -315,7 +324,7 @@ export function ImpulsoComercialPage() {
                 </article>
               </div>
 
-              
+              {/* Conjunto duplicado para bucle continuo sin cortes */}
               <div className="flex items-start gap-6 pr-6 shrink-0" aria-hidden="true">
                 <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
                   <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
@@ -379,7 +388,7 @@ export function ImpulsoComercialPage() {
         </div>
       </section>
 
-      
+      {/* SECCIÓN 4. PLANES Y PRECIOS */}
       <section id="planes" className="bg-light-surface text-light-on-surface py-16 md:py-24 scroll-mt-20">
         <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-10 md:gap-12">
 
@@ -387,12 +396,12 @@ export function ImpulsoComercialPage() {
             <h2 className="font-display text-[28px] leading-tight md:text-[36px] lg:text-[40px] font-bold text-azul-profundo tracking-tight text-balance">
               PLANES DE GESTIÓN DE REDES SOCIALES Y PUBLICIDAD
             </h2>
-            <p className="font-body text-base md:text-lg text-slate-600 leading-relaxed text-pretty">Incluye  producción de piezas publicitarias, publicación en redes sociales y gestión de campañas para tu empresa y ase<span style={{ "fontSize": "1.125rem", "textWrapMode": "initial" }}>soria en tu proceso de ventas </span></p>
+            <p className="font-body text-base md:text-lg text-slate-600 leading-relaxed text-pretty">Incluye  producción de piezas publicitarias, publicación en redes sociales y gestión de campañas para tu empresa y ase<span style={{"fontSize":"1.125rem","textWrapMode":"initial"}}>soria en tu proceso de ventas </span></p>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 md:gap-8 items-stretch">
 
-            
+            {/* PLAN 1 */}
             <article className="group h-full rounded-2xl border border-slate-200 bg-white p-7 md:p-8 shadow-sm flex flex-col gap-6 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
               <div className="flex flex-col gap-2 pb-5 border-b border-slate-100 transition-colors duration-300 group-hover:border-white/15">
                 <h3 className="font-display text-base sm:text-lg font-bold uppercase tracking-wide text-[#134487] leading-snug transition-colors duration-300 group-hover:text-white">
@@ -440,7 +449,7 @@ export function ImpulsoComercialPage() {
               </a>
             </article>
 
-            
+            {/* PLAN 2 */}
             <article className="group h-full rounded-2xl border border-slate-200 bg-white p-7 md:p-8 shadow-sm flex flex-col gap-6 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
               <div className="flex flex-col gap-2 pb-5 border-b border-slate-100 transition-colors duration-300 group-hover:border-white/15">
                 <h3 className="font-display text-base sm:text-lg font-bold uppercase tracking-wide text-[#134487] leading-snug transition-colors duration-300 group-hover:text-white">
@@ -487,12 +496,12 @@ export function ImpulsoComercialPage() {
                 </li>
               </ul>
 
-              <a href="#formulario-plan" data-servicio="Plan 2: S/ 1000 - Gestión de Redes con Videos IA y Grabación Presencial 1" className="plan-select-btn mt-auto w-full inline-flex items-center justify-center rounded-lg bg-[#134487] text-white px-6 py-3.5 font-display text-sm font-bold uppercase tracking-wider shadow-sm hover:bg-[#0B2C5C] group-hover:bg-verde-acento group-hover:text-azul-profundo group-hover:hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-300">
+              <a href="#formulario-plan" data-servicio="Plan 2: S/ 1000 – Gestión de Redes con Videos IA y Grabación Presencial 1" className="plan-select-btn mt-auto w-full inline-flex items-center justify-center rounded-lg bg-[#134487] text-white px-6 py-3.5 font-display text-sm font-bold uppercase tracking-wider shadow-sm hover:bg-[#0B2C5C] group-hover:bg-verde-acento group-hover:text-azul-profundo group-hover:hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#134487] transition-colors duration-300">
                 ME INTERESA
               </a>
             </article>
 
-            
+            {/* PLAN 3 */}
             <article className="group h-full rounded-2xl border border-slate-200 bg-white p-7 md:p-8 shadow-sm flex flex-col gap-6 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
               <div className="flex flex-col gap-2 pb-5 border-b border-slate-100 transition-colors duration-300 group-hover:border-white/15">
                 <h3 className="font-display text-base sm:text-lg font-bold uppercase tracking-wide text-[#134487] leading-snug transition-colors duration-300 group-hover:text-white">
@@ -557,38 +566,38 @@ export function ImpulsoComercialPage() {
         </div>
       </section>
 
-      
-      <section id="produccion-audiovisual" className="bg-white text-light-on-surface py-14 md:py-24 border-t border-slate-200/80 scroll-mt-20">
+      {/* SECCIÓN 5. PRODUCCIÓN AUDIOVISUAL (AZUL) */}
+      <section id="produccion-audiovisual" className="bg-azul-principal text-white py-14 md:py-24 scroll-mt-20">
         <div className="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12 md:gap-16">
 
-          
+          {/* Encabezado centrado (compacto en móvil) */}
           <div className="max-w-3xl mx-auto text-center">
-            <h2 className="font-display text-2xl leading-snug sm:text-3xl md:text-4xl font-bold text-[#134487] tracking-tight text-balance">
+            <h2 className="font-display text-2xl leading-snug sm:text-3xl md:text-4xl font-bold text-white tracking-tight text-balance">
               ¿SOLO QUIERES VIDEOS PARA LAS REDES SOCIALES DE TU EMPRESA? TENEMOS ESTAS DOS MODALIDADES
             </h2>
           </div>
 
-          
+          {/* PRIMERA MODALIDAD: VIDEOS CREADOS CON INTELIGENCIA ARTIFICIAL */}
           <div className="flex flex-col gap-6 md:gap-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-10 items-center">
               <div className="lg:col-span-5 flex flex-col gap-3">
                 <div>
-                  <h3 className="font-display text-lg sm:text-xl md:text-2xl font-bold text-[#134487] leading-snug tracking-tight">
+                  <h3 className="font-display text-lg sm:text-xl md:text-2xl font-bold text-white leading-snug tracking-tight">
                     VIDEOS CREADOS CON INTELIGENCIA ARTIFICIAL
                   </h3>
                 </div>
-                <p className="font-body text-sm sm:text-base text-slate-600 leading-relaxed text-pretty">
+                <p className="font-body text-sm sm:text-base text-white/85 leading-relaxed text-pretty">
                   Creamos videos publicitarios mediante herramientas de inteligencia artificial para comunicar y promocionar tu empresa.
                 </p>
               </div>
 
-              <div className="lg:col-span-7 w-full overflow-hidden rounded-xl border border-slate-200/80 bg-slate-100 shadow-sm">
-                <img src="/stitch/impulso-comercial/image_9.webp" alt="Producción audiovisual publicitaria con herramientas de inteligencia artificial" className="block w-full aspect-[16/9] object-cover object-center" />
+              <div className="lg:col-span-7 w-full overflow-hidden rounded-xl border border-white/20 bg-azul-profundo shadow-sm">
+                <img src="/stitch-v2/uploads/videos-con-ia-6ebd05.webp" alt="Producción audiovisual publicitaria con herramientas de inteligencia artificial" className="block w-full aspect-[16/9] object-cover object-center" loading="lazy" />
               </div>
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 md:gap-6 items-stretch">
-              <article className="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
+              <article className="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#0B2C5C] hover:border-verde-acento hover:shadow-xl hover:-translate-y-1">
                 <div className="flex items-baseline justify-between lg:flex-col lg:items-start gap-2">
                   <p className="font-display text-xl sm:text-2xl font-bold text-[#134487] tracking-tight transition-colors duration-300 group-hover:text-white">
                     3 videos
@@ -602,7 +611,7 @@ export function ImpulsoComercialPage() {
                 </a>
               </article>
 
-              <article className="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
+              <article className="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#0B2C5C] hover:border-verde-acento hover:shadow-xl hover:-translate-y-1">
                 <div className="flex items-baseline justify-between lg:flex-col lg:items-start gap-2">
                   <p className="font-display text-xl sm:text-2xl font-bold text-[#134487] tracking-tight transition-colors duration-300 group-hover:text-white">
                     5 videos
@@ -616,7 +625,7 @@ export function ImpulsoComercialPage() {
                 </a>
               </article>
 
-              <article className="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
+              <article className="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#0B2C5C] hover:border-verde-acento hover:shadow-xl hover:-translate-y-1">
                 <div className="flex items-baseline justify-between lg:flex-col lg:items-start gap-2">
                   <p className="font-display text-xl sm:text-2xl font-bold text-[#134487] tracking-tight transition-colors duration-300 group-hover:text-white">
                     8 videos
@@ -632,27 +641,27 @@ export function ImpulsoComercialPage() {
             </div>
           </div>
 
-          
-          <div className="pt-10 md:pt-14 border-t border-slate-200 flex flex-col gap-6 md:gap-8">
+          {/* SEGUNDA MODALIDAD: PRODUCCIÓN AUDIOVISUAL PRESENCIAL */}
+          <div className="pt-10 md:pt-14 border-t border-white/20 flex flex-col gap-6 md:gap-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-10 items-center">
               <div className="lg:col-span-5 flex flex-col gap-3">
                 <div>
-                  <h3 className="font-display text-lg sm:text-xl md:text-2xl font-bold text-[#134487] leading-snug tracking-tight">
+                  <h3 className="font-display text-lg sm:text-xl md:text-2xl font-bold text-white leading-snug tracking-tight">
                     PRODUCCIÓN AUDIOVISUAL PRESENCIAL
                   </h3>
                 </div>
-                <p className="font-body text-sm sm:text-base text-slate-600 leading-relaxed text-pretty">
+                <p className="font-body text-sm sm:text-base text-white/85 leading-relaxed text-pretty">
                   Producimos videos para redes sociales de entre 15 a 30 segundos mediante grabación presencial (máximo 1 jornada de grabación). Incluye creación de guiones, grabación y edición.
                 </p>
               </div>
 
-              <div className="lg:col-span-7 w-full overflow-hidden rounded-xl border border-slate-200/80 bg-slate-100 shadow-sm">
-                <img src="/stitch/impulso-comercial/image_10.webp" alt="Grabación audiovisual empresarial profesional con cámara, iluminación y equipo de producción" className="block w-full aspect-[16/9] object-cover object-center" />
+              <div className="lg:col-span-7 w-full overflow-hidden rounded-xl border border-white/20 bg-azul-profundo shadow-sm">
+                <img src="/stitch-v2/uploads/producci-n-de-video-presencial-df0661.webp" alt="Grabación audiovisual empresarial profesional con cámara, iluminación y equipo de producción" className="block w-full aspect-[16/9] object-cover object-center" loading="lazy" />
               </div>
             </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 md:gap-6 items-stretch">
-              <article className="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
+              <article className="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#0B2C5C] hover:border-verde-acento hover:shadow-xl hover:-translate-y-1">
                 <div className="flex items-baseline justify-between lg:flex-col lg:items-start gap-2">
                   <p className="font-display text-xl sm:text-2xl font-bold text-[#134487] tracking-tight transition-colors duration-300 group-hover:text-white">
                     2 videos
@@ -666,7 +675,7 @@ export function ImpulsoComercialPage() {
                 </a>
               </article>
 
-              <article className="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
+              <article className="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#0B2C5C] hover:border-verde-acento hover:shadow-xl hover:-translate-y-1">
                 <div className="flex items-baseline justify-between lg:flex-col lg:items-start gap-2">
                   <p className="font-display text-xl sm:text-2xl font-bold text-[#134487] tracking-tight transition-colors duration-300 group-hover:text-white">
                     4 videos
@@ -680,7 +689,7 @@ export function ImpulsoComercialPage() {
                 </a>
               </article>
 
-              <article className="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#134487] hover:border-[#134487] hover:shadow-xl hover:-translate-y-1">
+              <article className="group w-full h-full rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-5 transition-all duration-300 hover:bg-[#0B2C5C] hover:border-verde-acento hover:shadow-xl hover:-translate-y-1">
                 <div className="flex items-baseline justify-between lg:flex-col lg:items-start gap-2">
                   <p className="font-display text-xl sm:text-2xl font-bold text-[#134487] tracking-tight transition-colors duration-300 group-hover:text-white">
                     6 videos
@@ -699,26 +708,26 @@ export function ImpulsoComercialPage() {
         </div>
       </section>
 
-      
-      <section id="formulario-plan" className="bg-azul-principal text-white py-16 md:py-24 scroll-mt-20">
+      {/* SECCIÓN 6. FORMULARIO DE CAPTACIÓN (BLANCO) */}
+      <section id="formulario-plan" className="bg-light-surface text-light-on-surface py-16 md:py-24 scroll-mt-20">
         <div className="max-w-3xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-10">
 
           <div className="text-center flex flex-col gap-3">
-            <h2 className="font-display text-[28px] leading-tight md:text-[36px] lg:text-[40px] font-bold text-white tracking-tight text-balance">
+            <h2 className="font-display text-[28px] leading-tight md:text-[36px] lg:text-[40px] font-bold text-azul-profundo tracking-tight text-balance">
               HAGAMOS CRECER TU EMPRESA CON PUBLICIDAD DIGITAL.
             </h2>
-            <p className="font-body text-base md:text-lg text-slate-100 leading-relaxed max-w-xl mx-auto text-pretty">
+            <p className="font-body text-base md:text-lg text-slate-600 leading-relaxed max-w-xl mx-auto text-pretty">
               Cuéntanos sobre tu empresa y el plan que te interesa. Un asesor de Expándete Más se comunicará contigo para conocer tus necesidades y coordinar una reunión.
             </p>
           </div>
 
-          <form id="form-ventas-whatsapp" data-crm-form="impulso-comercial" className="lead-form bg-white text-azul-profundo rounded-2xl border-t-4 border-verde-acento p-6 sm:p-10 shadow-2xl flex flex-col gap-6">
+          <form id="form-ventas-whatsapp" data-crm-form="impulso-comercial" className="lead-form bg-white text-azul-profundo rounded-2xl border border-slate-200 border-t-4 border-t-verde-acento p-6 sm:p-10 shadow-xl flex flex-col gap-6">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
               <div className="flex flex-col gap-2">
                 <label htmlFor="lead-nombre" className="font-display text-xs font-bold uppercase tracking-wider text-azul-profundo">
                   Nombres y apellidos
                 </label>
-                <input id="lead-nombre" name="nombres_apellidos" type="text" required placeholder="Tus nombres y apellidos" className="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm text-azul-profundo placeholder:text-slate-400 focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors" />
+                <input id="lead-nombre" name="nombres_apellidos" type="text" required placeholder="Tus nombres y apellidos" className="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm text-azul-profundo placeholder:text-slate-400 focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors"  autoComplete="name" />
               </div>
 
               <div className="flex flex-col gap-2">
@@ -732,14 +741,14 @@ export function ImpulsoComercialPage() {
                 <label htmlFor="lead-whatsapp" className="font-display text-xs font-bold uppercase tracking-wider text-azul-profundo">
                   Número de WhatsApp
                 </label>
-                <input id="lead-whatsapp" name="whatsapp" type="tel" required placeholder="Ej. 999 999 999" className="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm text-azul-profundo placeholder:text-slate-400 focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors" />
+                <input id="lead-whatsapp" name="whatsapp" type="tel" required placeholder="Ej. 999 999 999" className="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm text-azul-profundo placeholder:text-slate-400 focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors"  autoComplete="tel" />
               </div>
 
               <div className="flex flex-col gap-2">
                 <label htmlFor="lead-ciudad" className="font-display text-xs font-bold uppercase tracking-wider text-azul-profundo">
                   Ciudad
                 </label>
-                <input id="lead-ciudad" name="ciudad" type="text" required placeholder="Escribe tu ciudad" className="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm text-azul-profundo placeholder:text-slate-400 focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors" />
+                <input id="lead-ciudad" name="ciudad" type="text" required placeholder="Escribe tu ciudad" className="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm text-azul-profundo placeholder:text-slate-400 focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors"  autoComplete="address-level2" />
               </div>
 
               <div className="sm:col-span-2 flex flex-col gap-2">
@@ -749,9 +758,9 @@ export function ImpulsoComercialPage() {
                 <select id="select-plan" name="plan" required className="w-full rounded-lg border border-slate-300 bg-slate-50/60 px-4 py-3 text-sm font-semibold text-azul-profundo focus:bg-white focus:border-azul-principal focus:ring-2 focus:ring-azul-principal/20 transition-colors" defaultValue="">
                   <option value="" disabled>Selecciona una opción</option>
                   <optgroup label="PLANES DE GESTIÓN DE REDES SOCIALES">
-                    <option value="Plan 1: S/ 700 – Gestión de Redes con Videos IA">Plan 1: S/ 800 – Gestión de Redes con Videos IA</option>
-                    <option value="Plan 2: S/ 950 – Gestión de Redes con Videos IA y Grabación Presencial 1">Plan 2: S/ 1000 – Gestión de Redes con Videos IA y Grabación Presencial 1</option>
-                    <option value="Plan 3: S/ 1,500 – Gestión de Redes con Videos IA y Grabación Presencial 2">Plan 3: S/ 1,800 – Gestión de Redes con Videos IA y Grabación Presencial 2</option>
+                    <option value="Plan 1: S/ 800 – Gestión de Redes con Videos IA">Plan 1: S/ 800 – Gestión de Redes con Videos IA</option>
+                    <option value="Plan 2: S/ 1000 – Gestión de Redes con Videos IA y Grabación Presencial 1">Plan 2: S/ 1000 – Gestión de Redes con Videos IA y Grabación Presencial 1</option>
+                    <option value="Plan 3: S/ 1,800 – Gestión de Redes con Videos IA y Grabación Presencial 2">Plan 3: S/ 1,800 – Gestión de Redes con Videos IA y Grabación Presencial 2</option>
                   </optgroup>
                   <optgroup label="VIDEOS CON IA">
                     <option value="Videos con IA: 3 videos – S/550">3 videos – S/550</option>
@@ -768,7 +777,7 @@ export function ImpulsoComercialPage() {
               </div>
             </div>
 
-            <button type="submit" className="w-full inline-flex items-center justify-center rounded-lg bg-verde-acento text-azul-profundo px-6 py-4 font-display text-sm md:text-base font-bold uppercase tracking-wider shadow-lg transition-colors duration-state-change hover:bg-azul-profundo hover:text-white">
+            <button type="submit" className="w-full inline-flex items-center justify-center rounded-lg bg-azul-principal text-white px-6 py-4 font-display text-sm md:text-base font-bold uppercase tracking-wider shadow-lg transition-colors duration-state-change hover:bg-azul-profundo hover:text-white">
               SOLICITAR UNA REUNIÓN
             </button>
             <p className="form-feedback hidden font-body text-sm font-semibold text-verde-texto text-center" role="status" aria-live="polite"></p>
@@ -777,12 +786,12 @@ export function ImpulsoComercialPage() {
         </div>
       </section>
 
-      
-      <section className="bg-light-surface text-light-on-surface py-16 md:py-24">
+      {/* SECCIÓN 7. PREGUNTAS FRECUENTES (AZUL, ANTES DEL FOOTER) */}
+      <section className="bg-azul-principal text-white py-16 md:py-24">
         <div className="max-w-4xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-10">
 
           <div className="text-center flex flex-col gap-2">
-            <h2 className="font-display text-[28px] leading-tight md:text-[36px] lg:text-[40px] font-bold text-azul-profundo tracking-tight">
+            <h2 className="font-display text-[28px] leading-tight md:text-[36px] lg:text-[40px] font-bold text-white tracking-tight">
               PREGUNTAS FRECUENTES
             </h2>
           </div>
@@ -844,13 +853,13 @@ export function ImpulsoComercialPage() {
 
     </main>
 
-    
+    {/* FOOTER OFICIAL */}
     <footer id="contacto-footer" className="w-full bg-azul-profundo text-white border-t border-white/10">
       <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-16">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-10 border-b border-white/15">
           <div className="lg:col-span-4 flex flex-col gap-gutter-md">
             <Link href="/" className="flex items-center gap-gutter-sm w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verde-acento rounded">
-              <img src="/stitch/impulso-comercial/image_1.webp" alt="Logotipo Expándete Más" className="w-10 h-10 rounded object-cover" />
+              <img src="/brand/icon-expandete.png" alt="Logotipo Expándete Más" width={51} height={51} className="w-10 h-10 rounded-lg object-contain ring-1 ring-white/15" loading="lazy" />
             </Link>
             <p className="font-headline text-body-md font-bold text-white">
               Generamos crecimiento empresarial.
@@ -907,7 +916,7 @@ export function ImpulsoComercialPage() {
 
   </div>
 
-  
+  {/* Aviso discreto para videos preparados */}
   <div id="route-notice" role="status" aria-live="polite" className="hidden fixed bottom-6 right-6 z-50 max-w-sm bg-azul-profundo text-light-on-secondary px-gutter-lg py-gutter-md rounded-md shadow-lg border border-azul-principal">
     <div className="flex items-start gap-gutter-sm">
       <span className="material-symbols-outlined text-xl text-verde-acento shrink-0" aria-hidden="true">check_circle</span>

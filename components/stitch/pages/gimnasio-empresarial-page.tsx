@@ -5,20 +5,24 @@ import { StitchPageShell } from "@/components/stitch/stitch-behaviors";
 export function GimnasioEmpresarialPage() {
   return (
     <StitchPageShell page="gimnasio-empresarial">
-      <div className="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<div className="min-h-screen flex flex-col">
+
+    {/* HEADER OFICIAL */}
+    
+
     <main className="flex-1 flex flex-col">
 
-      
-      <section className="bg-azul-principal text-white py-14 md:py-20">
+      {/* BLOQUE 01 — HERO PRINCIPAL (BLANCO) */}
+      <section className="bg-light-surface text-light-on-surface py-14 md:py-20 border-b border-light-outline-variant">
         <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-5 flex flex-col items-start gap-6">
-              <h1 data-design-text-token="display-lg" className="font-display text-display-lg-mobile md:text-display-lg text-white tracking-tight text-balance">
+              <h1 data-design-text-token="display-lg" className="font-display text-display-lg-mobile md:text-display-lg text-azul-principal tracking-tight text-balance">
                 Entrena tu negocio cada semana en el Gimnasio Empresarial.
               </h1>
               
               <div className="flex flex-wrap items-center gap-4 pt-1">
-                <a href="#unirme" className="inline-flex items-center justify-center px-7 py-3.5 rounded bg-verde-acento text-on-verde-acento font-label text-label-lg font-bold tracking-wide hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white transition-colors duration-state-change shadow-md">
+                <a href="#unirme" className="inline-flex items-center justify-center px-7 py-3.5 rounded bg-azul-principal text-white font-label text-label-lg font-bold tracking-wide hover:bg-azul-profundo hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal transition-colors duration-state-change shadow-md">
                   Unirme gratis ahora
                 </a>
                 
@@ -26,30 +30,30 @@ export function GimnasioEmpresarialPage() {
             </div>
 
             <div className="lg:col-span-7 flex items-center justify-center">
-              <div className="relative w-full rounded-xl overflow-hidden shadow-2xl border border-white/15">
-                <img src="/stitch/gimnasio-empresarial/image_2.webp" alt="Estudio de transmisiones y podcast del Gimnasio Empresarial de Expándete Más" className="block w-full h-auto max-w-full object-cover" />
+              <div className="relative w-full rounded-xl overflow-hidden shadow-lg border border-light-outline-variant">
+                <img src="/stitch-v2/images/gimnasio_studio.webp" alt="Estudio de transmisiones y podcast del Gimnasio Empresarial de Expándete Más" className="block w-full h-auto max-w-full object-cover" fetchPriority="high" />
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      
-      <section id="pilares" className="bg-light-surface text-light-on-surface py-16 md:py-24 scroll-mt-10">
+      {/* BLOQUE 02 — PILARES DE LA COMUNIDAD (AZUL PRINCIPAL) */}
+      <section id="pilares" className="bg-azul-principal text-white py-16 md:py-24 scroll-mt-10">
         <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-12">
           <div className="max-w-3xl mx-auto text-center flex flex-col gap-3">
-            <h2 data-design-text-token="headline-lg" className="font-display text-headline-lg-mobile md:text-headline-lg text-azul-principal tracking-tight text-balance">
+            <h2 data-design-text-token="headline-lg" className="font-display text-headline-lg-mobile md:text-headline-lg text-white tracking-tight text-balance">
               Todo lo que recibes al unirte gratis
             </h2>
-            <p data-design-text-token="body-md" className="font-body text-body-md text-light-on-surface-variant leading-relaxed text-pretty">
+            <p data-design-text-token="body-md" className="font-body text-body-md text-white/85 leading-relaxed text-pretty">
               Contenidos semanales y espacios directos para tu negocio.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
-            <article className="rounded-xl border border-light-outline-variant bg-light-surface overflow-hidden flex flex-col shadow-sm hover:border-azul-principal/40 transition-colors duration-state-change h-full">
+            <article className="rounded-xl border border-white/15 bg-light-surface text-light-on-surface overflow-hidden flex flex-col shadow-lg hover:border-verde-acento/60 transition-colors duration-state-change h-full">
               <div className="aspect-[16/10] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
-                <img src="/stitch/gimnasio-empresarial/image_3.webp" alt="Transmisiones en vivo semanales del Gimnasio Empresarial" className="w-full h-full object-cover" />
+                <img src="/stitch-v2/images/gimnasio_transmision_meet.webp" alt="Transmisiones en vivo semanales del Gimnasio Empresarial" className="w-full h-full object-cover" loading="lazy" />
               </div>
               <div className="p-6 flex-1 flex flex-col gap-2">
                 <h3 className="font-headline text-headline-sm text-azul-principal">
@@ -61,9 +65,9 @@ export function GimnasioEmpresarialPage() {
               </div>
             </article>
 
-            <article className="rounded-xl border border-light-outline-variant bg-light-surface overflow-hidden flex flex-col shadow-sm hover:border-azul-principal/40 transition-colors duration-state-change h-full">
+            <article className="rounded-xl border border-white/15 bg-light-surface text-light-on-surface overflow-hidden flex flex-col shadow-lg hover:border-verde-acento/60 transition-colors duration-state-change h-full">
               <div className="aspect-[16/10] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
-                <img src="/stitch/gimnasio-empresarial/image_4.webp" alt="Podcast y contenidos en video para empresarios" className="w-full h-full object-cover" />
+                <img src="/stitch-v2/images/gimnasio_podcast_youtube.webp" alt="Podcast y contenidos en video para empresarios" className="w-full h-full object-cover" loading="lazy" />
               </div>
               <div className="p-6 flex-1 flex flex-col gap-2">
                 <h3 className="font-headline text-headline-sm text-azul-principal">
@@ -75,9 +79,9 @@ export function GimnasioEmpresarialPage() {
               </div>
             </article>
 
-            <article className="rounded-xl border border-light-outline-variant bg-light-surface overflow-hidden flex flex-col shadow-sm hover:border-azul-principal/40 transition-colors duration-state-change h-full">
+            <article className="rounded-xl border border-white/15 bg-light-surface text-light-on-surface overflow-hidden flex flex-col shadow-lg hover:border-verde-acento/60 transition-colors duration-state-change h-full">
               <div className="aspect-[16/10] w-full overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
-                <img src="/stitch/gimnasio-empresarial/image_5.webp" alt="Comunidad del Gimnasio Empresarial" className="w-full h-full object-cover" />
+                <img src="/stitch-v2/images/gimnasio_grupo_whatsapp.webp" alt="Comunidad del Gimnasio Empresarial" className="w-full h-full object-cover" loading="lazy" />
               </div>
               <div className="p-6 flex-1 flex flex-col gap-2">
                 <h3 className="font-headline text-headline-sm text-azul-principal">
@@ -92,19 +96,19 @@ export function GimnasioEmpresarialPage() {
         </div>
       </section>
 
-      
+      {/* BLOQUE 03 — CÓMO FUNCIONA (SUPERFICIE SUAVE) */}
       
 
-      
-      <section id="unirme" className="bg-azul-principal text-white py-16 md:py-20 scroll-mt-10">
+      {/* BLOQUE 04 — ACCESO DIRECTO A LA COMUNIDAD DE WHATSAPP (BLANCO) */}
+      <section id="unirme" className="bg-light-surface text-light-on-surface py-16 md:py-20 scroll-mt-10">
         <div className="max-w-3xl mx-auto px-gutter-lg md:px-gutter-xl text-center flex flex-col items-center gap-6">
-          <h2 data-design-text-token="headline-lg" className="font-display text-headline-lg-mobile md:text-headline-lg text-white tracking-tight text-balance">
+          <h2 data-design-text-token="headline-lg" className="font-display text-headline-lg-mobile md:text-headline-lg text-azul-principal tracking-tight text-balance">
             Únete gratis a la comunidad
           </h2>
-          <p data-design-text-token="body-md" className="font-body text-body-md text-white/85 leading-relaxed text-pretty max-w-xl">
+          <p data-design-text-token="body-md" className="font-body text-body-md text-light-on-surface-variant leading-relaxed text-pretty max-w-xl">
             Entra directo al canal de WhatsApp en un clic.
           </p>
-          <button id="join-whatsapp-btn" type="button" className="inline-flex items-center justify-center px-8 py-4 rounded-lg bg-verde-acento text-on-verde-acento font-label text-label-lg font-bold tracking-wide hover:bg-white hover:text-azul-principal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white transition-colors duration-state-change shadow-lg cursor-pointer">
+          <button id="join-whatsapp-btn" type="button" className="inline-flex items-center justify-center px-8 py-4 rounded-lg bg-azul-principal text-white font-label text-label-lg font-bold tracking-wide hover:bg-azul-profundo hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-azul-principal transition-colors duration-state-change shadow-lg cursor-pointer">
             Unirme a la comunidad de WhatsApp
           </button>
         </div>
@@ -112,15 +116,15 @@ export function GimnasioEmpresarialPage() {
 
     </main>
 
-    
-    <div id="comunidad-modal" className="fixed inset-0 z-50 bg-azul-profundo/75 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    {/* POP-UP CONFIRMACIÓN: ACCESO A COMUNIDAD DE WHATSAPP */}
+    <dialog id="comunidad-modal" {...({ closedby: "any" } as Record<string, string>)} aria-labelledby="modal-title" className="m-auto w-[calc(100%-2rem)] max-w-md bg-transparent p-0 border-0 overflow-visible">
       <div className="w-full max-w-md bg-light-surface text-light-on-surface rounded-2xl border border-light-outline-variant shadow-2xl p-6 md:p-8 flex flex-col items-center text-center gap-4 relative">
         <button id="modal-close-x" type="button" aria-label="Cerrar ventana" className="absolute top-4 right-4 w-9 h-9 rounded-full border border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container flex items-center justify-center cursor-pointer">
           <span className="material-symbols-outlined text-xl" aria-hidden="true">close</span>
         </button>
 
         <div className="w-14 h-14 rounded-full bg-verde-suave text-verde-texto flex items-center justify-center">
-          <span className="material-symbols-outlined text-3xl" style={{ "fontVariationSettings": "'FILL' 1" }} aria-hidden="true">groups</span>
+          <span className="material-symbols-outlined text-3xl" style={{"fontVariationSettings":"'FILL' 1"}} aria-hidden="true">groups</span>
         </div>
 
         <h2 id="modal-title" className="font-display text-headline-md text-azul-principal">
@@ -132,7 +136,7 @@ export function GimnasioEmpresarialPage() {
         </p>
 
         <div className="w-full flex flex-col gap-3 pt-2">
-          <button id="modal-ok-btn" type="button" className="w-full inline-flex items-center justify-center px-6 py-3 rounded-lg bg-verde-acento text-on-verde-acento font-label text-label-lg font-bold hover:bg-azul-principal hover:text-white transition-colors duration-state-change cursor-pointer">
+          <button id="modal-ok-btn" type="button" autoFocus className="w-full inline-flex items-center justify-center px-6 py-3 rounded-lg bg-verde-acento text-on-verde-acento font-label text-label-lg font-bold hover:bg-azul-principal hover:text-white transition-colors duration-state-change cursor-pointer">
             Ir a la comunidad de WhatsApp
           </button>
           <Link href="/recursos-gratis" className="w-full inline-flex items-center justify-center px-6 py-3 rounded-lg border border-azul-principal text-azul-principal font-label text-label-lg font-semibold hover:bg-azul-suave transition-colors duration-state-change">
@@ -140,15 +144,15 @@ export function GimnasioEmpresarialPage() {
           </Link>
         </div>
       </div>
-    </div>
+    </dialog>
 
-    
+    {/* FOOTER (AZUL PROFUNDO) */}
     <footer id="contacto-footer" className="w-full bg-azul-profundo text-white border-t border-white/10">
       <div className="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-16">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-10 border-b border-white/15">
           <div className="lg:col-span-4 flex flex-col gap-gutter-md">
             <Link href="/" className="flex items-center gap-gutter-sm w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verde-acento rounded">
-              <img src="/stitch/gimnasio-empresarial/image_1.webp" alt="Logotipo Expándete Más" className="w-10 h-10 rounded object-cover" />
+              <img src="/brand/icon-expandete.png" alt="Logotipo Expándete Más" width={51} height={51} className="w-10 h-10 rounded-lg object-contain ring-1 ring-white/15" loading="lazy" />
             </Link>
             <p className="font-headline text-body-md font-bold text-white">
               Generamos crecimiento empresarial.

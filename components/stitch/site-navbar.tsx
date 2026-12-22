@@ -94,9 +94,11 @@ export function SiteNavbar({ page }: { page: StitchPageId }) {
             className="flex items-center shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#164A87] rounded"
           >
             <img
-              src="/stitch/inicio/image_1.webp"
+              src="/brand/logo-expandete.png"
               alt="Expándete Más"
-              className="h-11 w-auto object-contain"
+              width={1024}
+              height={159}
+              className="h-7 sm:h-8 w-auto object-contain"
             />
           </a>
         ) : (
@@ -105,9 +107,11 @@ export function SiteNavbar({ page }: { page: StitchPageId }) {
             className="flex items-center shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#164A87] rounded"
           >
             <img
-              src="/stitch/inicio/image_1.webp"
+              src="/brand/logo-expandete.png"
               alt="Expándete Más"
-              className="h-11 w-auto object-contain"
+              width={1024}
+              height={159}
+              className="h-7 sm:h-8 w-auto object-contain"
             />
           </Link>
         )}

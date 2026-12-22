@@ -95,7 +95,7 @@ const IMPULSO_PAQUETES_MAP: Record<string, string> = {
 
 const SITIOS_PROCESS_STEPS = [
   {
-    img: "/stitch/sitios-web/image_9.webp",
+    img: "/stitch-v2/images/sitios_etapa1_diagnostico.webp",
     alt: "Reunión de planificación y diagnóstico de un proyecto web",
     icon: "assignment",
     title: "Conocemos tu empresa.",
@@ -107,7 +107,7 @@ const SITIOS_PROCESS_STEPS = [
     ],
   },
   {
-    img: "https://lh3.googleusercontent.com/aida/ALJJyrDTR6erdo2hTr94u09Fh7jN19atqYlmCS5OtxAOu_10GHFNEMkntHPiWzhvUIdDBjtLJ3FpcnSld61gu9ijCumKO-lrpO2O0HOdHo5KA0rvaJ1OJBiJWp0L9oaeskUXNPnapiUlXEJBVnhT45e8zo1U9IBCcVObgqPPOTm3gbOTXOEgw9M0p3tLlRlCfy37hSL9E1Y1qMzS1itY-Sdu6Uu4lzySGQJSfAPKdlTEXpEVNIOrFSf1VCAW_m1RkEAJQw",
+    img: "/stitch-v2/images/sitios_etapa2_diseno.webp",
     alt: "Diseñador trabajando en una interfaz web profesional",
     icon: "design_services",
     title: "Damos forma a tu sitio web.",
@@ -119,7 +119,7 @@ const SITIOS_PROCESS_STEPS = [
     ],
   },
   {
-    img: "https://lh3.googleusercontent.com/aida/ALJJyrAyaaREuqvcltDX6W_ExKhvxXpHiopilSy9oGtdksOUqxN7UBiENxHL6CzsV9P92d4lcZDbTjkQ7bZCD2e4HBR15yS6A586inn7s3dSJDL2FBaW5jeZ1OFDi8PYXeIFGe61njgcQL5tSFt0L1S2GYaBciCamxAel6wtCGsrwLTs7FYpay9_Ud4jl1Jsm-e7CpYHSvA3FfenzwstixGfcTf6hlhYQj9ka5IQsj6Pc6QBBowbZMr5TcoK1aAEiEsuGLfj",
+    img: "/stitch-v2/images/sitios_etapa3_revision.webp",
     alt: "Profesional comprobando un sitio web en diferentes dispositivos",
     icon: "devices",
     title: "Revisamos cada detalle.",
@@ -127,7 +127,7 @@ const SITIOS_PROCESS_STEPS = [
     activities: ["Revisión visual", "Pruebas funcionales", "Ajustes finales"],
   },
   {
-    img: "https://lh3.googleusercontent.com/aida/ALJJyrB8gPt0pkNSz16kRZqzpz0_6Y8aVpe7mC8gAUmIdRQ6J8QEpms2nL_mzxgvjMTlPGAaAWTo14GoXQy7E_yYBTRCV3BF0PsLwi1DjoT1nPmluv0VGhRybq1HORyILBE0iHz6FHIwoCqxRk0vTmhbEGge8ZyegRRl2kxFJc075Gmt2gfUyDY6DSuWE6zNidXPcQ1JR9NKWUjCk3C1CBDrGMV-Lzcleqp5G6-qwdQtY8nz9LU67nphj35w_0mMJLaGnmWi7yg",
+    img: "/stitch-v2/images/sitios_etapa4_publicacion.webp",
     alt: "Sitio web terminado y visualizado en una computadora",
     icon: "rocket_launch",
     title: "Tu sitio web entra en funcionamiento.",
@@ -369,27 +369,39 @@ export function StitchPageShell({ page, children }: StitchPageShellProps) {
 
     if (page === "gimnasio-empresarial") {
       const joinBtn = root.querySelector<HTMLElement>("#join-whatsapp-btn");
-      const modal = root.querySelector<HTMLElement>("#comunidad-modal");
+      const modal = root.querySelector<HTMLDialogElement>("#comunidad-modal");
       const modalCloseX = root.querySelector<HTMLElement>("#modal-close-x");
       const modalOkBtn = root.querySelector<HTMLElement>("#modal-ok-btn");
 
       const closeModal = () => {
-        if (modal) modal.hidden = true;
+        if (modal && modal.open) modal.close();
       };
 
       on(joinBtn, "click", () => {
-        if (modal) modal.hidden = false;
+        if (modal && !modal.open) modal.showModal();
       });
       on(modalCloseX, "click", closeModal);
       on(modalOkBtn, "click", closeModal);
-      on(modal, "click", (e) => {
-        if (e.target === modal) closeModal();
-      });
-      on(document, "keydown", (e) => {
-        if ((e as KeyboardEvent).key === "Escape" && modal && !modal.hidden) {
-          closeModal();
-        }
-      });
+
+      // Fallback light-dismiss for browsers without native <dialog closedby="any">
+      if (modal && !("closedBy" in HTMLDialogElement.prototype)) {
+        let pressedOutside = false;
+        const isOutside = (e: PointerEvent) => {
+          const r = modal.getBoundingClientRect();
+          return (
+            e.clientX < r.left ||
+            e.clientX > r.right ||
+            e.clientY < r.top ||
+            e.clientY > r.bottom
+          );
+        };
+        on(modal, "pointerdown", (e) => {
+          pressedOutside = isOutside(e as PointerEvent);
+        });
+        on(modal, "pointerup", (e) => {
+          if (pressedOutside && isOutside(e as PointerEvent)) closeModal();
+        });
+      }
     }
 
     if (page === "impulso-comercial") {
@@ -561,8 +573,8 @@ export function StitchPageShell({ page, children }: StitchPageShellProps) {
 
       if (stepImg) {
         on(stepImg, "error", () => {
-          if (!stepImg.src.endsWith("/stitch/sitios-web/image_9.webp")) {
-            stepImg.src = "/stitch/sitios-web/image_9.webp";
+          if (!stepImg.src.endsWith("/stitch-v2/images/sitios_etapa1_diagnostico.webp")) {
+            stepImg.src = "/stitch-v2/images/sitios_etapa1_diagnostico.webp";
           }
         });
       }
@@ -577,21 +589,21 @@ export function StitchPageShell({ page, children }: StitchPageShellProps) {
             tabs.forEach((t) => {
               const badge = t.querySelector<HTMLElement>(".process-badge");
               t.setAttribute("aria-selected", "false");
-              t.classList.remove("bg-[#134487]", "text-white", "shadow-sm");
-              t.classList.add("text-slate-700", "hover:bg-white/70");
+              t.classList.remove("bg-white", "text-[#134487]", "shadow-sm");
+              t.classList.add("text-white/85", "hover:bg-white/10");
               if (badge) {
                 badge.classList.remove("bg-[#42AA34]", "text-[#0B2C5C]");
-                badge.classList.add("bg-[#42AA34]/15", "text-[#134487]");
+                badge.classList.add("bg-white/15", "text-white");
               }
             });
 
             const activeBadge = tab.querySelector<HTMLElement>(".process-badge");
             tab.setAttribute("aria-selected", "true");
-            tab.classList.add("bg-[#134487]", "text-white", "shadow-sm");
-            tab.classList.remove("text-slate-700", "hover:bg-white/70");
+            tab.classList.add("bg-white", "text-[#134487]", "shadow-sm");
+            tab.classList.remove("text-white/85", "hover:bg-white/10");
             if (activeBadge) {
               activeBadge.classList.add("bg-[#42AA34]", "text-[#0B2C5C]");
-              activeBadge.classList.remove("bg-[#42AA34]/15", "text-[#134487]");
+              activeBadge.classList.remove("bg-white/15", "text-white");
             }
 
             stepImg.src = data.img;
@@ -607,7 +619,7 @@ export function StitchPageShell({ page, children }: StitchPageShellProps) {
 
               const iconSpan = document.createElement("span");
               iconSpan.className =
-                "material-symbols-outlined text-xl text-[#42AA34] shrink-0";
+                "material-symbols-outlined text-xl text-[#6CD45B] shrink-0";
               iconSpan.style.fontVariationSettings = "'FILL' 1";
               iconSpan.setAttribute("aria-hidden", "true");
               iconSpan.textContent = "check_circle";
