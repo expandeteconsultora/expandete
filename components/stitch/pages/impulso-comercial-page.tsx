@@ -2,6 +2,50 @@
 import Link from "next/link";
 import { CalendarBookingCta } from "@/components/stitch/calendar-booking-modal";
 import { StitchPageShell } from "@/components/stitch/stitch-behaviors";
+import {
+  YouTubeShortsShowcase,
+  type YouTubeShortItem,
+} from "@/components/stitch/youtube-shorts-showcase";
+
+const TESTIMONIAL_SHORTS: readonly YouTubeShortItem[] = [
+  {
+    youtubeId: "fy0Xl0MJIh8",
+    brand: "America Tour",
+    shortsUrl: "https://youtube.com/shorts/fy0Xl0MJIh8",
+    caption: "Testimonio en video",
+    thumbnailVariant: "oar2",
+  },
+  {
+    youtubeId: "XjE-i50CyRI",
+    brand: "Tasty Chicken",
+    shortsUrl: "https://youtube.com/shorts/XjE-i50CyRI",
+    caption: "Testimonio en video",
+    thumbnailVariant: "oar2",
+  },
+];
+
+const AUDIOVISUAL_SHORTS: readonly YouTubeShortItem[] = [
+  {
+    youtubeId: "o7CFfrIXepw",
+    brand: "Tasty Chicken",
+    shortsUrl: "https://youtube.com/shorts/o7CFfrIXepw",
+  },
+  {
+    youtubeId: "Wnk14zMMNmY",
+    brand: "Brigithe Podología",
+    shortsUrl: "https://youtube.com/shorts/Wnk14zMMNmY",
+  },
+  {
+    youtubeId: "bqi0CWPDIrg",
+    brand: "D'Cecy Cafetería",
+    shortsUrl: "https://youtube.com/shorts/bqi0CWPDIrg",
+  },
+  {
+    youtubeId: "p7_JmWW1oMA",
+    brand: "Corporación Romero Abogados & Consultores",
+    shortsUrl: "https://youtube.com/shorts/p7_JmWW1oMA",
+  },
+];
 
 export function ImpulsoComercialPage() {
   return (
@@ -55,41 +99,14 @@ export function ImpulsoComercialPage() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
-            {/* Video Testimonial 1: Tasty Chicken */}
-            <article className="flex flex-col gap-4 group">
-              <div className="relative aspect-video w-full overflow-hidden rounded-lg bg-azul-profundo shadow-md border border-white/15">
-                <img src="/stitch-v2/images/ventas_testimonio_tasty.webp" alt="Testimonio en video de Tasty Chicken sobre su experiencia con Expándete Más" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
-                <div className="absolute inset-0 bg-azul-profundo/30 pointer-events-none" aria-hidden="true"></div>
-                <button type="button" data-destination="Video testimonial Tasty Chicken" aria-label="Reproducir testimonio de Tasty Chicken" className="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
-                  <span className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                    <span className="material-symbols-outlined text-[36px] md:text-[42px] ml-1" aria-hidden="true">play_arrow</span>
-                  </span>
-                </button>
-              </div>
-              <div className="flex items-center justify-between px-1">
-                <h3 className="font-display text-xl font-bold text-white">Tasty Chicken</h3>
-                <span className="font-body text-sm font-medium text-white/80">Testimonio en video</span>
-              </div>
-            </article>
-
-            {/* Video Testimonial 2: America Tour */}
-            <article className="flex flex-col gap-4 group">
-              <div className="relative aspect-video w-full overflow-hidden rounded-lg bg-azul-profundo shadow-md border border-white/15">
-                <img src="/stitch-v2/images/ventas_testimonio_america.webp" alt="Testimonio en video de America Tour sobre su experiencia con Expándete Más" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
-                <div className="absolute inset-0 bg-azul-profundo/30 pointer-events-none" aria-hidden="true"></div>
-                <button type="button" data-destination="Video testimonial America Tour" aria-label="Reproducir testimonio de America Tour" className="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
-                  <span className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                    <span className="material-symbols-outlined text-[36px] md:text-[42px] ml-1" aria-hidden="true">play_arrow</span>
-                  </span>
-                </button>
-              </div>
-              <div className="flex items-center justify-between px-1">
-                <h3 className="font-display text-xl font-bold text-white">America Tour</h3>
-                <span className="font-body text-sm font-medium text-white/80">Testimonio en video</span>
-              </div>
-            </article>
-          </div>
+          <YouTubeShortsShowcase
+            videos={TESTIMONIAL_SHORTS}
+            layout="grid"
+            theme="dark"
+            playLabel="Ver testimonio"
+            modalSubtitle="Testimonio en video — Expándete Más"
+            itemAriaPrefix="Reproducir testimonio de"
+          />
 
           <div className="flex justify-center pt-2">
             <div className="w-full max-w-2xl rounded-2xl bg-white text-light-on-surface px-6 py-6 md:px-8 md:py-7 shadow-xl flex flex-col items-center text-center gap-4">
@@ -118,127 +135,7 @@ export function ImpulsoComercialPage() {
             </p>
           </div>
 
-          <div className="impulso-marquee-wrapper relative overflow-hidden py-2">
-            {/* Difuminado lateral para transición suave */}
-            <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 sm:w-16 bg-gradient-to-r from-light-surface to-transparent" aria-hidden="true"></div>
-            <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 sm:w-16 bg-gradient-to-l from-light-surface to-transparent" aria-hidden="true"></div>
-
-            <div className="impulso-marquee-track">
-              {/* Conjunto principal */}
-              <div className="flex items-start gap-6 pr-6 shrink-0">
-                {/* Marca 1: D'Cecy Cafetería */}
-                <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
-                    <img src="/stitch-v2/images/ventas_reel_dcecy.webp" alt="Video publicitario vertical para D'Cecy Cafetería" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
-                    <div className="absolute inset-0 bg-azul-profundo/25 pointer-events-none" aria-hidden="true"></div>
-                    <button type="button" data-destination="Video publicitario D'Cecy Cafetería" aria-label="Reproducir video publicitario de D'Cecy Cafetería" className="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
-                      <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                        <span className="material-symbols-outlined text-[32px] ml-0.5" aria-hidden="true">play_arrow</span>
-                      </span>
-                    </button>
-                  </div>
-                  <h3 className="font-display text-lg font-bold text-azul-profundo text-center">D&apos;Cecy Cafetería</h3>
-                </article>
-
-                {/* Marca 2: Corporación Romero Abogados & Consultores */}
-                <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
-                    <img src="/stitch-v2/images/ventas_reel_romero.webp" alt="Video publicitario vertical para Corporación Romero Abogados &amp; Consultores" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
-                    <div className="absolute inset-0 bg-azul-profundo/25 pointer-events-none" aria-hidden="true"></div>
-                    <button type="button" data-destination="Video publicitario Corporación Romero Abogados &amp; Consultores" aria-label="Reproducir video publicitario de Corporación Romero Abogados &amp; Consultores" className="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
-                      <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                        <span className="material-symbols-outlined text-[32px] ml-0.5" aria-hidden="true">play_arrow</span>
-                      </span>
-                    </button>
-                  </div>
-                  <h3 className="font-display text-lg font-bold text-azul-profundo text-center">Corporación Romero Abogados &amp; Consultores</h3>
-                </article>
-
-                {/* Marca 3: Brigitte Podología */}
-                <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
-                    <img src="/stitch-v2/images/ventas_reel_brigitte.webp" alt="Video publicitario vertical para Brigitte Podología" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
-                    <div className="absolute inset-0 bg-azul-profundo/25 pointer-events-none" aria-hidden="true"></div>
-                    <button type="button" data-destination="Video publicitario Brigitte Podología" aria-label="Reproducir video publicitario de Brigitte Podología" className="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
-                      <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                        <span className="material-symbols-outlined text-[32px] ml-0.5" aria-hidden="true">play_arrow</span>
-                      </span>
-                    </button>
-                  </div>
-                  <h3 className="font-display text-lg font-bold text-azul-profundo text-center">Brigitte Podología</h3>
-                </article>
-
-                {/* Marca 4: Tasty Chicken */}
-                <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
-                    <img src="/stitch-v2/images/ventas_reel_tasty.webp" alt="Video publicitario vertical para Tasty Chicken" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
-                    <div className="absolute inset-0 bg-azul-profundo/25 pointer-events-none" aria-hidden="true"></div>
-                    <button type="button" data-destination="Video publicitario Tasty Chicken" aria-label="Reproducir video publicitario de Tasty Chicken" className="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
-                      <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                        <span className="material-symbols-outlined text-[32px] ml-0.5" aria-hidden="true">play_arrow</span>
-                      </span>
-                    </button>
-                  </div>
-                  <h3 className="font-display text-lg font-bold text-azul-profundo text-center">Tasty Chicken</h3>
-                </article>
-              </div>
-
-              {/* Conjunto duplicado para bucle continuo sin cortes */}
-              <div className="flex items-start gap-6 pr-6 shrink-0" aria-hidden="true">
-                <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
-                    <img src="/stitch-v2/images/ventas_reel_dcecy.webp" alt="" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
-                    <div className="absolute inset-0 bg-azul-profundo/25 pointer-events-none"></div>
-                    <button type="button" tabIndex={-1} data-destination="Video publicitario D'Cecy Cafetería" className="route-btn absolute inset-0 flex items-center justify-center">
-                      <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                        <span className="material-symbols-outlined text-[32px] ml-0.5">play_arrow</span>
-                      </span>
-                    </button>
-                  </div>
-                  <h3 className="font-display text-lg font-bold text-azul-profundo text-center">D&apos;Cecy Cafetería</h3>
-                </article>
-
-                <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
-                    <img src="/stitch-v2/images/ventas_reel_romero.webp" alt="" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
-                    <div className="absolute inset-0 bg-azul-profundo/25 pointer-events-none"></div>
-                    <button type="button" tabIndex={-1} data-destination="Video publicitario Corporación Romero Abogados &amp; Consultores" className="route-btn absolute inset-0 flex items-center justify-center">
-                      <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                        <span className="material-symbols-outlined text-[32px] ml-0.5">play_arrow</span>
-                      </span>
-                    </button>
-                  </div>
-                  <h3 className="font-display text-lg font-bold text-azul-profundo text-center">Corporación Romero Abogados &amp; Consultores</h3>
-                </article>
-
-                <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
-                    <img src="/stitch-v2/images/ventas_reel_brigitte.webp" alt="" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
-                    <div className="absolute inset-0 bg-azul-profundo/25 pointer-events-none"></div>
-                    <button type="button" tabIndex={-1} data-destination="Video publicitario Brigitte Podología" className="route-btn absolute inset-0 flex items-center justify-center">
-                      <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                        <span className="material-symbols-outlined text-[32px] ml-0.5">play_arrow</span>
-                      </span>
-                    </button>
-                  </div>
-                  <h3 className="font-display text-lg font-bold text-azul-profundo text-center">Brigitte Podología</h3>
-                </article>
-
-                <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-azul-profundo shadow-lg">
-                    <img src="/stitch-v2/images/ventas_reel_tasty.webp" alt="" className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
-                    <div className="absolute inset-0 bg-azul-profundo/25 pointer-events-none"></div>
-                    <button type="button" tabIndex={-1} data-destination="Video publicitario Tasty Chicken" className="route-btn absolute inset-0 flex items-center justify-center">
-                      <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                        <span className="material-symbols-outlined text-[32px] ml-0.5">play_arrow</span>
-                      </span>
-                    </button>
-                  </div>
-                  <h3 className="font-display text-lg font-bold text-azul-profundo text-center">Tasty Chicken</h3>
-                </article>
-              </div>
-            </div>
-          </div>
+          <YouTubeShortsShowcase videos={AUDIOVISUAL_SHORTS} />
 
         </div>
       </section>
