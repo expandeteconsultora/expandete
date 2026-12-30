@@ -47,6 +47,21 @@ const AUDIOVISUAL_SHORTS: readonly YouTubeShortItem[] = [
   },
 ];
 
+const AI_SHORTS: readonly YouTubeShortItem[] = [
+  {
+    youtubeId: "LFNLVc8JogM",
+    brand: "JessiDent",
+    shortsUrl: "https://www.youtube.com/shorts/LFNLVc8JogM",
+    caption: "Video con IA",
+  },
+  {
+    youtubeId: "O7WGjZfZc60",
+    brand: "SelvaOh Tienda Amazónica",
+    shortsUrl: "https://www.youtube.com/shorts/O7WGjZfZc60",
+    caption: "Video con IA",
+  },
+];
+
 export function ImpulsoComercialPage() {
   return (
     <StitchPageShell page="impulso-comercial">
@@ -153,135 +168,14 @@ export function ImpulsoComercialPage() {
             </p>
           </div>
 
-          <div className="impulso-marquee-wrapper relative overflow-hidden py-2">
-            {/* Difuminado lateral para transición suave */}
-            <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 sm:w-16 bg-gradient-to-r from-azul-principal to-transparent" aria-hidden="true"></div>
-            <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 sm:w-16 bg-gradient-to-l from-azul-principal to-transparent" aria-hidden="true"></div>
-
-            <div className="impulso-marquee-track-slow">
-              {/* Conjunto principal */}
-              <div className="flex items-start gap-6 pr-6 shrink-0">
-                {/* Ejemplo IA 1 */}
-                <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
-                    <span className="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
-                      Video IA
-                    </span>
-                    <button type="button" data-destination="Video con IA — Ejemplo 1" aria-label="Reproducir ejemplo 1 de video generado con inteligencia artificial" className="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
-                      <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                        <span className="material-symbols-outlined text-[32px] ml-0.5" aria-hidden="true">play_arrow</span>
-                      </span>
-                    </button>
-                  </div>
-                  <h3 className="font-display text-lg font-bold text-white text-center">Anuncio comercial con IA</h3>
-                </article>
-
-                {/* Ejemplo IA 2 */}
-                <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
-                    <span className="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
-                      Video IA
-                    </span>
-                    <button type="button" data-destination="Video con IA — Ejemplo 2" aria-label="Reproducir ejemplo 2 de video generado con inteligencia artificial" className="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
-                      <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                        <span className="material-symbols-outlined text-[32px] ml-0.5" aria-hidden="true">play_arrow</span>
-                      </span>
-                    </button>
-                  </div>
-                  <h3 className="font-display text-lg font-bold text-white text-center">Presentador virtual</h3>
-                </article>
-
-                {/* Ejemplo IA 3 */}
-                <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
-                    <span className="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
-                      Video IA
-                    </span>
-                    <button type="button" data-destination="Video con IA — Ejemplo 3" aria-label="Reproducir ejemplo 3 de video generado con inteligencia artificial" className="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
-                      <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                        <span className="material-symbols-outlined text-[32px] ml-0.5" aria-hidden="true">play_arrow</span>
-                      </span>
-                    </button>
-                  </div>
-                  <h3 className="font-display text-lg font-bold text-white text-center">Producto en movimiento</h3>
-                </article>
-
-                {/* Ejemplo IA 4 */}
-                <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
-                    <span className="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
-                      Video IA
-                    </span>
-                    <button type="button" data-destination="Video con IA — Ejemplo 4" aria-label="Reproducir ejemplo 4 de video generado con inteligencia artificial" className="route-btn absolute inset-0 flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-verde-acento">
-                      <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                        <span className="material-symbols-outlined text-[32px] ml-0.5" aria-hidden="true">play_arrow</span>
-                      </span>
-                    </button>
-                  </div>
-                  <h3 className="font-display text-lg font-bold text-white text-center">Reel creativo para redes</h3>
-                </article>
-              </div>
-
-              {/* Conjunto duplicado para bucle continuo sin cortes */}
-              <div className="flex items-start gap-6 pr-6 shrink-0" aria-hidden="true">
-                <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
-                    <span className="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
-                      Video IA
-                    </span>
-                    <button type="button" tabIndex={-1} data-destination="Video con IA — Ejemplo 1" className="route-btn absolute inset-0 flex items-center justify-center">
-                      <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                        <span className="material-symbols-outlined text-[32px] ml-0.5">play_arrow</span>
-                      </span>
-                    </button>
-                  </div>
-                  <h3 className="font-display text-lg font-bold text-white text-center">Anuncio comercial con IA</h3>
-                </article>
-
-                <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
-                    <span className="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
-                      Video IA
-                    </span>
-                    <button type="button" tabIndex={-1} data-destination="Video con IA — Ejemplo 2" className="route-btn absolute inset-0 flex items-center justify-center">
-                      <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                        <span className="material-symbols-outlined text-[32px] ml-0.5">play_arrow</span>
-                      </span>
-                    </button>
-                  </div>
-                  <h3 className="font-display text-lg font-bold text-white text-center">Presentador virtual</h3>
-                </article>
-
-                <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
-                    <span className="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
-                      Video IA
-                    </span>
-                    <button type="button" tabIndex={-1} data-destination="Video con IA — Ejemplo 3" className="route-btn absolute inset-0 flex items-center justify-center">
-                      <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                        <span className="material-symbols-outlined text-[32px] ml-0.5">play_arrow</span>
-                      </span>
-                    </button>
-                  </div>
-                  <h3 className="font-display text-lg font-bold text-white text-center">Producto en movimiento</h3>
-                </article>
-
-                <article className="w-[250px] sm:w-[270px] lg:w-[290px] shrink-0 flex flex-col gap-3 group">
-                  <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-gradient-to-br from-azul-profundo via-[#0F3872] to-[#082044] border border-white/15 shadow-lg">
-                    <span className="absolute top-3.5 left-3.5 inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-label text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur-sm">
-                      Video IA
-                    </span>
-                    <button type="button" tabIndex={-1} data-destination="Video con IA — Ejemplo 4" className="route-btn absolute inset-0 flex items-center justify-center">
-                      <span className="w-14 h-14 rounded-full bg-verde-acento text-white flex items-center justify-center shadow-xl transition-transform duration-state-change group-hover:scale-110">
-                        <span className="material-symbols-outlined text-[32px] ml-0.5">play_arrow</span>
-                      </span>
-                    </button>
-                  </div>
-                  <h3 className="font-display text-lg font-bold text-white text-center">Reel creativo para redes</h3>
-                </article>
-              </div>
-            </div>
-          </div>
+          <YouTubeShortsShowcase
+            videos={AI_SHORTS}
+            layout="grid"
+            theme="dark"
+            playLabel="Ver video"
+            modalSubtitle="Video con inteligencia artificial — Expándete Más"
+            itemAriaPrefix="Reproducir video con inteligencia artificial de"
+          />
 
         </div>
       </section>
