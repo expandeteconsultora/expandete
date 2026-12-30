@@ -253,7 +253,13 @@ export function YouTubeShortsShowcase({
   return (
     <>
       {isGrid ? (
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 lg:gap-10 max-w-2xl mx-auto w-full">
+        <div
+          className={
+            videos.length >= 3
+              ? "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10 max-w-5xl mx-auto w-full"
+              : "grid grid-cols-1 sm:grid-cols-2 gap-8 lg:gap-10 max-w-2xl mx-auto w-full"
+          }
+        >
           {videos.map((video, index) => renderCard(video, index, false))}
         </div>
       ) : (

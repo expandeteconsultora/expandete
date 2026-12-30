@@ -60,6 +60,12 @@ const AI_SHORTS: readonly YouTubeShortItem[] = [
     shortsUrl: "https://www.youtube.com/shorts/O7WGjZfZc60",
     caption: "Video con IA",
   },
+  {
+    youtubeId: "w2gKzgxy1XU",
+    brand: "Restaurant Cevichería SUMAQ",
+    shortsUrl: "https://www.youtube.com/shorts/w2gKzgxy1XU",
+    caption: "Video con IA",
+  },
 ];
 
 export function ImpulsoComercialPage() {
